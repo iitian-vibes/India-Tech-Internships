@@ -45,6 +45,15 @@
     "verified": true
   },
   {
+    "company": "University of Tokyo Graduate School of Frontier Sciences",
+    "role": "UTSIP Kashiwa 2027",
+    "deadline": "2027-01-13",
+    "url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/how_to_apply/",
+    "who": "Undergraduates at universities outside Japan who are not graduating during the programme (seven-week summer lab internship at Kashiwa); English proof (TOEFL/IELTS/TOEIC) unless exempt; final-years graduating before summer 2027 cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
     "company": "CERN",
     "role": "CERN Summer Student Programme 2027",
     "deadline": "2027-01-21",
@@ -177,24 +186,6 @@
     "url": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101",
     "who": "Graduating in 2028 from maths/physics/engineering or similar",
     "field": "quant",
-    "verified": true
-  },
-  {
-    "company": "Quadeye",
-    "role": "Intern: Quant Researcher (Gurugram)",
-    "deadline": null,
-    "url": "https://www.quadeye.com/jobs/199893000002318371/intern-quant-researcher?source=CareerSite",
-    "who": "Pursuing an engineering degree in CS or a related quantitative discipline; DSA + OOP; C++/C preferred",
-    "field": "quant",
-    "verified": true
-  },
-  {
-    "company": "Stripe",
-    "role": "Software Engineer, Intern: Bengaluru",
-    "deadline": null,
-    "url": "https://stripe.com/jobs/search?gh_jid=8031833",
-    "who": "Pursuing Bachelor's/Master's in CS, math or related; ≥1 year of university",
-    "field": "software-ai",
     "verified": true
   },
   {
@@ -666,15 +657,6 @@
     "verified": true
   },
   {
-    "company": "Quadeye",
-    "role": "Graduate: Trading Technology & Quant Research Engineer (Gurugram)",
-    "deadline": null,
-    "url": "https://www.quadeye.com/jobs/199893000000707783/graduate-trading-technology-quant-research-engineer?source=CareerSite",
-    "who": "freshers with up to one year's experience (final-year B.Tech students and recent graduates); batch year not stated",
-    "field": "quant",
-    "verified": true
-  },
-  {
     "company": "Tower Research Capital",
     "role": "Quantitative Trader/Researcher Graduate Programme 2027 (London)",
     "deadline": null,
@@ -774,33 +756,6 @@
     "verified": true
   },
   {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Software Eng (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/160484/",
-    "who": "students currently enrolled in a bachelor's in software engineering, CS or a related branch; graduates who have finished their degree do not meet the enrolment requirement",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Honeywell",
-    "role": "Intern (Bach) Data Engineering (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/160486/",
-    "who": "bachelor's-level students with basic data engineering knowledge and Python, Java or Scala; no stated year restriction; Bengaluru",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Quadeye",
-    "role": "Intern: Systems Engineer (Gurugram)",
-    "deadline": null,
-    "url": "https://www.quadeye.com/jobs/199893000002318430/intern-systems-engineer?source=CareerSite",
-    "who": "current CS or computer engineering students (or a close technical branch) with strong C++ or C and operating-systems basics; the posting names no year, so any year can apply, but it asks for a leading institution and graduates are outside it",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "company": "Synopsys",
     "role": "Apprentice (Technical-Engineer), Digital Library Characterization (Bengaluru)",
     "deadline": null,
@@ -865,15 +820,6 @@
   },
   {
     "company": "Google",
-    "role": "Software Engineer, AI/ML, PhD, Early Career, 2026",
-    "deadline": null,
-    "url": "https://www.google.com/about/careers/applications/jobs/results/127602843300307654-software-engineer-aiml-phd-early-career-2026",
-    "who": "CS/EE PhD graduates (or finishing PhDs) with a year of ML work, such as speech, RL or ML infrastructure; no PhD means you're out",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Google",
     "role": "Software Engineer, Fleet Analytics, PhD, Early Career, 2026",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/141496697866855110-software-engineer-fleet-analytics-phd-early-career-2026",
@@ -929,7 +875,7 @@
   {
     "company": "Techfest, IIT Bombay",
     "role": "OptiGuard: Smart Fiber Sensing Challenge",
-    "deadline": "2026-12-03",
+    "deadline": "2026-12-30",
     "url": "https://techfest.org/competitions/OptiGuard",
     "who": "undergraduate and postgraduate students (and researchers) with a valid institutional ID, any year, teams of three to five with a team lead; solo entries and school students cannot enter",
     "field": "hackathons",
@@ -1002,9 +948,99 @@
     "company": "SAP Labs India",
     "role": "Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics",
     "deadline": null,
-    "url": "https://jobs.sap.com/en/jobs/744000163962509/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/",
+    "url": "https://jobs.sap.com/en/jobs/744000164034508/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/",
     "who": "bachelor's or master's students in CS, IT, software or data science who have built an LLM, RAG or agent project, able to work hybrid in Bangalore; no graduation year is stated",
     "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Purdue University College of Engineering (USA)",
+    "role": "Purdue Summer Undergraduate Research Fellowship (SURF) 2027",
+    "deadline": "2026-12-15",
+    "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF",
+    "who": "Undergraduates pursuing their first bachelor's degree (BTech/BE/BS, any year before graduating) who have completed at least one semester with grades on a transcript by 15 December; first-years qualify only if a full semester is graded by then; anyone who already holds a bachelor's, and final-years who graduate before the programme, are out",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "company": "Squarepoint Capital",
+    "role": "Junior Quant Researcher - ML Alpha Research",
+    "deadline": null,
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464",
+    "who": "Quantitative background, includes advanced degrees in computer science, machine learning / NLP, statistics, signal processing, optimization, mathematics and related STEM",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "WorldQuant",
+    "role": "Quantitative Researcher - IPM (India)",
+    "deadline": null,
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4715001006",
+    "who": "Degree from a leading university in a quantitative or highly analytical field; ranked in the top 10% of bachelor's degree class; Python and C/C++ on Unix/Linux",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Texas Instruments India",
+    "role": "Digital Design - PD Engineer (TMG new-college-grad programme, Bengaluru)",
+    "deadline": "2026-12-15",
+    "url": "https://careers.ti.com/en/sites/CX/job/25018237",
+    "who": "B.Tech/B.E. graduates (and students finishing in 2027) in electrical, electronics or computer engineering with a 3.0/4.0 GPA or higher (about 7.5/10); no work experience asked; no master's needed. Anyone not in an EE/ECE-type branch is out.",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Texas Instruments India",
+    "role": "Design Verification Engr (entry level, Bengaluru)",
+    "deadline": "2026-12-16",
+    "url": "https://careers.ti.com/en/sites/CX/job/25018238",
+    "who": "B.Tech/B.E. graduates (and students finishing in 2027) in electrical, electronics or computer engineering with a 3.0/4.0 GPA or higher; the requirements list no experience and no master's. Other branches are out.",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Dev Engineer I, Amazon University Talent Acquisition (Bengaluru)",
+    "deadline": null,
+    "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
+    "who": "Bachelor's degree or above in computer science, computer engineering or related field; knowledge of data structures, algorithms, OO design; C/C++, Python, Java or Perl. The posting opens with: This role is intended for 2026 and 2025 graduates only.",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Google",
+    "role": "Software Engineer, PhD, Early Career 2026 (Bengaluru)",
+    "deadline": null,
+    "url": "https://www.google.com/about/careers/applications/jobs/results/120415858164933318-software-engineer-phd-early-career-2026",
+    "who": "PhD degree in Computer Science, Electrical Engineering or a related technical field; software development experience; C, C++, Python, Java or Golang",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Google",
+    "role": "Software Engineer, PhD, Early Career 2026 (Hyderabad)",
+    "deadline": null,
+    "url": "https://www.google.com/about/careers/applications/jobs/results/108281679147082438-software-engineer-phd-early-career-2026",
+    "who": "PhD degree in Computer Science, Electrical Engineering or a related technical field; software development experience; C, C++, Python, Java or Golang",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Adobe Research",
+    "role": "2027 Intern - Research PhD Intern: Bangalore",
+    "deadline": null,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016",
+    "who": "Students currently enrolled in a PhD in CS or a related field; undergraduates and master's-only students are not the target",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "GARC (Generalist Agent Research Collective) on Kaggle",
+    "role": "Generalist Gaming Agent",
+    "deadline": "2027-02-22",
+    "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+    "who": "anyone 18 or over with a Kaggle account who can build a game-playing AI agent, any year or branch, solo or in a team; under-18s cannot enter",
+    "field": "hackathons",
     "verified": true
   }
 ]

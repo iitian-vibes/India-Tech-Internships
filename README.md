@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**115 open** · Last updated: 27 Nov 2026, 18:20 IST · ⭐ Star to get updates
+**119 open** · Last updated: 28 Nov 2026, 17:31 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -18,11 +18,10 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Hudson River Trading | Software Engineering Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | open |
 | Citadel | Software Engineer: Intern \(Asia\) ✓ | See posting | [Apply](https://www.citadel.com/careers/details/software-engineer-intern-asia/) | open |
 | Two Sigma | Software Engineering Internship \(Summer 2027\), New York ✓ | New York | [Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineering-Internship-Summer-2027/14016) | open |
-| Stripe | Software Engineer, Intern: Bengaluru ✓ | Bengaluru | [Apply](https://stripe.com/jobs/search?gh_jid=8031833) | open |
 | Google | Software Engineering PhD Intern: Summer 2027 ✓ | See posting | [Apply](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) | open |
 | Google | Software Engineer, PhD, Early Career 2026 \(Bengaluru / Hyderabad\) ✓ | Bengaluru | [Apply](https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026) | open |
 | Google | Software Engineer, PhD, Early Career, Networking, 2026 Start ✓ | See posting | [Apply](https://www.google.com/about/careers/applications/jobs/results/126485952255140550-software-engineer-phd-early-career-networking-2026-start) | open |
-| Google | +4 more at Google |  | [Careers](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) |  |
+| Google | +5 more at Google |  | [Careers](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) |  |
 | Qualcomm India | 2027 Campus Hire: Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719783573) | open |
 | Qualcomm India | 2027 Campus Hire: Associate Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719784235) | open |
 | Wadhwani AI | Machine Learning Analyst / AMLS: Delhi ✓ | Delhi | [Apply](https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005875356/Associate-ML-Scientist-I) | open |
@@ -36,12 +35,11 @@ Prestigious internships, hackathons and competitions for engineering students in
 | IBM | IBM Research / Software Innovation Lab India Summer Internship 2027 ✓ | India | [Apply](https://careers.ibm.com/careers/JobDetail?jobId=137471) | open |
 | Rubrik | Software Engineer \(CPD\) - Winter Intern ✓ | See posting | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | open |
 | Rubrik | Software Engineer \(UI\) - Winter Intern ✓ | See posting | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | open |
-| Honeywell | Intern Bachelors Software Eng \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/160484/) | open |
-| Honeywell | Intern \(Bach\) Data Engineering \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/160486/) | open |
-| Quadeye | Intern: Systems Engineer \(Gurugram\) ✓ | Gurugram | [Apply](https://www.quadeye.com/jobs/199893000002318430/intern-systems-engineer?source=CareerSite) | open |
 | American Express | Technology Apprentice, 12 months \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016647) | open |
 | Amazon | Data Scientist I: 6-month Intern \(Chennai\) ✓ | Chennai | [Apply](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | open |
-| SAP Labs India | Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics ✓ | See posting | [Apply](https://jobs.sap.com/en/jobs/744000163962509/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/) | open |
+| Amazon | Software Dev Engineer I, Amazon University Talent Acquisition \(Bengaluru\) ✓ | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) | open |
+| SAP Labs India | Diploma Student / Intern-SAP & AI Development Intern – Oil & Gas Field Logistics ✓ | See posting | [Apply](https://jobs.sap.com/en/jobs/744000164034508/diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics/) | open |
+| Adobe Research | 2027 Intern - Research PhD Intern: Bangalore ✓ | Bangalore | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016) | open |
 
 ## 📈 Quant
 
@@ -49,9 +47,9 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 51d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 115d |
-| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 142d |
+| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 52d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 116d |
+| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 143d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | IMC Trading | Quantitative Trader Intern 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4941205101) | open |
 | IMC Trading | Machine Learning Engineer Intern: Summer 2027 ✓ | See posting | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) | open |
@@ -69,8 +67,6 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Two Sigma | Quantitative Researcher Intern: 2027 Summer, New York ✓ | New York | [Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945) | open |
 | Da Vinci Derivatives | Quant Trading Intern: Amsterdam \(2028 graduates\) ✓ | Amsterdam | [Apply](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) | open |
 | Da Vinci Derivatives | Graduate Quant: Amsterdam ✓ | Amsterdam | [Apply](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101) | open |
-| Quadeye | Intern: Quant Researcher \(Gurugram\) ✓ | Gurugram | [Apply](https://www.quadeye.com/jobs/199893000002318371/intern-quant-researcher?source=CareerSite) | open |
-| Quadeye | Graduate: Trading Technology & Quant Research Engineer \(Gurugram\) ✓ | Gurugram | [Apply](https://www.quadeye.com/jobs/199893000000707783/graduate-trading-technology-quant-research-engineer?source=CareerSite) | open |
 | Goldman Sachs | New Analyst Program: India \(2027 batch\) ✓ | India | [Apply](https://www.goldmansachs.com/careers/students/programs-and-internships/india/new-analyst-program) | open |
 | Graviton Research Capital | Graduate Central Execution Trader: Singapore ✓ | Singapore | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8862376002) | open |
 | Graviton Research Capital | Quantitative Researcher: 2027 Graduates \(Amsterdam / London / New York / Singapore\) ✓ | Amsterdam | [Apply](https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002) | open |
@@ -80,7 +76,9 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Qube Research & Technologies | 2027 Internship or Graduate, Quantitative Research and Trading \(Hong Kong / Singapore / Shanghai / Beijing\) ✓ | Hong Kong | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) | open |
 | Squarepoint Capital | Junior Quant Researcher \(incl. Bangalore\) ✓ | Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376) | open |
 | Squarepoint Capital | Intern Quant Researcher \(London / Paris / New York / Singapore / Hong Kong\) ✓ | London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | open |
+| Squarepoint Capital | Junior Quant Researcher - ML Alpha Research ✓ | See posting | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | open |
 | WorldQuant | Quantitative Researcher \(Mumbai\) ✓ | Mumbai | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4673030006) | open |
+| WorldQuant | Quantitative Researcher - IPM \(India\) ✓ | India | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4715001006) | open |
 
 ## ⚙️ Core Engineering
 
@@ -100,6 +98,8 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Meta | ASIC Engineer Intern, Design: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/1631077978652493) | open |
 | Synopsys | Apprentice \(Technical-Engineer\), Digital Library Characterization \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/apprentice-technical-engineer/44408/102584673248) | open |
 | Honeywell | Intern Bachelors Hardware Eng \(Hyderabad\) ✓ | Hyderabad | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/161548/) | open |
+| Texas Instruments India | Digital Design - PD Engineer \(TMG new-college-grad programme, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018237) | closes 15 Dec |
+| Texas Instruments India | Design Verification Engr \(entry level, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018238) | closes 16 Dec |
 
 ## 🔬 Research
 
@@ -112,6 +112,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Caltech Student-Faculty Programs \(USA\) | Caltech SURF 2027 ✓ | See posting | [Apply](https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information) | closes 22 Feb |
 | Amgen Foundation \(hosts: Kyoto, UTokyo, NUS, Tsinghua, IIIT Hyderabad\) | Amgen Scholars Asia 2027 ✓ | See posting | [Apply](https://amgenscholars.com/asia-program/) | closes 1 Feb |
 | University of Tokyo Graduate School of Science | UTokyo UTRIP 2027 ✓ | See posting | [Apply](https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/) | closes 25 Dec |
+| University of Tokyo Graduate School of Frontier Sciences | UTSIP Kashiwa 2027 ✓ | See posting | [Apply](https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/how_to_apply/) | closes 13 Jan |
 | CERN | CERN Summer Student Programme 2027 ✓ | See posting | [Apply](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/) | closes 21 Jan |
 | CERN | CERN openlab Summer Student Programme 2027 ✓ | See posting | [Apply](https://careers.cern/jobs/cern-openlab-summer-student-programme-2026/) | closes 21 Jan |
 | Indian Academy of Sciences / INSA / NASI | Science Academies' Summer Research Fellowship Programme \(SRFP\) 2027 ✓ | See posting | [Apply](https://webjapps.ias.ac.in/fellowship2027/) | closes 30 Nov |
@@ -121,6 +122,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Carnegie Mellon University Robotics Institute \(USA\) | CMU Robotics Institute Summer Scholars \(RISS\) 2027 ✓ | See posting | [Apply](https://riss.ri.cmu.edu/apply/) | closes 20 Jan |
 | Okinawa Institute of Science and Technology \(Japan\) | OIST Research Internship, Fall 2027 round ✓ | See posting | [Apply](https://www.oist.jp/admissions/research-internship/apply-research-internship) | closes 15 Apr |
 | International Centre for Theoretical Sciences \(ICTS-TIFR\), Bengaluru | ICTS-TIFR S. N. Bhatt Memorial Excellence Fellowship Program 2027 ✓ | See posting | [Apply](https://www.icts.res.in/academic/summer-research-program) | closes 15 Dec |
+| Purdue University College of Engineering \(USA\) | Purdue Summer Undergraduate Research Fellowship \(SURF\) 2027 ✓ | See posting | [Apply](https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF) | closes 15 Dec |
 
 ## 🏆 Hackathons & competitions
 
@@ -143,18 +145,18 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Atlassian | Codegeist 2026 ✓ | See posting | [Apply](https://codegeist2026.devpost.com/) | closes 22 Dec |
 | Reddit | Reddit's Game of the Day Hackathon ✓ | See posting | [Apply](https://redditgameofday2026.devpost.com/) | closes 8 Dec |
 | Techfest, IIT Bombay | Anveshak: Open-World Object Detection for Remote Sensing ✓ | See posting | [Apply](https://techfest.org/competitions/Anveshak) | closes 30 Nov |
-| Techfest, IIT Bombay | OptiGuard: Smart Fiber Sensing Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/OptiGuard) | closes 3 Dec |
+| Techfest, IIT Bombay | OptiGuard: Smart Fiber Sensing Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/OptiGuard) | closes 30 Dec |
 | Techfest, IIT Bombay \(with Rezolve Labs\) | AgentX: The Agentic Commerce Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/agentx) | closes 30 Nov |
 | Techfest, IIT Bombay with Voltas | The Future-Cool Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/future-cool-challenge) | closes 30 Nov |
 | Cloud9 Esports \(with JetBrains\) | Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 ✓ | See posting | [Apply](https://cloud9.devpost.com/) | closes 12 Jan |
 | IIT Madras, Centre for Cybersecurity, Trust and Reliability \(CyStar\) | Protocol Zero: Boot \| Hack \| CTF ✓ | See posting | [Apply](https://cystar.iitm.ac.in/protocol-zero-boot-hack-ctf/) | closes 2 Dec |
+| GARC \(Generalist Agent Research Collective\) on Kaggle | Generalist Gaming Agent ✓ | See posting | [Apply](https://www.kaggle.com/competitions/generalist-gaming-agent) | closes 22 Feb |
 
 ## 🔒 Recently closed
 
 - ~~Product User Research, Intern~~ at Sarvam AI (closed 2026-11-27)
 - ~~Software Engineer, Intern~~ at Stripe (closed 2026-11-26)
 - ~~Software Engineer, New Grad~~ at Stripe (closed 2026-11-26)
-- ~~Backend - Intern \( SEA & Europe\)~~ at Paytm (closed 2026-11-20)
 
 ---
 
