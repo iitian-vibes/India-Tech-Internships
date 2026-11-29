@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:01:59.718Z",
+  "updated_at": "2026-11-29T12:15:57.280Z",
   "counts": {
     "india": 0,
     "remote": 0,
@@ -53,7 +53,7 @@
     "squarepoint-capital": 88,
     "worldquant": 78,
     "alphagrep": 12,
-    "qrt-qube-research-and-technologies": 207,
+    "qrt-qube-research-and-technologies": 208,
     "maven-securities": 31,
     "nk-securities": 15,
     "gitlab": 244,
@@ -61,7 +61,7 @@
     "vercel": 85,
     "grafana-labs": 137,
     "canonical": 319,
-    "elastic": 369,
+    "elastic": 376,
     "cloudflare": 532,
     "stripe": 771,
     "twilio": 114,
@@ -88,7 +88,7 @@
     "uniphore": 16,
     "fractal-analytics": 28,
     "postman": 15,
-    "swiggy": 152,
+    "swiggy": 151,
     "myntra": 0,
     "nykaa": 0,
     "xpressbees": 0,
