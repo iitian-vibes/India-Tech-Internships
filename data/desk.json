@@ -1,14 +1,5 @@
 [
   {
-    "company": "EPFL School of Computer & Communication Sciences",
-    "role": "Summer@EPFL (IC) 2027",
-    "deadline": "2026-11-29",
-    "url": "https://summer.epfl.ch/",
-    "who": "Bachelor's and master's students in computer science, computer engineering, telecommunications or electrical engineering; international students (outside EPFL) only. Second year and up in practice; first years have too little coursework to be competitive",
-    "field": "research",
-    "verified": true
-  },
-  {
     "company": "ETH Zurich, Dept of Computer Science",
     "role": "ETH Zurich Student Summer Research Fellowship 2027",
     "deadline": "2026-12-16",
@@ -1041,6 +1032,51 @@
     "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
     "who": "anyone 18 or over with a Kaggle account who can build a game-playing AI agent, any year or branch, solo or in a team; under-18s cannot enter",
     "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors Software Eng (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161770/",
+    "who": "students currently enrolled in a bachelor's in software engineering, CS or a related branch; graduates who have finished the degree do not meet the enrolment requirement",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors AI (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161771/",
+    "who": "students currently enrolled in a bachelor's degree (CS, AI/data or related); people who have already graduated are outside the 'Intern Bachelors' track",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Quadeye",
+    "role": "2027 Graduate - Systems Engineer (Gurgaon)",
+    "deadline": null,
+    "url": "https://www.quadeye.com/jobs/8/2027-graduate-systems-engineer",
+    "who": "final-year engineering students graduating in 2027 in CS or a related branch with CGPA 8.5+ and no active backlogs; other batches and lower CGPAs are not eligible",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Quadeye",
+    "role": "2027 Graduate - Quantitative Researcher (Gurgaon)",
+    "deadline": null,
+    "url": "https://www.quadeye.com/jobs/9/2027-graduate-quantitative-researcher",
+    "who": "final-year B.Tech/dual-degree students graduating in 2027 in CSE, MnC, EE or a related quantitative branch with CGPA 8.5+ and no active backlogs; other batches are not eligible",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Synopsys",
+    "role": "Library Validation Apprentice (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.synopsys.com/job/bengaluru/library-validation-apprentice/44408/103777668624",
+    "who": "graduates with a bachelor's in electronics or CS (or equivalent experience); current students without a finished degree are outside it",
+    "field": "core",
     "verified": true
   }
 ]
