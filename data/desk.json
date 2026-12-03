@@ -864,15 +864,6 @@
     "verified": true
   },
   {
-    "company": "Amazon",
-    "role": "Data Scientist I: 6-month Intern (Chennai)",
-    "deadline": null,
-    "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern",
-    "who": "Master's and PhD students (preferred) and final-year undergrads in CS, engineering, statistics or maths who can spend six months in Chennai; first and second years are a poor fit.",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "company": "IIT Madras, Centre for Cybersecurity, Trust and Reliability (CyStar)",
     "role": "Protocol Zero: Boot | Hack | CTF",
     "deadline": "2026-12-02",
@@ -1032,6 +1023,15 @@
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Digital-Security_JR10449628",
     "who": "Current BTech/BE or MTech/MS students in CS, IT, cybersecurity or a related branch who can do six months full-time from January 2027; graduates are not eligible.",
     "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Twilio",
+    "role": "Twilio Voice AI Hackathon",
+    "deadline": "2027-01-25",
+    "url": "https://twilio.devpost.com/",
+    "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
+    "field": "hackathons",
     "verified": true
   }
 ]
