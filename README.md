@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**118 open** · Last updated: 3 Dec 2026, 08:15 IST · ⭐ Star to get updates
+**117 open** · Last updated: 4 Dec 2026, 10:07 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -48,9 +48,9 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 57d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 121d |
-| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 148d |
+| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 58d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 122d |
+| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 149d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | IMC Trading | Quantitative Trader Intern 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4941205101) | open |
 | IMC Trading | Machine Learning Engineer Intern: Summer 2027 ✓ | See posting | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) | open |
@@ -147,15 +147,12 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Reddit | Reddit's Game of the Day Hackathon ✓ | See posting | [Apply](https://redditgameofday2026.devpost.com/) | closes 8 Dec |
 | Techfest, IIT Bombay | OptiGuard: Smart Fiber Sensing Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/OptiGuard) | closes 30 Dec |
 | Cloud9 Esports \(with JetBrains\) | Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 ✓ | See posting | [Apply](https://cloud9.devpost.com/) | closes 12 Jan |
-| IIT Madras, Centre for Cybersecurity, Trust and Reliability \(CyStar\) | Protocol Zero: Boot \| Hack \| CTF ✓ | See posting | [Apply](https://cystar.iitm.ac.in/protocol-zero-boot-hack-ctf/) | closes 2 Dec |
 | GARC \(Generalist Agent Research Collective\) on Kaggle | Generalist Gaming Agent ✓ | See posting | [Apply](https://www.kaggle.com/competitions/generalist-gaming-agent) | closes 22 Feb |
 | Twilio | Twilio Voice AI Hackathon ✓ | See posting | [Apply](https://twilio.devpost.com/) | closes 25 Jan |
 
 ## 🔒 Recently closed
 
 - ~~Product User Research, Intern~~ at Sarvam AI (closed 2026-11-27)
-- ~~Software Engineer, Intern~~ at Stripe (closed 2026-11-26)
-- ~~Software Engineer, New Grad~~ at Stripe (closed 2026-11-26)
 
 ---
 
