@@ -27,6 +27,15 @@
     "verified": true
   },
   {
+    "company": "Max Planck Institute for Astronomy",
+    "role": "MPIA Heidelberg Summer Internship 2027",
+    "deadline": "2027-01-14",
+    "url": "https://www.mpia.de/en/careers/internships/summer",
+    "who": "second and third year bachelor's students from India (four semesters done by May 2027), master's students, and final years only if your degree is awarded after the internship ends; first years cannot get the visa, and PhD students or anyone with a master's from 2025 or earlier cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
     "company": "University of Tokyo Graduate School of Science",
     "role": "UTokyo UTRIP 2027",
     "deadline": "2026-12-25",
@@ -78,15 +87,6 @@
     "url": "https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002",
     "who": "Students; 'a top-notch programmer'",
     "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "IMC Trading",
-    "role": "Quantitative Trader Intern 2027 (Hong Kong)",
-    "deadline": null,
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941205101",
-    "who": "Penultimate year; STEM/Finance/Econ with Distinction average",
-    "field": "quant",
     "verified": true
   },
   {
@@ -451,15 +451,6 @@
   },
   {
     "company": "Meta",
-    "role": "ASIC Engineer Intern, Implementation: Bangalore",
-    "deadline": null,
-    "url": "https://www.metacareers.com/profile/job_details/1046140895105013",
-    "who": "current students in EE, ECE, computer engineering or a related branch (bachelor's, master's or PhD) who will return to their degree after the internship; graduates are not eligible",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "company": "Meta",
     "role": "ASIC Engineer Intern, Design Verification: Bangalore",
     "deadline": null,
     "url": "https://www.metacareers.com/profile/job_details/1123459746795309",
@@ -472,15 +463,6 @@
     "role": "ASIC Engineer Intern - Infra Silicon Enablement: Bangalore",
     "deadline": null,
     "url": "https://www.metacareers.com/profile/job_details/939474918844068",
-    "who": "current students in EE, ECE, computer engineering or a related branch (bachelor's, master's or PhD) who will return to their degree after the internship; graduates are not eligible",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "company": "Meta",
-    "role": "ASIC Engineer Intern, Design: Bangalore",
-    "deadline": null,
-    "url": "https://www.metacareers.com/profile/job_details/1631077978652493",
     "who": "current students in EE, ECE, computer engineering or a related branch (bachelor's, master's or PhD) who will return to their degree after the internship; graduates are not eligible",
     "field": "core",
     "verified": true
@@ -518,15 +500,6 @@
     "deadline": null,
     "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002",
     "who": "PhD students graduating in 2028 only",
-    "field": "quant",
-    "verified": true
-  },
-  {
-    "company": "IMC Trading",
-    "role": "Quantitative Research Intern 2027 (Hong Kong)",
-    "deadline": null,
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4941208101",
-    "who": "students who have started their penultimate year (third years on a 4-year B.Tech, first-year master's) and can start May/June 2027",
     "field": "quant",
     "verified": true
   },
@@ -693,15 +666,6 @@
     "verified": true
   },
   {
-    "company": "Kiro (Amazon Web Services)",
-    "role": "Kiroween 2026",
-    "deadline": "2026-12-04",
-    "url": "https://kiroween.devpost.com/",
-    "who": "anyone 18+ in India, solo or a team of up to three; all-student teams can also win the student prizes; only projects started on or after 30 October count",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "company": "Cars24",
     "role": "Technology Intern, Software Engineering (Builder - Apprentice, Backend): Gurgaon",
     "deadline": null,
@@ -711,28 +675,10 @@
     "verified": true
   },
   {
-    "company": "Google",
-    "role": "Student Researcher, 2027",
-    "deadline": "2026-12-04",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027",
-    "who": "Bachelor's, Master's and PhD students in CS, stats, maths, OR, economics, linguistics or natural sciences who already have some research or project experience in a CS area; you must be enrolled and based in India for the whole project. Graduates who have left their degree cannot apply.",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Rubrik",
-    "role": "Software Engineer (CPD) - Winter Intern",
-    "deadline": null,
-    "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
-    "who": "final-year students graduating in 2027 from circuital branches (CS, ECE, EE and similar) with CGPA 8+, free for Jan-May 2027 onsite in Bangalore; non-circuital branches and other batch years are excluded",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "company": "Synopsys",
-    "role": "Apprentice (Technical-Engineer), Digital Library Characterization (Bengaluru)",
+    "role": "Digital Design Apprenticeship (Standard Cell Library Characterization), Digital Library Characterization (Bengaluru)",
     "deadline": null,
-    "url": "https://careers.synopsys.com/job/bengaluru/apprentice-technical-engineer/44408/102584673248",
+    "url": "https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248",
     "who": "ECE (or related) B.E/B.Tech graduates of 2025 or 2026 who are not working full-time and have no M.Tech; current students, M.Tech holders and older batches are excluded",
     "field": "core",
     "verified": true
@@ -770,15 +716,6 @@
     "deadline": null,
     "url": "https://careers.qualcomm.com/careers/job/446720933788",
     "who": "2027 graduates and fresh/early-career engineers (0–3 years) with a B.Tech or M.Tech in CS, ECE, EE or computer engineering from a Tier 1 or Tier 2 institute; not for first-to-third-years",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Hardware Eng (Hyderabad)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161548/",
-    "who": "students currently enrolled in a bachelor's in electrical engineering or a related branch; graduates who have finished the degree do not meet the enrolment requirement",
     "field": "core",
     "verified": true
   },
@@ -963,24 +900,6 @@
     "verified": true
   },
   {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Software Eng (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161770/",
-    "who": "students currently enrolled in a bachelor's in software engineering, CS or a related branch; graduates who have finished the degree do not meet the enrolment requirement",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Honeywell",
-    "role": "Intern Bachelors AI (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161771/",
-    "who": "students currently enrolled in a bachelor's degree (CS, AI/data or related); people who have already graduated are outside the 'Intern Bachelors' track",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "company": "Quadeye",
     "role": "2027 Graduate - Systems Engineer (Gurgaon)",
     "deadline": null,
@@ -999,28 +918,64 @@
     "verified": true
   },
   {
-    "company": "Synopsys",
-    "role": "Library Validation Apprentice (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.synopsys.com/job/bengaluru/library-validation-apprentice/44408/103777668624",
-    "who": "graduates with a bachelor's in electronics or CS (or equivalent experience); current students without a finished degree are outside it",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "company": "Airbus India",
-    "role": "Airbus India Cybersecurity Intern (Digital Security)",
-    "deadline": null,
-    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Digital-Security_JR10449628",
-    "who": "Current BTech/BE or MTech/MS students in CS, IT, cybersecurity or a related branch who can do six months full-time from January 2027; graduates are not eligible.",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "company": "Twilio",
     "role": "Twilio Voice AI Hackathon",
     "deadline": "2027-01-25",
     "url": "https://twilio.devpost.com/",
+    "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "Jump Trading",
+    "role": "Campus AI/ML Researcher (Intern): Hong Kong / Shanghai / Singapore",
+    "deadline": null,
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
+    "who": "Researchers with demonstrated ability to apply machine learning; interested in working in Asia full-time after graduation; international students encouraged",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Qube Research & Technologies",
+    "role": "2027 Internship or Graduate, Software Engineer and Quantitative Developer (Hong Kong / Singapore)",
+    "deadline": null,
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002",
+    "who": "Penultimate or final-year students completing a bachelor's or master's",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors Software Eng (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161703/",
+    "who": "students currently enrolled in a bachelor's in software engineering, CS or a related branch; people who have already finished the degree do not meet the enrolment requirement",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors Hardware Eng (ECE) (Hyderabad)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161644/",
+    "who": "students currently enrolled in a bachelor's in electrical / electronics engineering or a related branch; graduates do not meet the enrolment requirement",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Qualcomm India",
+    "role": "Engineer, RF SW (M.Tech, Communication background, 2025/26 batch), Hyderabad",
+    "deadline": null,
+    "url": "https://careers.qualcomm.com/careers/job/446721218767",
+    "who": "ECE / communications M.Tech and B.Tech graduates of the 2025 or 2026 batch with 0 to 1 years of experience; final-year students graduating 2027 should use the 2027 Campus Hire postings",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Cognizant",
+    "role": "Open Agentic Web Challenge",
+    "deadline": "2027-01-11",
+    "url": "https://cognizant-agenticweb.devpost.com/",
     "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
     "field": "hackathons",
     "verified": true
