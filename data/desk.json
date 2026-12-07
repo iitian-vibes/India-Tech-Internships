@@ -979,5 +979,32 @@
     "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
     "field": "hackathons",
     "verified": true
+  },
+  {
+    "company": "Pune Institute of Computer Technology (PICT)",
+    "role": "TechFiesta '27 Hackathon",
+    "deadline": "2026-12-20",
+    "url": "https://techfiesta.pict.edu/",
+    "who": "any college student, any year and branch, in a team of up to six; school students are not covered",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "BranchOut!",
+    "role": "HackOut! 2027: Technology for Good",
+    "deadline": "2027-02-01",
+    "url": "https://hackout-branchout.devpost.com/",
+    "who": "school students in classes 9–12 only, teams of two to four; anyone who finishes school before 31 January 2027 or is in college is out",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "Microsoft India",
+    "role": "Software Engineer Apprenticeship (2026 graduates)",
+    "deadline": null,
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190",
+    "who": "2026 B.Tech/BE graduates in CS or a related branch who have never held a full-time job; current students and 2027 batch are not eligible",
+    "field": "software-ai",
+    "verified": true
   }
 ]
