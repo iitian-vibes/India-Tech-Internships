@@ -306,15 +306,6 @@
     "verified": true
   },
   {
-    "company": "Enveda / Kaggle",
-    "role": "Kaggle: Enveda CASMI 2026: Molecule ID From Mass Spectra",
-    "deadline": "2026-12-07",
-    "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-    "who": "any year, anywhere, solo or in a team, no degree or affiliation required; chemistry/ML crossover suits chem, ChemE and bio-tech students",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "company": "Institute of Science and Technology Austria (ISTA)",
     "role": "ISTA Scientific Internship (year-round)",
     "deadline": null,
@@ -1005,6 +996,33 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190",
     "who": "2026 B.Tech/BE graduates in CS or a related branch who have never held a full-time job; current students and 2027 batch are not eligible",
     "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Stripe",
+    "role": "Software Engineer, New Grad",
+    "deadline": null,
+    "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+    "who": "Final-year CS (or closely related) B.Tech/M.Tech students graduating by summer 2027, and recent graduates with no more than 18 months of full-time experience; third years and below are too early",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Synopsys",
+    "role": "Analog/Mixed-Signal Design Apprenticeship (Hyderabad)",
+    "deadline": null,
+    "url": "https://careers.synopsys.com/job/hyderabad/analog-mixed-signal-design-apprenticeship/44408/104077200160",
+    "who": "M.Tech/MS students in VLSI or Microelectronics currently enrolled at an IIT or NIT; B.Tech students and master's students at other institutes are excluded",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Synopsys",
+    "role": "VLSI Digital Design and Verification Apprenticeship (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552",
+    "who": "ECE (or related) B.E/B.Tech graduates of 2025 or 2026 with no M.Tech or PG diploma; current students and older batches are excluded",
+    "field": "core",
     "verified": true
   }
 ]

@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**116 open** · Last updated: 7 Dec 2026, 19:24 IST · ⭐ Star to get updates
+**119 open** · Last updated: 8 Dec 2026, 20:12 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -14,7 +14,8 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Stripe | Software Engineer, New Grad | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 40d |
+| Uniphore | Full Stack AI Engineer \(Internship\) | India - Bangalore | [Apply](https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1) | 1d |
+| Stripe | Software Engineer, New Grad ✓ | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 41d |
 | Jane Street | Software Engineer: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002) | open |
 | Hudson River Trading | Software Engineering Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | open |
 | Citadel | Software Engineer: Intern \(Asia\) ✓ | See posting | [Apply](https://www.citadel.com/careers/details/software-engineer-intern-asia/) | open |
@@ -48,9 +49,9 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 61d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 125d |
-| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 152d |
+| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 62d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 126d |
+| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 153d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | Hudson River Trading | Algorithm Development \(Quant Research & Trading\) Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | open |
 | Hudson River Trading | Algorithm Developer \(Quant Research & Trading\): 2027 Grads ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | open |
@@ -97,6 +98,8 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Meta | ASIC Engineer Intern, Design Verification: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/1123459746795309) | open |
 | Meta | ASIC Engineer Intern - Infra Silicon Enablement: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/939474918844068) | open |
 | Synopsys | Digital Design Apprenticeship \(Standard Cell Library Characterization\), Digital Library Characterization \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248) | open |
+| Synopsys | Analog/Mixed-Signal Design Apprenticeship \(Hyderabad\) ✓ | Hyderabad | [Apply](https://careers.synopsys.com/job/hyderabad/analog-mixed-signal-design-apprenticeship/44408/104077200160) | open |
+| Synopsys | VLSI Digital Design and Verification Apprenticeship \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552) | open |
 | Texas Instruments India | Digital Design - PD Engineer \(TMG new-college-grad programme, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018237) | closes 15 Dec |
 | Texas Instruments India | Design Verification Engr \(entry level, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018238) | closes 16 Dec |
 | Honeywell | Intern Bachelors Hardware Eng \(ECE\) \(Hyderabad\) ✓ | Hyderabad | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/161644/) | open |
@@ -132,7 +135,6 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Major League Hacking | MLH Fellowship ✓ | See posting | [Apply](https://fellowship.mlh.io/) | open |
 | Tata Consultancy Services | TCS CodeVita Season 14 ✓ | See posting | [Apply](https://codevita.tcsapps.com/) | open |
 | Microsoft | Microsoft Imagine Cup 2027 ✓ | See posting | [Apply](https://imaginecup.microsoft.com/en-us) | closes 28 Feb |
-| Enveda / Kaggle | Kaggle: Enveda CASMI 2026: Molecule ID From Mass Spectra ✓ | See posting | [Apply](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) | closes 7 Dec |
 | National Football League / Kaggle | Kaggle: NFL Big Data Bowl 2027 ✓ | See posting | [Apply](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | closes 6 Jan |
 | Google Quantum AI \(on Kaggle\) | Kaggle: Google Quantum AI – Verifiable Quantum Circuit Compilation ✓ | See posting | [Apply](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | closes 13 Jan |
 | Kaggle | Kaggle: Name That LLM ✓ | See posting | [Apply](https://www.kaggle.com/competitions/name-that-llm) | closes 6 Jan |

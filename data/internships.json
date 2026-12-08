@@ -58,5 +58,20 @@
     "source": "greenhouse",
     "first_seen": "2026-12-07",
     "field": "software-ai"
+  },
+  {
+    "id": "uniphore:workday:JR101257",
+    "company": "Uniphore",
+    "company_slug": "uniphore",
+    "role": "Full Stack AI Engineer (Internship)",
+    "location": "India - Bangalore",
+    "section": "india",
+    "url": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1",
+    "posted": "2026-12-07",
+    "batch": "Any",
+    "stipend": null,
+    "source": "workday",
+    "first_seen": "2026-12-08",
+    "field": "software-ai"
   }
 ]
