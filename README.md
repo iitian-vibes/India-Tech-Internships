@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**119 open** · Last updated: 9 Dec 2026, 22:34 IST · ⭐ Star to get updates
+**118 open** · Last updated: 11 Dec 2026, 00:07 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -14,8 +14,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Uniphore | Full Stack AI Engineer \(Internship\) | India - Bangalore | [Apply](https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1) | 2d |
-| Stripe | Software Engineer, New Grad ✓ | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 42d |
+| Stripe | Software Engineer, New Grad ✓ | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 44d |
 | Jane Street | Software Engineer: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002) | open |
 | Hudson River Trading | Software Engineering Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | open |
 | Citadel | Software Engineer: Intern \(Asia\) ✓ | See posting | [Apply](https://www.citadel.com/careers/details/software-engineer-intern-asia/) | open |
@@ -49,9 +48,8 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 63d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 127d |
-| Flow Traders | Quantitative Trading Intern Summer 2027 | New York \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | 154d |
+| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 65d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 129d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | Hudson River Trading | Algorithm Development \(Quant Research & Trading\) Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | open |
 | Hudson River Trading | Algorithm Developer \(Quant Research & Trading\): 2027 Grads ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | open |
@@ -103,6 +101,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Texas Instruments India | Digital Design - PD Engineer \(TMG new-college-grad programme, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018237) | closes 15 Dec |
 | Texas Instruments India | Design Verification Engr \(entry level, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018238) | closes 16 Dec |
 | Honeywell | Intern Bachelors Hardware Eng \(ECE\) \(Hyderabad\) ✓ | Hyderabad | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/161644/) | open |
+| Honeywell | Intern Bachelors Embedded Eng \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.honeywell.com/en/sites/Honeywell/job/163665/) | open |
 
 ## 🔬 Research
 
@@ -142,7 +141,6 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Kaggle | Kaggle: Santa 2026 - The Elf Calculator ✓ | See posting | [Apply](https://www.kaggle.com/competitions/santa-2026) | closes 21 Jan |
 | Google \(Google Cloud AI Research\) / Kaggle | Kaggle: Google: Agent Harness on Physical-Engineering's Last Exam ✓ | See posting | [Apply](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | closes 5 Jan |
 | Atlassian | Codegeist 2026 ✓ | See posting | [Apply](https://codegeist2026.devpost.com/) | closes 22 Dec |
-| Reddit | Reddit's Game of the Day Hackathon ✓ | See posting | [Apply](https://redditgameofday2026.devpost.com/) | closes 8 Dec |
 | Techfest, IIT Bombay | OptiGuard: Smart Fiber Sensing Challenge ✓ | See posting | [Apply](https://techfest.org/competitions/OptiGuard) | closes 30 Dec |
 | Cloud9 Esports \(with JetBrains\) | Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 ✓ | See posting | [Apply](https://cloud9.devpost.com/) | closes 12 Jan |
 | GARC \(Generalist Agent Research Collective\) on Kaggle | Generalist Gaming Agent ✓ | See posting | [Apply](https://www.kaggle.com/competitions/generalist-gaming-agent) | closes 22 Feb |
@@ -150,10 +148,12 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Cognizant | Open Agentic Web Challenge ✓ | See posting | [Apply](https://cognizant-agenticweb.devpost.com/) | closes 11 Jan |
 | Pune Institute of Computer Technology \(PICT\) | TechFiesta '27 Hackathon ✓ | See posting | [Apply](https://techfiesta.pict.edu/) | closes 20 Dec |
 | BranchOut\! | HackOut\! 2027: Technology for Good ✓ | See posting | [Apply](https://hackout-branchout.devpost.com/) | closes 1 Feb |
+| IIT Madras \(CoERS / RBG Labs\) | Road Safety Innovation Challenge and Hackathon 2027 ✓ | See posting | [Apply](https://coers.iitm.ac.in/road-safety-hackathon-2027/) | closes 20 Dec |
 
 ## 🔒 Recently closed
 
-_None in the last 7 days._
+- ~~Quantitative Trading Intern Summer 2027~~ at Flow Traders (closed 2026-12-11)
+- ~~Full Stack AI Engineer \(Internship\)~~ at Uniphore (closed 2026-12-11)
 
 ---
 

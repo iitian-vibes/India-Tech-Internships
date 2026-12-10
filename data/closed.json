@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "flow-traders:greenhouse:8047166",
+    "company": "Flow Traders",
+    "company_slug": "flow-traders",
+    "role": "Quantitative Trading Intern Summer 2027",
+    "location": "New York",
+    "section": "abroad",
+    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
+    "posted": "2026-07-08",
+    "batch": "2028",
+    "stipend": null,
+    "source": "greenhouse",
+    "first_seen": "2026-10-13",
+    "field": "quant",
+    "closed_at": "2026-12-11"
+  },
+  {
+    "id": "uniphore:workday:JR101257",
+    "company": "Uniphore",
+    "company_slug": "uniphore",
+    "role": "Full Stack AI Engineer (Internship)",
+    "location": "India - Bangalore",
+    "section": "india",
+    "url": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1",
+    "posted": "2026-12-07",
+    "batch": "Any",
+    "stipend": null,
+    "source": "workday",
+    "first_seen": "2026-12-08",
+    "field": "software-ai",
+    "closed_at": "2026-12-11"
+  }
+]

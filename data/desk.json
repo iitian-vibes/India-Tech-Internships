@@ -747,15 +747,6 @@
     "verified": true
   },
   {
-    "company": "Reddit",
-    "role": "Reddit's Game of the Day Hackathon",
-    "deadline": "2026-12-08",
-    "url": "https://redditgameofday2026.devpost.com/",
-    "who": "anyone 18+ in India, any year or branch, solo or in a team; open to graduates and professionals as well",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "company": "Techfest, IIT Bombay",
     "role": "OptiGuard: Smart Fiber Sensing Challenge",
     "deadline": "2026-12-30",
@@ -1022,6 +1013,24 @@
     "deadline": null,
     "url": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552",
     "who": "ECE (or related) B.E/B.Tech graduates of 2025 or 2026 with no M.Tech or PG diploma; current students and older batches are excluded",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "IIT Madras (CoERS / RBG Labs)",
+    "role": "Road Safety Innovation Challenge and Hackathon 2027",
+    "deadline": "2026-12-20",
+    "url": "https://coers.iitm.ac.in/road-safety-hackathon-2027/",
+    "who": "any college student, any year and branch, alone or in a team of up to four; it is not student-only, so you compete against startups and professionals too, and one person can be in only one team",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors Embedded Eng (Bengaluru)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/163665/",
+    "who": "students currently enrolled in a bachelor's in electrical, electronics or a related branch; people who have already finished the degree do not meet the enrolment requirement",
     "field": "core",
     "verified": true
   }
