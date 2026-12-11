@@ -1033,5 +1033,14 @@
     "who": "students currently enrolled in a bachelor's in electrical, electronics or a related branch; people who have already finished the degree do not meet the enrolment requirement",
     "field": "core",
     "verified": true
+  },
+  {
+    "company": "Google",
+    "role": "Customer and Partner Solutions Engineering Intern, BS/MS: Summer 2027",
+    "deadline": null,
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english",
+    "who": "Penultimate-year BTech/BE or master's students in CS, IT or a related technical field (third year of a four-year BTech, first year of a two-year MTech/MS); final years and first/second years cannot apply",
+    "field": "software-ai",
+    "verified": true
   }
 ]
