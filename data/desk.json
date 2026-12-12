@@ -72,6 +72,15 @@
     "verified": true
   },
   {
+    "company": "DESY Hamburg/Zeuthen",
+    "role": "DESY Summer Student Programme 2027",
+    "deadline": "2027-01-31",
+    "url": "https://summerstudents.desy.de/application/",
+    "who": "BTech/BSc students in physics, related natural science, computing or engineering who will have completed three years by summer 2027 (third years finishing year 3, final years about to graduate) and master's students who do not yet hold a master's; first and second years cannot apply, and you must still be enrolled through 20 July - 9 September 2027",
+    "field": "research",
+    "verified": true
+  },
+  {
     "company": "Jane Street",
     "role": "Quantitative Trader: Summer Internship 2027 (Hong Kong)",
     "deadline": null,
@@ -185,15 +194,6 @@
     "deadline": null,
     "url": "https://fellowship.mlh.io/",
     "who": "Students and early-career worldwide; rolling per batch",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
-    "company": "Tata Consultancy Services",
-    "role": "TCS CodeVita Season 14",
-    "deadline": null,
-    "url": "https://codevita.tcsapps.com/",
-    "who": "science or engineering UG/PG students graduating 2027 to 2030, so first year through final year now; 2026 graduates are out",
     "field": "hackathons",
     "verified": true
   },
@@ -459,15 +459,6 @@
     "verified": true
   },
   {
-    "company": "DRW",
-    "role": "Quantitative Research Intern (Singapore)",
-    "deadline": null,
-    "url": "https://job-boards.greenhouse.io/drweng/jobs/8014915",
-    "who": "students graduating between December 2027 and August 2028 (today's third years on a 4-year B.Tech, or Master's/PhD students finishing then) in a technical field; 2027-summer graduates and 2029 graduates are outside this posting",
-    "field": "quant",
-    "verified": true
-  },
-  {
     "company": "Qube Research & Technologies",
     "role": "2027 Internship or Graduate, Quantitative Research and Trading (Hong Kong / Singapore / Shanghai / Beijing)",
     "deadline": null,
@@ -585,6 +576,15 @@
     "verified": true
   },
   {
+    "company": "NUS Graduate School (Singapore)",
+    "role": "IRIS@NUS (Internship and Research Immersion in Singapore)",
+    "deadline": "2027-01-08",
+    "url": "https://nusgs.nus.edu.sg/page/irisnus/",
+    "who": "Undergraduates in any field who will have finished two years by the start (second years finishing year 2, third years, pre-final years) and master's students, with 3.5/4.0 GPA or equivalent; first years and current NUS students cannot apply; ASEAN applicants get priority",
+    "field": "research",
+    "verified": true
+  },
+  {
     "company": "WorldQuant",
     "role": "Quantitative Researcher (Mumbai)",
     "deadline": null,
@@ -645,15 +645,6 @@
     "url": "https://careers.qualcomm.com/careers/job/446721334825",
     "who": "PhD graduates of 2027 in engineering/CS (no experience needed), or master's holders with 1+ year / bachelor's with 2+ years of systems work; fresh BTech/MTech without experience should use the Engineer / Associate Engineer campus rows instead",
     "field": "core",
-    "verified": true
-  },
-  {
-    "company": "IBM",
-    "role": "IBM Research / Software Innovation Lab India Summer Internship 2027",
-    "deadline": null,
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=137471",
-    "who": "B.Tech/BE, M.Tech/ME, dual-degree and PhD students with 7.0 CGPA (70%) or more in their current degree who can intern May to August 2027; below 7.0 CGPA cannot apply; senior PhDs preferred for the quantum track",
-    "field": "software-ai",
     "verified": true
   },
   {
@@ -927,24 +918,6 @@
     "verified": true
   },
   {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Software Eng (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161703/",
-    "who": "students currently enrolled in a bachelor's in software engineering, CS or a related branch; people who have already finished the degree do not meet the enrolment requirement",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Hardware Eng (ECE) (Hyderabad)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/161644/",
-    "who": "students currently enrolled in a bachelor's in electrical / electronics engineering or a related branch; graduates do not meet the enrolment requirement",
-    "field": "core",
-    "verified": true
-  },
-  {
     "company": "Qualcomm India",
     "role": "Engineer, RF SW (M.Tech, Communication background, 2025/26 batch), Hyderabad",
     "deadline": null,
@@ -974,7 +947,7 @@
   {
     "company": "BranchOut!",
     "role": "HackOut! 2027: Technology for Good",
-    "deadline": "2027-02-01",
+    "deadline": "2027-01-01",
     "url": "https://hackout-branchout.devpost.com/",
     "who": "school students in classes 9–12 only, teams of two to four; anyone who finishes school before 31 January 2027 or is in college is out",
     "field": "hackathons",
@@ -1000,15 +973,6 @@
   },
   {
     "company": "Synopsys",
-    "role": "Analog/Mixed-Signal Design Apprenticeship (Hyderabad)",
-    "deadline": null,
-    "url": "https://careers.synopsys.com/job/hyderabad/analog-mixed-signal-design-apprenticeship/44408/104077200160",
-    "who": "M.Tech/MS students in VLSI or Microelectronics currently enrolled at an IIT or NIT; B.Tech students and master's students at other institutes are excluded",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "company": "Synopsys",
     "role": "VLSI Digital Design and Verification Apprenticeship (Bengaluru)",
     "deadline": null,
     "url": "https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552",
@@ -1026,21 +990,39 @@
     "verified": true
   },
   {
-    "company": "Honeywell",
-    "role": "Intern Bachelors Embedded Eng (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/Honeywell/job/163665/",
-    "who": "students currently enrolled in a bachelor's in electrical, electronics or a related branch; people who have already finished the degree do not meet the enrolment requirement",
-    "field": "core",
-    "verified": true
-  },
-  {
     "company": "Google",
     "role": "Customer and Partner Solutions Engineering Intern, BS/MS: Summer 2027",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english",
     "who": "Penultimate-year BTech/BE or master's students in CS, IT or a related technical field (third year of a four-year BTech, first year of a two-year MTech/MS); final years and first/second years cannot apply",
     "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Squarepoint Capital",
+    "role": "Desk Quant Analyst (incl. Bangalore)",
+    "deadline": null,
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=2546549&gh_jid=2546549",
+    "who": "graduates and early-career candidates in CS, engineering, maths, physics or a related quantitative degree; no batch year stated, so final-years should check they can join on graduating",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "company": "Salesforce",
+    "role": "Summer 2027 Intern - Technical Support (AI-native), Bangalore",
+    "deadline": null,
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+    "who": "You should be a final-year student in Computer Science, Data Science, or AI - or demonstrate equivalent ability through projects.",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "EY India",
+    "role": "EY Techathon 7.0: AI for a Billion Voices",
+    "deadline": "2027-01-15",
+    "url": "https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india",
+    "who": "college students in India, any year and branch, registering with a team and a proposed problem statement; school students and graduates who are no longer enrolled are not the target (the release says 'college students'; team size is not stated on the release)",
+    "field": "hackathons",
     "verified": true
   }
 ]
