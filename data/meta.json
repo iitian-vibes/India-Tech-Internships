@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T18:37:56.574Z",
+  "updated_at": "2026-12-13T18:05:55.135Z",
   "counts": {
     "india": 1,
     "remote": 0,
     "abroad": 2,
-    "desk": 114,
-    "total": 117
+    "desk": 113,
+    "total": 116
   },
-  "companies_ok": 57,
+  "companies_ok": 58,
   "companies_failed": [
     "adobe",
     "barclays",
@@ -19,7 +19,6 @@
     "nvidia",
     "samsung",
     "sprinklr",
-    "uniphore",
     "zendesk"
   ],
   "jobs_by_company": {
@@ -27,7 +26,7 @@
     "groww": 11,
     "cred": 6,
     "meesho": 62,
-    "paytm": 190,
+    "paytm": 191,
     "sarvam": 48,
     "composio": 33,
     "nvidia": 200,
@@ -38,7 +37,7 @@
     "barclays": 200,
     "mastercard": 200,
     "cadence": 195,
-    "zenoti": 51,
+    "zenoti": 52,
     "druva": 18,
     "mindtickle": 17,
     "jane-street": 220,
@@ -47,7 +46,7 @@
     "tower-research-capital": 90,
     "imc-trading": 138,
     "optiver": 0,
-    "flow-traders": 43,
+    "flow-traders": 42,
     "graviton-research-capital": 22,
     "squarepoint-capital": 86,
     "worldquant": 81,
@@ -58,11 +57,11 @@
     "gitlab": 229,
     "remote": 2,
     "vercel": 77,
-    "grafana-labs": 119,
+    "grafana-labs": 116,
     "canonical": 320,
-    "elastic": 347,
-    "cloudflare": 551,
-    "stripe": 733,
+    "elastic": 341,
+    "cloudflare": 553,
+    "stripe": 731,
     "twilio": 111,
     "figma": 147,
     "circleci": 16,
