@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**116 open** · Last updated: 16 Dec 2026, 05:00 IST · ⭐ Star to get updates
+**115 open** · Last updated: 16 Dec 2026, 20:09 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -26,6 +26,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Qualcomm India | 2027 Campus Hire: Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719783573) | open |
 | Qualcomm India | 2027 Campus Hire: Associate Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719784235) | open |
 | Qualcomm India | Engineer, RF SW \(M.Tech, Communication background, 2025/26 batch\), Hyderabad ✓ | Hyderabad | [Apply](https://careers.qualcomm.com/careers/job/446721218767) | open |
+| Qualcomm India | Interim Engineering Intern 2027: Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | open |
 | Wadhwani AI | Machine Learning Analyst / AMLS: Delhi ✓ | Delhi | [Apply](https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005875356/Associate-ML-Scientist-I) | open |
 | Tower Research Capital | Software Engineer, C++: Graduate Opportunity \(Hong Kong / Singapore\) ✓ | Hong Kong | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) | open |
 | Cars24 | Backend Intern \(finance middleware\): Gurgaon ✓ | Gurgaon | [Apply](https://careers.cars24.com/intern/?id=a6a560b13cacdd) | open |
@@ -95,8 +96,8 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Meta | ASIC Engineer Intern, Design Verification: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/1123459746795309) | open |
 | Synopsys | Digital Design Apprenticeship \(Standard Cell Library Characterization\), Digital Library Characterization \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248) | open |
 | Synopsys | VLSI Digital Design and Verification Apprenticeship \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552) | open |
-| Texas Instruments India | Digital Design - PD Engineer \(TMG new-college-grad programme, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018237) | closes 15 Dec |
 | Texas Instruments India | Design Verification Engr \(entry level, Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.ti.com/en/sites/CX/job/25018238) | closes 16 Dec |
+| Amazon Web Services | Data Center Security Intern, AWS Data Center Security \(Mumbai\) ✓ | Mumbai | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | open |
 
 ## 🔬 Research
 
@@ -118,8 +119,6 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Carnegie Mellon University Robotics Institute \(USA\) | CMU Robotics Institute Summer Scholars \(RISS\) 2027 ✓ | See posting | [Apply](https://riss.ri.cmu.edu/apply/) | closes 20 Jan |
 | Okinawa Institute of Science and Technology \(Japan\) | OIST Research Internship, Fall 2027 round ✓ | See posting | [Apply](https://www.oist.jp/admissions/research-internship/apply-research-internship) | closes 15 Apr |
 | NUS Graduate School \(Singapore\) | IRIS@NUS \(Internship and Research Immersion in Singapore\) ✓ | Singapore | [Apply](https://nusgs.nus.edu.sg/page/irisnus/) | closes 8 Jan |
-| International Centre for Theoretical Sciences \(ICTS-TIFR\), Bengaluru | ICTS-TIFR S. N. Bhatt Memorial Excellence Fellowship Program 2027 ✓ | See posting | [Apply](https://www.icts.res.in/academic/summer-research-program) | closes 15 Dec |
-| Purdue University College of Engineering \(USA\) | Purdue Summer Undergraduate Research Fellowship \(SURF\) 2027 ✓ | See posting | [Apply](https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF) | closes 15 Dec |
 
 ## 🏆 Hackathons & competitions
 

@@ -657,15 +657,6 @@
     "verified": true
   },
   {
-    "company": "International Centre for Theoretical Sciences (ICTS-TIFR), Bengaluru",
-    "role": "ICTS-TIFR S. N. Bhatt Memorial Excellence Fellowship Program 2027",
-    "deadline": "2026-12-15",
-    "url": "https://www.icts.res.in/academic/summer-research-program",
-    "who": "Science, maths and engineering undergraduates in third or fourth year (finishing year 3 or 4 by May 2027); exceptional second-years may apply; master's students not in their final year; final-year master's students cannot apply",
-    "field": "research",
-    "verified": true
-  },
-  {
     "company": "Graviton Research Capital",
     "role": "Quantitative Researcher: Gurugram",
     "deadline": null,
@@ -774,15 +765,6 @@
     "verified": true
   },
   {
-    "company": "Purdue University College of Engineering (USA)",
-    "role": "Purdue Summer Undergraduate Research Fellowship (SURF) 2027",
-    "deadline": "2026-12-15",
-    "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF",
-    "who": "Undergraduates pursuing their first bachelor's degree (BTech/BE/BS, any year before graduating) who have completed at least one semester with grades on a transcript by 15 December; first-years qualify only if a full semester is graded by then; anyone who already holds a bachelor's, and final-years who graduate before the programme, are out",
-    "field": "research",
-    "verified": true
-  },
-  {
     "company": "Squarepoint Capital",
     "role": "Junior Quant Researcher - ML Alpha Research",
     "deadline": null,
@@ -798,15 +780,6 @@
     "url": "https://job-boards.greenhouse.io/worldquant/jobs/4715001006",
     "who": "Degree from a leading university in a quantitative or highly analytical field; ranked in the top 10% of bachelor's degree class; Python and C/C++ on Unix/Linux",
     "field": "quant",
-    "verified": true
-  },
-  {
-    "company": "Texas Instruments India",
-    "role": "Digital Design - PD Engineer (TMG new-college-grad programme, Bengaluru)",
-    "deadline": "2026-12-15",
-    "url": "https://careers.ti.com/en/sites/CX/job/25018237",
-    "who": "B.Tech/B.E. graduates (and students finishing in 2027) in electrical, electronics or computer engineering with a 3.0/4.0 GPA or higher (about 7.5/10); no work experience asked; no master's needed. Anyone not in an EE/ECE-type branch is out.",
-    "field": "core",
     "verified": true
   },
   {
@@ -1013,6 +986,24 @@
     "deadline": null,
     "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
     "who": "CS/CE/related students graduating in 2028 (third year of a four-year B.Tech, or first year of a two-year master's); 2027 and 2029 graduates are not in this batch. Needs a six-month full-time gap with no classes or projects.",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "company": "Amazon Web Services",
+    "role": "Data Center Security Intern, AWS Data Center Security (Mumbai)",
+    "deadline": null,
+    "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
+    "who": "final-year B.Tech/B.E. students graduating in 2027 from CS, IT, electrical, electronics or instrumentation with 6.5+ CGPA and no active backlogs; other branches and the 2028 batch cannot apply",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Qualcomm India",
+    "role": "Interim Engineering Intern 2027: Software",
+    "deadline": null,
+    "url": "https://careers.qualcomm.com/careers/job/446719785836",
+    "who": "CSE, ECE or communication-engineering students in the 2027 batch (final-year B.Tech or final-year M.Tech); other branches are not listed and the 2028 batch is not in this intake",
     "field": "software-ai",
     "verified": true
   }
