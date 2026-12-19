@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**117 open** · Last updated: 18 Dec 2026, 15:23 IST · ⭐ Star to get updates
+**117 open** · Last updated: 19 Dec 2026, 14:58 IST · ⭐ Star to get updates
 
 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -14,7 +14,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Stripe | Software Engineer, New Grad ✓ | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 51d |
+| Stripe | Software Engineer, New Grad ✓ | Bangalore | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | 52d |
 | Jane Street | Software Engineer: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002) | open |
 | Hudson River Trading | Software Engineering Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083) | open |
 | Citadel | Software Engineer: Intern \(Asia\) ✓ | See posting | [Apply](https://www.citadel.com/careers/details/software-engineer-intern-asia/) | open |
@@ -22,7 +22,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Google | Software Engineering PhD Intern: Summer 2027 ✓ | See posting | [Apply](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) | open |
 | Google | Software Engineer, PhD, Early Career 2026 \(Bengaluru / Hyderabad\) ✓ | Bengaluru | [Apply](https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026) | open |
 | Google | Software Engineer, PhD, Early Career, Networking, 2026 Start ✓ | See posting | [Apply](https://www.google.com/about/careers/applications/jobs/results/126485952255140550-software-engineer-phd-early-career-networking-2026-start) | open |
-| Google | +5 more at Google |  | [Careers](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) |  |
+| Google | +7 more at Google |  | [Careers](https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027) |  |
 | Qualcomm India | 2027 Campus Hire: Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719783573) | open |
 | Qualcomm India | 2027 Campus Hire: Associate Engineer, Software ✓ | See posting | [Apply](https://careers.qualcomm.com/careers/job/446719784235) | open |
 | Qualcomm India | Engineer, RF SW \(M.Tech, Communication background, 2025/26 batch\), Hyderabad ✓ | Hyderabad | [Apply](https://careers.qualcomm.com/careers/job/446721218767) | open |
@@ -33,16 +33,16 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Cars24 | Cyber Security Engineer Intern: Gurugram ✓ | Gurugram | [Apply](https://careers.cars24.com/security-engineer/?id=a6a7454f0a938a) | open |
 | Cars24 | Forward Deployed Engineer, Builder - Apprentice \(Deployment Inc\): Gurgaon ✓ | Gurgaon | [Apply](https://careers.cars24.com/builder-apprentice/?id=a6ac379704b4d3) | open |
 | Cars24 | +3 more at Cars24 |  | [Careers](https://careers.cars24.com/intern/?id=a6a560b13cacdd) |  |
-| Microsoft | Security Research Intern: India ✓ | India | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | open |
 | Microsoft | Applied Sciences Intern: India ✓ | India | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | open |
-| American Express | Technology Apprentice, 12 months \(Gurugram\) ✓ | Gurugram | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016649) | open |
-| Rubrik | Software Engineer \(UI\) - Winter Intern ✓ | See posting | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | open |
 | Amazon | Software Dev Engineer I, Amazon University Talent Acquisition \(Bengaluru\) ✓ | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) | open |
 | Amazon | SDE I Intern, 6-month 2027 internship \(Amazon India\) ✓ | India | [Apply](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | open |
+| Amazon | Software Dev Engineer I, Amazon University Talent Acquisition \(Bengaluru, second posting\) ✓ | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) | open |
 | Adobe Research | 2027 Intern - Research PhD Intern: Bangalore ✓ | Bangalore | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016) | open |
 | Microsoft India | Software Engineer Apprenticeship \(2026 graduates\) ✓ | See posting | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557022190) | open |
 | Quadeye | 2027 Intern - Software Developer \(Product\) \(Gurgaon\) ✓ | Gurgaon | [Apply](https://www.quadeye.com/jobs/10/2027-intern-software-developer-product) | open |
 | PayPal | Data Science Intern \(Chennai\) ✓ | Chennai | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | open |
+| Rolls-Royce | Intern - Software Development and Data Science \(Pune\) ✓ | Pune | [Apply](https://careers.rolls-royce.com/en/jobs/intern-software-development-and-data-science/JR6163431) | closes 20 Dec |
+| Rubrik | Software Engineer \(CPD\) - Winter Intern ✓ | See posting | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | open |
 
 ## 📈 Quant
 
@@ -50,19 +50,14 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 72d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 136d |
+| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 73d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 137d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | Hudson River Trading | Algorithm Development \(Quant Research & Trading\) Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | open |
 | Hudson River Trading | Algorithm Developer \(Quant Research & Trading\): 2027 Grads ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | open |
 | Hudson River Trading | Data Scientist Intern: 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | open |
 | Tower Research Capital | Quant Trader/Researcher Intern: Summer 2027 \(NY/Chicago\) ✓ | Chicago | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) | open |
 | Tower Research Capital | Quantitative Researcher Intern, Bachelor's or Master's: Singapore/HK/Shanghai/Sydney ✓ | Singapore | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8168750) | open |
-| Tower Research Capital | Quantitative Trader/Researcher Graduate Programme 2027 \(London\) ✓ | London | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8037824) | open |
-| Jump Trading | Campus Quantitative Researcher Intern: Singapore ✓ | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027939) | open |
-| Jump Trading | Campus Quantitative Researcher: Off-Cycle Winter/Spring 2027 Intern \(Hong Kong/Shanghai\) ✓ | Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027898) | open |
-| Jump Trading | Campus Quantitative Trader \(Intern\): Singapore ✓ | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027941) | open |
-| Jump Trading | +2 more at Jump Trading |  | [Careers](https://www.jumptrading.com/hr/job?gh_jid=8027939) |  |
 | Two Sigma | Quantitative Researcher Intern: 2027 Summer, New York ✓ | New York | [Apply](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945) | open |
 | Da Vinci Derivatives | Quant Trading Intern: Amsterdam \(2028 graduates\) ✓ | Amsterdam | [Apply](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101) | open |
 | Da Vinci Derivatives | Graduate Quant: Amsterdam ✓ | Amsterdam | [Apply](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101) | open |
@@ -75,9 +70,12 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Qube Research & Technologies | 2027 Internship or Graduate, Quantitative Research and Trading \(Hong Kong / Singapore / Shanghai / Beijing\) ✓ | Hong Kong | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002) | open |
 | Qube Research & Technologies | 2027 Internship or Graduate, Software Engineer and Quantitative Developer \(Hong Kong / Singapore\) ✓ | Hong Kong | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002) | open |
 | Squarepoint Capital | Junior Quant Researcher \(incl. Bangalore\) ✓ | Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=239376&gh_jid=239376) | open |
-| Squarepoint Capital | Intern Quant Researcher \(London / Paris / New York / Singapore / Hong Kong\) ✓ | London | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | open |
 | Squarepoint Capital | Junior Quant Researcher - ML Alpha Research ✓ | See posting | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464) | open |
 | Squarepoint Capital | Desk Quant Analyst \(incl. Bangalore\) ✓ | Bangalore | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=2546549&gh_jid=2546549) | open |
+| Jump Trading | Campus Quantitative Trader \(Intern\): Singapore ✓ | Singapore | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027941) | open |
+| Jump Trading | Campus AI/ML Researcher \(Intern\): Hong Kong / Shanghai / Singapore ✓ | Hong Kong | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8027938) | open |
+| Jump Trading | Campus Quantitative Trader \(Intern\): London / Amsterdam ✓ | London | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8050772) | open |
+| Jump Trading | Campus Quantitative Trader \(Full-Time\): London / Amsterdam ✓ | London | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8050801) | open |
 | WorldQuant | Quantitative Researcher \(Mumbai\) ✓ | Mumbai | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4673030006) | open |
 | WorldQuant | Quantitative Researcher - IPM \(India\) ✓ | India | [Apply](https://job-boards.greenhouse.io/worldquant/jobs/4715001006) | open |
 | Quadeye | 2027 Graduate - Systems Engineer \(Gurgaon\) ✓ | Gurgaon | [Apply](https://www.quadeye.com/jobs/8/2027-graduate-systems-engineer) | open |
@@ -98,8 +96,6 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Qualcomm India | +3 more at Qualcomm India |  | [Careers](https://careers.qualcomm.com/careers/job/446719783557) |  |
 | Meta | ASIC Engineer Intern, Design Verification: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/1123459746795309) | open |
 | Synopsys | Digital Design Apprenticeship \(Standard Cell Library Characterization\), Digital Library Characterization \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248) | open |
-| Synopsys | VLSI Digital Design and Verification Apprenticeship \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/vlsi-digital-design-and-verification-apprenticeship/44408/104025101552) | open |
-| Synopsys | SRAM Memory Design Apprenticeship \(Noida\) ✓ | Noida | [Apply](https://careers.synopsys.com/job/noida/sram-memory-design-apprenticeship/44408/104711795472) | open |
 | Amazon Web Services | Data Center Security Intern, AWS Data Center Security \(Mumbai\) ✓ | Mumbai | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | open |
 
 ## 🔬 Research
@@ -147,11 +143,13 @@ Prestigious internships, hackathons and competitions for engineering students in
 | BranchOut\! | HackOut\! 2027: Technology for Good ✓ | See posting | [Apply](https://hackout-branchout.devpost.com/) | closes 1 Jan |
 | IIT Madras \(CoERS / RBG Labs\) | Road Safety Innovation Challenge and Hackathon 2027 ✓ | See posting | [Apply](https://coers.iitm.ac.in/road-safety-hackathon-2027/) | closes 20 Dec |
 | EY India | EY Techathon 7.0: AI for a Billion Voices ✓ | See posting | [Apply](https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india) | closes 15 Jan |
+| Novartis / Kaggle | Kaggle: Novartis - Breast Cancer Progression Prediction ✓ | See posting | [Apply](https://www.kaggle.com/competitions/novartis-breastcancer) | closes 11 Mar |
+| PetFinder.my / Kaggle | Kaggle: PetFinder.my - AI Fur Good ✓ | See posting | [Apply](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | closes 28 Feb |
+| Kshitij, IIT Kharagpur | Kshitij 2027 competitions: Robowars, Laws of Motion, Source Code ✓ | See posting | [Apply](https://ktj.in/events) | closes 31 Dec |
 
 ## 🔒 Recently closed
 
-- ~~Quantitative Trading Intern Summer 2027~~ at Flow Traders (closed 2026-12-11)
-- ~~Full Stack AI Engineer \(Internship\)~~ at Uniphore (closed 2026-12-11)
+_None in the last 7 days._
 
 ---
 
