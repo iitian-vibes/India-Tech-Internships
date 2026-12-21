@@ -234,7 +234,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 **${c.total} open** · Last updated: ${meta.updated_at ? istStamp(meta.updated_at) : 'not yet'} · ⭐ Star to get updates
 
-📅 [Add every deadline to Google Calendar](${GCAL}) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](${DESK}) · ➕ [Submit an internship](${REPO}/issues/new?template=submit-internship.yml)
+📣 [Daily list on Telegram](https://t.me/DeadlinedeskIndia) · 🔔 [Personal reminders](https://t.me/DeadlineDeskBot?start=sgithub) · 📅 [Add every deadline to Google Calendar](${GCAL}) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](${DESK}) · ➕ [Submit an internship](${REPO}/issues/new?template=submit-internship.yml)
 
 ${sectionsMd}
 ## 🔒 Recently closed
