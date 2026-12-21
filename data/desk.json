@@ -1024,5 +1024,14 @@
     "who": "college students of any year or branch who can field a team: one to six for Robowars, two to four for Laws of Motion, solo for Source Code; the page sets no year limit, but Robowars and Laws of Motion need a built robot or aircraft at Kharagpur in mid-January, so teams starting from zero now are too late for those two",
     "field": "hackathons",
     "verified": true
+  },
+  {
+    "company": "Nebius",
+    "role": "Nebius AI Builder Hackathon",
+    "deadline": "2027-03-11",
+    "url": "https://nebiusaibuilderhackathon.devpost.com/",
+    "who": "anyone 18+ living in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
+    "field": "hackathons",
+    "verified": true
   }
 ]
