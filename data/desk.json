@@ -1,5 +1,11 @@
 [
   {
+    "hash": "4f99ea1f",
+    "where": "Pasadena, USA",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Caltech Student-Faculty Programs (USA)",
     "role": "Caltech SURF 2027",
     "deadline": "2027-02-22",
@@ -9,6 +15,12 @@
     "verified": true
   },
   {
+    "hash": "11e92117",
+    "where": "Japan, China, Singapore or Hyderabad",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Amgen Foundation (hosts: Kyoto, UTokyo, NUS, Tsinghua, IIIT Hyderabad)",
     "role": "Amgen Scholars Asia 2027",
     "deadline": "2027-02-01",
@@ -18,6 +30,13 @@
     "verified": true
   },
   {
+    "hash": "bb99597b",
+    "where": "Heidelberg, Germany",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Max Planck Institute for Astronomy",
     "role": "MPIA Heidelberg Summer Internship 2027",
     "deadline": "2027-01-14",
@@ -27,6 +46,12 @@
     "verified": true
   },
   {
+    "hash": "fc93ebe4",
+    "where": "Tokyo, Japan",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "University of Tokyo Graduate School of Science",
     "role": "UTokyo UTRIP 2027",
     "deadline": "2026-12-25",
@@ -36,6 +61,12 @@
     "verified": true
   },
   {
+    "hash": "61057b51",
+    "where": "Kashiwa, Japan",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "University of Tokyo Graduate School of Frontier Sciences",
     "role": "UTSIP Kashiwa 2027",
     "deadline": "2027-01-13",
@@ -45,6 +76,13 @@
     "verified": true
   },
   {
+    "hash": "96b11952",
+    "where": "Geneva, Switzerland",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "CERN",
     "role": "CERN Summer Student Programme 2027",
     "deadline": "2027-01-21",
@@ -54,6 +92,13 @@
     "verified": true
   },
   {
+    "hash": "325ab370",
+    "where": "Geneva, Switzerland",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "CERN",
     "role": "CERN openlab Summer Student Programme 2027",
     "deadline": "2027-01-21",
@@ -63,6 +108,13 @@
     "verified": true
   },
   {
+    "hash": "e8349b32",
+    "where": "Hamburg or Zeuthen, Germany",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "DESY Hamburg/Zeuthen",
     "role": "DESY Summer Student Programme 2027",
     "deadline": "2027-01-31",
@@ -72,69 +124,122 @@
     "verified": true
   },
   {
+    "hash": "47904268",
+    "where": "Hong Kong",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Jane Street",
     "role": "Quantitative Trader: Summer Internship 2027 (Hong Kong)",
     "deadline": null,
     "url": "https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002",
-    "who": "Students; no specific degree required; fluent English",
+    "who": "students in any year, no specific degree required; fluent English",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "146c355a",
+    "where": "Hong Kong",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Jane Street",
     "role": "Software Engineer: Summer Internship 2027 (Hong Kong)",
     "deadline": null,
     "url": "https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002",
-    "who": "Students; 'a top-notch programmer'",
+    "who": "students in any year who are strong programmers; no degree named",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "9d2f400a",
+    "where": "London, Singapore",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Hudson River Trading",
     "role": "Algorithm Development (Quant Research & Trading) Internship: Summer 2027",
     "deadline": null,
     "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062",
-    "who": "Full-time UG or master's in a quantitative discipline; Python required",
+    "who": "full-time undergrad or master's students in a quantitative subject; Python needed",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "bc5f1684",
+    "where": "USA, London, Singapore",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Hudson River Trading",
     "role": "Software Engineering Internship: Summer 2027",
     "deadline": null,
     "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083",
-    "who": "Full-time undergraduate in CS or related",
+    "who": "full-time undergrads in CS or a related subject",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "5e580f3b",
+    "where": "New York, Chicago",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Tower Research Capital",
     "role": "Quant Trader/Researcher Intern: Summer 2027 (NY/Chicago)",
     "deadline": null,
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8024128",
-    "who": "Bachelor's/Master's/PhD in CS/maths/physics/EE",
+    "who": "bachelor's, master's or PhD students in CS, maths, physics or EE; any year",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "611bd940",
+    "where": "Hong Kong, Singapore",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Citadel",
     "role": "Software Engineer: Intern (Asia)",
     "deadline": null,
     "url": "https://www.citadel.com/careers/details/software-engineer-intern-asia/",
-    "who": "Bachelor's/Master's/PhD in CS/CE or related",
+    "who": "bachelor's, master's or PhD students in CS or related; no year named, any year can try",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "9f549b46",
+    "where": "New York",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Two Sigma",
     "role": "Quantitative Researcher Intern: 2027 Summer, New York",
     "deadline": null,
     "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945",
-    "who": "Bachelors / Masters / PhD students",
+    "who": "bachelor's, master's or PhD students; any year",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "3bad579d",
+    "where": "New York",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Two Sigma",
     "role": "Software Engineering Internship (Summer 2027), New York",
     "deadline": null,
@@ -144,42 +249,62 @@
     "verified": true
   },
   {
+    "hash": "40666812",
+    "where": "Hong Kong",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Flow Traders",
     "role": "Trading Intern: Hong Kong",
     "deadline": null,
     "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8102618",
-    "who": "Graduating Aug 2027 – Dec 2028 in STEM/Finance/Econ",
+    "who": "students graduating Aug 2027 to Dec 2028 in STEM, finance or economics",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "849737da",
+    "where": "Amsterdam",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Da Vinci Derivatives",
     "role": "Quant Trading Intern: Amsterdam (2028 graduates)",
     "deadline": null,
     "url": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4196845101",
-    "who": "Graduating in 2028 from maths/physics/engineering or similar",
+    "who": "students graduating in 2028 from maths, physics, engineering or similar",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "18892bee",
+    "where": "Campus rounds, then global",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Hult Prize Foundation",
     "role": "Hult Prize 2027",
     "deadline": null,
     "url": "https://www.hultprize.org/register",
-    "who": "Teams of 2–4 enrolled students, 18+ by 28 Feb 2027",
+    "who": "enrolled students of any year in teams of 2 to 4, aged 18+ by 28 Feb 2027",
     "field": "hackathons",
     "verified": true
   },
   {
+    "hash": "09fb6b4a",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Program",
     "company": "Major League Hacking",
     "role": "MLH Fellowship",
     "deadline": null,
     "url": "https://fellowship.mlh.io/",
-    "who": "Students and early-career worldwide; rolling per batch",
+    "who": "students of any year and early-career developers, worldwide",
     "field": "hackathons",
     "verified": true
   },
   {
+    "hash": "cb51fa34",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Microsoft",
     "role": "Microsoft Imagine Cup 2027",
     "deadline": "2027-02-28",
@@ -189,6 +314,12 @@
     "verified": true
   },
   {
+    "hash": "b53da089",
+    "where": "Bengaluru, Hyderabad",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Google",
     "role": "Silicon Engineering Intern, PhD: Summer 2027",
     "deadline": "2027-04-30",
@@ -198,42 +329,75 @@
     "verified": true
   },
   {
+    "hash": "3720abfd",
+    "where": "Bengaluru, Hyderabad, Pune",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Google",
     "role": "Software Engineering PhD Intern: Summer 2027",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027",
-    "who": "Pursuing a PhD in software development or a related technical field",
+    "who": "PhD students in software development or a related technical field",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "878a58ba",
+    "where": "Bengaluru, Hyderabad, Noida, Chennai",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire: Engineer, Software",
     "deadline": null,
     "url": "https://careers.qualcomm.com/careers/job/446719783573",
-    "who": "2027 batch; Bachelor's or Master's in CSE, ECE or Communication Engineering",
+    "who": "2027 batch; bachelor's or master's in CSE, ECE or communication engineering",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "e159010e",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire: Associate Engineer, Hardware",
     "deadline": null,
     "url": "https://careers.qualcomm.com/careers/job/446719783557",
-    "who": "2027 batch; EE / ECE / VLSI; Verilog/VHDL, C/C++, Tcl/Perl, RTL",
+    "who": "2027 batch in EE, ECE or VLSI",
     "field": "core",
     "verified": true
   },
   {
+    "hash": "5a56ac8d",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Qualcomm India",
     "role": "Interim Engineering Intern 2027: Hardware",
     "deadline": null,
     "url": "https://careers.qualcomm.com/careers/job/446719784824",
-    "who": "Master's/Bachelor's in EE, VLSI, Embedded & VLSI, ECE; 2027 batch",
+    "who": "2027 batch; bachelor's or master's in EE, ECE, VLSI or embedded",
     "field": "core",
     "verified": true
   },
   {
+    "hash": "0b7082b0",
+    "where": "Delhi",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Wadhwani AI",
     "role": "Machine Learning Analyst / AMLS: Delhi",
     "deadline": null,
@@ -243,15 +407,29 @@
     "verified": true
   },
   {
+    "hash": "ab8295c1",
+    "where": "Bengaluru, Hyderabad, Mumbai",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Goldman Sachs",
     "role": "New Analyst Program: India (2027 batch)",
     "deadline": null,
     "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/india/new-analyst-program",
-    "who": "Graduating from a Bachelor's or Master's in 2027",
+    "who": "2027 batch, bachelor's or master's",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "34c06ae0",
+    "where": "Thuwal, Saudi Arabia",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "King Abdullah University of Science and Technology (Saudi Arabia)",
     "role": "KAUST Visiting Student Research Program (VSRP)",
     "deadline": null,
@@ -261,42 +439,72 @@
     "verified": true
   },
   {
+    "hash": "25c6bad3",
+    "where": "Singapore",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Graviton Research Capital",
     "role": "Graduate Central Execution Trader: Singapore",
     "deadline": null,
     "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8862376002",
-    "who": "Bachelor's degree (CS/EE/Maths/Finance/Business Analytics preferred); strong Python; understands electronic/algorithmic trading",
+    "who": "graduates with a bachelor's degree and strong Python; CS, EE, maths or finance preferred",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "1ab73651",
+    "where": "Amsterdam",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Da Vinci Derivatives",
     "role": "Graduate Quant: Amsterdam",
     "deadline": null,
     "url": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101",
-    "who": "Technical background (maths, physics, engineering, econometrics, quant finance or similar); Python/MATLAB/R/C++",
+    "who": "graduates with a technical background (maths, physics, engineering or similar) who can code",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "c643b1aa",
+    "where": "Singapore, Hong Kong, Shanghai, Sydney",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Tower Research Capital",
     "role": "Quantitative Researcher Intern, Bachelor's or Master's: Singapore/HK/Shanghai/Sydney",
     "deadline": null,
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8168750",
-    "who": "Bachelor's or Master's student in CS, maths, physics, ML or related; C++/Python; Linux; Olympiad participation preferred, not required",
+    "who": "bachelor's or master's students in CS, maths, physics, ML or related; any year",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "00222781",
+    "where": "Klosterneuburg, Austria",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Institute of Science and Technology Austria (ISTA)",
     "role": "ISTA Scientific Internship (year-round)",
     "deadline": null,
     "url": "https://phd.ista.ac.at/scientific-internships/",
-    "who": "Students or recent graduates of a bachelor's or master's degree in the natural sciences, computer sciences, mathematics, or a related discipline; available for at least 2 months",
+    "who": "bachelor's or master's students of any year, and recent graduates, in natural sciences, CS or maths; 2 months or more",
     "field": "research",
     "verified": true
   },
   {
+    "hash": "5bfa374c",
+    "where": "Pittsburgh, USA",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Carnegie Mellon University Robotics Institute (USA)",
     "role": "CMU Robotics Institute Summer Scholars (RISS) 2027",
     "deadline": "2027-01-20",
@@ -306,24 +514,41 @@
     "verified": true
   },
   {
+    "hash": "9842d8ec",
+    "where": "Singapore",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Hudson River Trading",
     "role": "Algorithm Developer (Quant Research & Trading): 2027 Grads",
     "deadline": null,
     "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050",
-    "who": "Full-time undergraduate or master's student in maths, physics, CS, statistics or related, eligible for full-time roles in 2027; Python and/or C++",
+    "who": "2027 graduates, bachelor's or master's, in maths, physics, CS, statistics or related",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "4ee613fe",
+    "where": "Hong Kong, Singapore",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Tower Research Capital",
     "role": "Software Engineer, C++: Graduate Opportunity (Hong Kong / Singapore)",
     "deadline": null,
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8245433",
-    "who": "Bachelor's in CS or related; prior C++ internship (trading preferred); strong DSA/OOP in C++; Linux and TCP/UDP networking a plus",
+    "who": "graduates with a bachelor's in CS or related and an earlier C++ internship",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "cd76a3d1",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "National Football League / Kaggle",
     "role": "Kaggle: NFL Big Data Bowl 2027",
     "deadline": "2027-01-06",
@@ -333,6 +558,10 @@
     "verified": true
   },
   {
+    "hash": "4abd94af",
+    "where": "London, New York",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Hudson River Trading",
     "role": "Data Scientist Intern: 2027",
     "deadline": null,
@@ -342,6 +571,10 @@
     "verified": true
   },
   {
+    "hash": "f95e0d77",
+    "where": "New York",
+    "degrees": [],
+    "kind": "Internship",
     "company": "IMC Trading",
     "role": "Machine Learning Engineer Intern: Summer 2027",
     "deadline": null,
@@ -351,6 +584,10 @@
     "verified": true
   },
   {
+    "hash": "47ebc353",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Backend Intern (finance middleware): Gurgaon",
     "deadline": null,
@@ -360,6 +597,12 @@
     "verified": true
   },
   {
+    "hash": "0d7a55f5",
+    "where": "Gurugram",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Cyber Security Engineer Intern: Gurugram",
     "deadline": null,
@@ -369,6 +612,10 @@
     "verified": true
   },
   {
+    "hash": "5e61c692",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Forward Deployed Engineer, Builder - Apprentice (Deployment Inc): Gurgaon",
     "deadline": null,
@@ -378,6 +625,10 @@
     "verified": true
   },
   {
+    "hash": "8476cb37",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Analytics Intern (AI-native): Gurgaon",
     "deadline": null,
@@ -387,6 +638,10 @@
     "verified": true
   },
   {
+    "hash": "b8a9e48e",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Mobile Engineer, Builder - Apprentice: Gurgaon",
     "deadline": null,
@@ -396,15 +651,25 @@
     "verified": true
   },
   {
+    "hash": "f385aa4c",
+    "where": "Bengaluru, Hyderabad",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, PhD, Early Career 2026 (Bengaluru / Hyderabad)",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026",
-    "who": "PhD in Computer Science, Electrical Engineering or a related field, with software development experience; availability to start full time in 2026",
+    "who": "PhD graduates in CS, EE or related who can start full time in 2026",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "b7e7403b",
+    "where": "Singapore, London, Amsterdam, New York",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Graviton Research Capital",
     "role": "Quantitative Researcher: 2027 Graduates (Amsterdam / London / New York / Singapore)",
     "deadline": null,
@@ -414,6 +679,14 @@
     "verified": true
   },
   {
+    "hash": "3de9a350",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Meta",
     "role": "ASIC Engineer Intern, Design Verification: Bangalore",
     "deadline": null,
@@ -423,6 +696,14 @@
     "verified": true
   },
   {
+    "hash": "2928069e",
+    "where": "Hong Kong, Singapore, Shanghai, Beijing",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Qube Research & Technologies",
     "role": "2027 Internship or Graduate, Quantitative Research and Trading (Hong Kong / Singapore / Shanghai / Beijing)",
     "deadline": null,
@@ -432,6 +713,10 @@
     "verified": true
   },
   {
+    "hash": "46c9f3b2",
+    "where": "Bengaluru + offices abroad",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Squarepoint Capital",
     "role": "Junior Quant Researcher (incl. Bangalore)",
     "deadline": null,
@@ -441,6 +726,12 @@
     "verified": true
   },
   {
+    "hash": "0ab276ce",
+    "where": "Singapore, London, Amsterdam",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Graviton Research Capital",
     "role": "Quantitative Researcher PhD: 2027 Internship (Amsterdam / London / Singapore)",
     "deadline": null,
@@ -450,6 +741,13 @@
     "verified": true
   },
   {
+    "hash": "1968cea2",
+    "where": "Singapore",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Jump Trading",
     "role": "Campus Quantitative Trader (Intern): Singapore",
     "deadline": null,
@@ -459,6 +757,13 @@
     "verified": true
   },
   {
+    "hash": "d932edd5",
+    "where": "Bengaluru, Hyderabad",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire: Engineer, Hardware",
     "deadline": null,
@@ -468,6 +773,13 @@
     "verified": true
   },
   {
+    "hash": "e41ca777",
+    "where": "Hyderabad, Bengaluru, Chennai, Noida",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire: Associate Engineer, Software",
     "deadline": null,
@@ -477,6 +789,12 @@
     "verified": true
   },
   {
+    "hash": "40f818d5",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire: System Engineer",
     "deadline": null,
@@ -486,6 +804,10 @@
     "verified": true
   },
   {
+    "hash": "b56c0b16",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Google Quantum AI (on Kaggle)",
     "role": "Kaggle: Google Quantum AI – Verifiable Quantum Circuit Compilation",
     "deadline": "2027-01-13",
@@ -495,6 +817,10 @@
     "verified": true
   },
   {
+    "hash": "47c26017",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Kaggle",
     "role": "Kaggle: Name That LLM",
     "deadline": "2027-01-06",
@@ -504,6 +830,10 @@
     "verified": true
   },
   {
+    "hash": "6e6c8144",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Kaggle",
     "role": "Kaggle: Squares in Squares",
     "deadline": "2027-07-11",
@@ -513,6 +843,14 @@
     "verified": true
   },
   {
+    "hash": "4164330f",
+    "where": "India",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Microsoft",
     "role": "Applied Sciences Intern: India",
     "deadline": null,
@@ -522,6 +860,13 @@
     "verified": true
   },
   {
+    "hash": "7f5d5fde",
+    "where": "Okinawa, Japan",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Okinawa Institute of Science and Technology (Japan)",
     "role": "OIST Research Internship, Fall 2027 round",
     "deadline": "2027-04-15",
@@ -531,6 +876,13 @@
     "verified": true
   },
   {
+    "hash": "d2deab8a",
+    "where": "Singapore",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "NUS Graduate School (Singapore)",
     "role": "IRIS@NUS (Internship and Research Immersion in Singapore)",
     "deadline": "2027-01-08",
@@ -540,6 +892,14 @@
     "verified": true
   },
   {
+    "hash": "47cdd32d",
+    "where": "Mumbai",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "WorldQuant",
     "role": "Quantitative Researcher (Mumbai)",
     "deadline": null,
@@ -549,6 +909,12 @@
     "verified": true
   },
   {
+    "hash": "0bd87c18",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Design Verification Engineer, PhD, Early Career",
     "deadline": null,
@@ -558,6 +924,12 @@
     "verified": true
   },
   {
+    "hash": "83d4f104",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, PhD, Early Career, Networking, 2026 Start",
     "deadline": null,
@@ -567,6 +939,10 @@
     "verified": true
   },
   {
+    "hash": "5e313aba",
+    "where": "Bengaluru",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "2027 Campus Hire_ Sr. System Engineer",
     "deadline": null,
@@ -576,6 +952,10 @@
     "verified": true
   },
   {
+    "hash": "51c847fd",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Cars24",
     "role": "Technology Intern, Software Engineering (Builder - Apprentice, Backend): Gurgaon",
     "deadline": null,
@@ -585,6 +965,12 @@
     "verified": true
   },
   {
+    "hash": "a22ea547",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Synopsys",
     "role": "Digital Design Apprenticeship (Standard Cell Library Characterization), Digital Library Characterization (Bengaluru)",
     "deadline": null,
@@ -594,6 +980,10 @@
     "verified": true
   },
   {
+    "hash": "1cbe3ea6",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Graviton Research Capital",
     "role": "Quantitative Researcher: Gurugram",
     "deadline": null,
@@ -603,6 +993,10 @@
     "verified": true
   },
   {
+    "hash": "a6e28146",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Graviton Research Capital",
     "role": "Quantitative Analyst: Gurugram",
     "deadline": null,
@@ -612,6 +1006,13 @@
     "verified": true
   },
   {
+    "hash": "3b977402",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "GPU Architecture & AI/ML Engineer | IIT or NIT Freshers | 0–3 Years",
     "deadline": null,
@@ -621,6 +1022,10 @@
     "verified": true
   },
   {
+    "hash": "a62a8059",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Google (Google Cloud AI Research) / Kaggle",
     "role": "Kaggle: Google: Agent Harness on Physical-Engineering's Last Exam",
     "deadline": "2027-01-05",
@@ -630,6 +1035,12 @@
     "verified": true
   },
   {
+    "hash": "422c3ea6",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, Fleet Analytics, PhD, Early Career, 2026",
     "deadline": null,
@@ -639,6 +1050,12 @@
     "verified": true
   },
   {
+    "hash": "c9c8b8c1",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, Persistent Disk, PhD, Early Career, 2026",
     "deadline": null,
@@ -648,6 +1065,10 @@
     "verified": true
   },
   {
+    "hash": "ad01e873",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Atlassian",
     "role": "Codegeist 2026",
     "deadline": "2026-12-22",
@@ -657,6 +1078,10 @@
     "verified": true
   },
   {
+    "hash": "ebc25fb6",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Techfest, IIT Bombay",
     "role": "OptiGuard: Smart Fiber Sensing Challenge",
     "deadline": "2026-12-30",
@@ -666,6 +1091,10 @@
     "verified": true
   },
   {
+    "hash": "aaa2c4dc",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Cloud9 Esports (with JetBrains)",
     "role": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
     "deadline": "2027-01-12",
@@ -675,6 +1104,10 @@
     "verified": true
   },
   {
+    "hash": "1d508c48",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Kaggle",
     "role": "Kaggle: Santa 2026 - The Elf Calculator",
     "deadline": "2027-01-21",
@@ -684,51 +1117,84 @@
     "verified": true
   },
   {
+    "hash": "6d6abf3e",
+    "where": "Bengaluru + offices abroad",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Squarepoint Capital",
     "role": "Junior Quant Researcher - ML Alpha Research",
     "deadline": null,
     "url": "https://www.squarepoint-capital.com/open-opportunities?id=6069464&gh_jid=6069464",
-    "who": "Quantitative background, includes advanced degrees in computer science, machine learning / NLP, statistics, signal processing, optimization, mathematics and related STEM",
+    "who": "graduates with a quantitative background; advanced degrees in CS, ML, statistics or maths",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "43056b5d",
+    "where": "Mumbai",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "WorldQuant",
     "role": "Quantitative Researcher - IPM (India)",
     "deadline": null,
     "url": "https://job-boards.greenhouse.io/worldquant/jobs/4715001006",
-    "who": "Degree from a leading university in a quantitative or highly analytical field; ranked in the top 10% of bachelor's degree class; Python and C/C++ on Unix/Linux",
+    "who": "graduates in a quantitative field, ranked in the top 10% of their bachelor's class; Python and C/C++",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "1a9279db",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Amazon",
     "role": "Software Dev Engineer I, Amazon University Talent Acquisition (Bengaluru)",
     "deadline": null,
     "url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-    "who": "Bachelor's degree or above in computer science, computer engineering or related field; knowledge of data structures, algorithms, OO design; C/C++, Python, Java or Perl. The posting opens with: This role is intended for 2026 and 2025 graduates only.",
+    "who": "2025 and 2026 graduates only; bachelor's or above in CS or related",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "bdcb3591",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, PhD, Early Career 2026 (Bengaluru)",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/120415858164933318-software-engineer-phd-early-career-2026",
-    "who": "PhD degree in Computer Science, Electrical Engineering or a related technical field; software development experience; C, C++, Python, Java or Golang",
+    "who": "PhD graduates in CS, EE or related with software development experience",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "fb7d6a87",
+    "where": "Hyderabad",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, PhD, Early Career 2026 (Hyderabad)",
     "deadline": null,
     "url": "https://www.google.com/about/careers/applications/jobs/results/108281679147082438-software-engineer-phd-early-career-2026",
-    "who": "PhD degree in Computer Science, Electrical Engineering or a related technical field; software development experience; C, C++, Python, Java or Golang",
+    "who": "PhD graduates in CS, EE or related with software development experience",
     "field": "software-ai",
     "verified": true
   },
   {
+    "hash": "45b4eefa",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Adobe Research",
     "role": "2027 Intern - Research PhD Intern: Bangalore",
     "deadline": null,
@@ -738,6 +1204,10 @@
     "verified": true
   },
   {
+    "hash": "936f19ba",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "GARC (Generalist Agent Research Collective) on Kaggle",
     "role": "Generalist Gaming Agent",
     "deadline": "2027-02-22",
@@ -747,6 +1217,10 @@
     "verified": true
   },
   {
+    "hash": "0ac0b691",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Quadeye",
     "role": "2027 Graduate - Systems Engineer (Gurgaon)",
     "deadline": null,
@@ -756,6 +1230,12 @@
     "verified": true
   },
   {
+    "hash": "8ee56d95",
+    "where": "Gurugram",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Quadeye",
     "role": "2027 Graduate - Quantitative Researcher (Gurgaon)",
     "deadline": null,
@@ -765,6 +1245,10 @@
     "verified": true
   },
   {
+    "hash": "fbdb91f3",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Twilio",
     "role": "Twilio Voice AI Hackathon",
     "deadline": "2027-01-25",
@@ -774,24 +1258,42 @@
     "verified": true
   },
   {
+    "hash": "65df93b6",
+    "where": "Hong Kong, Singapore, Shanghai",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Jump Trading",
     "role": "Campus AI/ML Researcher (Intern): Hong Kong / Shanghai / Singapore",
     "deadline": null,
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
-    "who": "Researchers with demonstrated ability to apply machine learning; interested in working in Asia full-time after graduation; international students encouraged",
+    "who": "students of any level who can apply machine learning and want to work in Asia after graduation",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "c8293ba9",
+    "where": "Hong Kong, Singapore",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Qube Research & Technologies",
     "role": "2027 Internship or Graduate, Software Engineer and Quantitative Developer (Hong Kong / Singapore)",
     "deadline": null,
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002",
-    "who": "Penultimate or final-year students completing a bachelor's or master's",
+    "who": "second-last and final-year students of a bachelor's or master's",
     "field": "quant",
     "verified": true
   },
   {
+    "hash": "ed14a486",
+    "where": "Hyderabad",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Qualcomm India",
     "role": "Engineer, RF SW (M.Tech, Communication background, 2025/26 batch), Hyderabad",
     "deadline": null,
@@ -801,6 +1303,10 @@
     "verified": true
   },
   {
+    "hash": "3e47b94d",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Cognizant",
     "role": "Open Agentic Web Challenge",
     "deadline": "2027-01-11",
@@ -810,6 +1316,10 @@
     "verified": true
   },
   {
+    "hash": "bc32ea13",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "BranchOut!",
     "role": "HackOut! 2027: Technology for Good",
     "deadline": "2027-01-01",
@@ -819,6 +1329,12 @@
     "verified": true
   },
   {
+    "hash": "0a1a89c6",
+    "where": "8 cities in India",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Microsoft India",
     "role": "Software Engineer Apprenticeship (2026 graduates)",
     "deadline": null,
@@ -828,6 +1344,13 @@
     "verified": true
   },
   {
+    "hash": "5a4f9abc",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Stripe",
     "role": "Software Engineer, New Grad",
     "deadline": null,
@@ -837,6 +1360,13 @@
     "verified": true
   },
   {
+    "hash": "8756b461",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Google",
     "role": "Customer and Partner Solutions Engineering Intern, BS/MS: Summer 2027",
     "deadline": null,
@@ -846,6 +1376,10 @@
     "verified": true
   },
   {
+    "hash": "3e269ab1",
+    "where": "Bengaluru + offices abroad",
+    "degrees": [],
+    "kind": "Full-time",
     "company": "Squarepoint Capital",
     "role": "Desk Quant Analyst (incl. Bangalore)",
     "deadline": null,
@@ -855,6 +1389,10 @@
     "verified": true
   },
   {
+    "hash": "5f27d26d",
+    "where": "Online, then in-person finale",
+    "degrees": [],
+    "kind": "Competition",
     "company": "EY India",
     "role": "EY Techathon 7.0: AI for a Billion Voices",
     "deadline": "2027-01-15",
@@ -864,6 +1402,12 @@
     "verified": true
   },
   {
+    "hash": "8c312a2a",
+    "where": "Mumbai",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Amazon Web Services",
     "role": "Data Center Security Intern, AWS Data Center Security (Mumbai)",
     "deadline": null,
@@ -873,6 +1417,13 @@
     "verified": true
   },
   {
+    "hash": "af81586c",
+    "where": "Hyderabad",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Qualcomm India",
     "role": "Interim Engineering Intern 2027: Software",
     "deadline": null,
@@ -882,6 +1433,10 @@
     "verified": true
   },
   {
+    "hash": "ed790338",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Quadeye",
     "role": "2027 Intern - Software Developer (Product) (Gurgaon)",
     "deadline": null,
@@ -891,6 +1446,10 @@
     "verified": true
   },
   {
+    "hash": "1b068635",
+    "where": "Gurugram",
+    "degrees": [],
+    "kind": "Internship",
     "company": "Quadeye",
     "role": "2027 Intern - Quant Researcher (Gurgaon)",
     "deadline": null,
@@ -900,6 +1459,13 @@
     "verified": true
   },
   {
+    "hash": "fdd14cfa",
+    "where": "Chennai",
+    "degrees": [
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "PayPal",
     "role": "Data Science Intern (Chennai)",
     "deadline": null,
@@ -909,6 +1475,13 @@
     "verified": true
   },
   {
+    "hash": "ad555bfe",
+    "where": "London, Amsterdam",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Jump Trading",
     "role": "Campus Quantitative Trader (Intern): London / Amsterdam",
     "deadline": null,
@@ -918,6 +1491,13 @@
     "verified": true
   },
   {
+    "hash": "a087dd45",
+    "where": "London, Amsterdam",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
     "company": "Jump Trading",
     "role": "Campus Quantitative Trader (Full-Time): London / Amsterdam",
     "deadline": null,
@@ -927,6 +1507,13 @@
     "verified": true
   },
   {
+    "hash": "4bf39cc6",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Rubrik",
     "role": "Software Engineer (CPD) - Winter Intern",
     "deadline": null,
@@ -936,15 +1523,12 @@
     "verified": true
   },
   {
-    "company": "Amazon",
-    "role": "Software Dev Engineer I, Amazon University Talent Acquisition (Bengaluru, second posting)",
-    "deadline": null,
-    "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-    "who": "2025 and 2026 graduates with a CS or related bachelor's or above; students graduating in 2027 are excluded by the posting's own wording",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
+    "hash": "08347d26",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
     "company": "Google",
     "role": "Software Engineer, PhD, Early Career, 2027 (Bengaluru)",
     "deadline": null,
@@ -954,6 +1538,12 @@
     "verified": true
   },
   {
+    "hash": "fb354af5",
+    "where": "Hyderabad",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
     "company": "Google",
     "role": "Research Scientist PhD Intern, Summer 2027 (Hyderabad)",
     "deadline": null,
@@ -963,6 +1553,10 @@
     "verified": true
   },
   {
+    "hash": "8d793418",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Novartis / Kaggle",
     "role": "Kaggle: Novartis - Breast Cancer Progression Prediction",
     "deadline": "2027-03-11",
@@ -972,6 +1566,10 @@
     "verified": true
   },
   {
+    "hash": "0a01b626",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "PetFinder.my / Kaggle",
     "role": "Kaggle: PetFinder.my - AI Fur Good",
     "deadline": "2027-02-28",
@@ -981,6 +1579,10 @@
     "verified": true
   },
   {
+    "hash": "02faba7e",
+    "where": "IIT Kharagpur",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Kshitij, IIT Kharagpur",
     "role": "Kshitij 2027 competitions: Robowars, Laws of Motion, Source Code",
     "deadline": "2026-12-31",
@@ -990,6 +1592,10 @@
     "verified": true
   },
   {
+    "hash": "e5af117b",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Competition",
     "company": "Nebius",
     "role": "Nebius AI Builder Hackathon",
     "deadline": "2027-03-11",
@@ -999,6 +1605,13 @@
     "verified": true
   },
   {
+    "hash": "677a7f6d",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
     "company": "Honeywell",
     "role": "Intern Bachelors Chemical Eng",
     "deadline": null,
@@ -1008,6 +1621,12 @@
     "verified": true
   },
   {
+    "hash": "18885f6e",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Honeywell",
     "role": "Intern (Bachelor's)",
     "deadline": null,
@@ -1017,6 +1636,12 @@
     "verified": true
   },
   {
+    "hash": "7fcd6555",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Texas Instruments",
     "role": "Test Engineer (TMG Development program, new college grads)",
     "deadline": null,
@@ -1026,6 +1651,12 @@
     "verified": true
   },
   {
+    "hash": "be24bc54",
+    "where": "Sanand",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
     "company": "Bosch Rexroth India (Bosch Group)",
     "role": "Graduate Management Trainee, Engineering & Application",
     "deadline": null,
@@ -1035,12 +1666,80 @@
     "verified": true
   },
   {
+    "hash": "fc9e5071",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
     "company": "Airbus",
     "role": "Retrofit Solutions Associate Engineer, Intern (Airbus India, Bengaluru)",
     "deadline": null,
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020",
     "who": "Undergrad B.E. Mechanical or Aeronautical students who can do roughly 6 months in Bengaluru; other branches and postgrads are not named in the posting",
     "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "7ac077e4",
+    "where": "Delhi",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
+    "company": "Wadhwani AI",
+    "role": "Engineering Trainee: Delhi",
+    "deadline": null,
+    "url": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006160157/Engineering-Trainee?source=CareerSite",
+    "who": "Freshers with a bachelor's or master's in computer science, physics or engineering; the posting names no batch",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "b134d31d",
+    "where": "Delhi",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Full-time",
+    "company": "Wadhwani AI",
+    "role": "PI Engineering & Dashboards Trainee: Delhi",
+    "deadline": null,
+    "url": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006623164/PI-Engineering-Dashboards-Trainee?source=CareerSite",
+    "who": "Freshers with a bachelor's or master's in data analytics, CS, physics, statistics, maths or engineering; the posting names no batch",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "5ce1ee77",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
+    "company": "Hevo Data",
+    "role": "Associate SDE: Bengaluru",
+    "deadline": null,
+    "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+    "who": "B.Tech freshers in computer science or equivalent, ideally with an internship behind them; the posting names no batch",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "e3217e4d",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
+    "company": "Hevo Data",
+    "role": "SDE I: Bengaluru",
+    "deadline": null,
+    "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+    "who": "B.Tech graduates in computer science or equivalent with 0 to 1 years of experience; the posting names no batch",
+    "field": "software-ai",
     "verified": true
   }
 ]

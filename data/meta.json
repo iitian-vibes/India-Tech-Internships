@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T10:32:34.324Z",
+  "updated_at": "2026-12-22T10:49:32.610Z",
   "counts": {
     "india": 0,
     "remote": 0,
     "abroad": 1,
-    "desk": 116,
-    "total": 117
+    "desk": 119,
+    "total": 120
   },
   "companies_ok": 56,
   "companies_failed": [
@@ -24,7 +24,7 @@
     "zendesk"
   ],
   "jobs_by_company": {
-    "razorpay": 26,
+    "razorpay": 25,
     "groww": 8,
     "cred": 15,
     "meesho": 62,
@@ -79,7 +79,7 @@
     "1password": 61,
     "render": 42,
     "zendesk": 71,
-    "inmobi": 54,
+    "inmobi": 53,
     "observe-ai": 7,
     "glean": 112,
     "freshworks": 0,
