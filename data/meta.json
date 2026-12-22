@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-22T10:51:53.796Z",
+  "updated_at": "2026-12-22T10:55:08.232Z",
   "counts": {
     "india": 0,
     "remote": 0,
     "abroad": 1,
-    "desk": 119,
-    "total": 120
+    "desk": 128,
+    "total": 129
   },
-  "companies_ok": 56,
+  "companies_ok": 60,
   "companies_failed": [
-    "adobe",
     "barclays",
     "browserstack",
     "cadence",
@@ -18,10 +17,7 @@
     "intel",
     "mastercard",
     "nvidia",
-    "samsung",
-    "sprinklr",
-    "uniphore",
-    "zendesk"
+    "samsung"
   ],
   "jobs_by_company": {
     "razorpay": 25,
@@ -32,7 +28,7 @@
     "sarvam": 46,
     "composio": 19,
     "nvidia": 200,
-    "adobe": 121,
+    "adobe": 160,
     "intel": 200,
     "samsung": 200,
     "arcesium": 39,
@@ -78,13 +74,13 @@
     "linear": 33,
     "1password": 61,
     "render": 42,
-    "zendesk": 71,
+    "zendesk": 79,
     "inmobi": 53,
     "observe-ai": 7,
     "glean": 112,
     "freshworks": 0,
     "browserstack": 17,
-    "sprinklr": 18,
+    "sprinklr": 23,
     "uniphore": 11,
     "fractal-analytics": 28,
     "postman": 18,

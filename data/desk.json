@@ -1741,5 +1741,148 @@
     "who": "B.Tech graduates in computer science or equivalent with 0 to 1 years of experience; the posting names no batch",
     "field": "software-ai",
     "verified": true
+  },
+  {
+    "hash": "628b8922",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Amazon",
+    "role": "SDE I Intern: Bengaluru (2028 graduates, six months)",
+    "deadline": null,
+    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+    "who": "Bachelor's and master's students in CS, computer engineering or a related field graduating in 2028 (third years of a four-year B.Tech, first years of a two-year master's); other batches cannot apply",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "cdea5d82",
+    "where": "Hyderabad",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Marvell",
+    "role": "Research Intern, Physical AI and Robotics Systems: Hyderabad",
+    "deadline": null,
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
+    "who": "PhD students in CS, EE, computer engineering, robotics or a related field",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "caf1424c",
+    "where": "Hyderabad",
+    "degrees": [
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Marvell",
+    "role": "Research Intern, FPGA & Silicon Prototyping: Hyderabad",
+    "deadline": null,
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
+    "who": "PhD, MS by Research and M.Tech by Research students in CS, computer, electronics or electrical engineering or a related field; B.Tech and coursework-only M.Tech students are not listed",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "3cc8f500",
+    "where": "Hyderabad",
+    "degrees": [
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Marvell",
+    "role": "Research Intern, Autonomous Infrastructure and Telemetry: Hyderabad",
+    "deadline": null,
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
+    "who": "PhD, MS by Research and M.Tech by Research students in CS, computer, electronics or electrical engineering or a related field; B.Tech and coursework-only M.Tech students are not listed",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "7e94186f",
+    "where": "Hyderabad",
+    "degrees": [
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Marvell",
+    "role": "Research Intern, Storage Systems for AI: Hyderabad",
+    "deadline": null,
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
+    "who": "PhD, MS by Research and M.Tech by Research students in CS, computer, electronics or electrical engineering or a related field; B.Tech and coursework-only M.Tech students are not listed",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "89804297",
+    "where": "Hyderabad",
+    "degrees": [
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Marvell",
+    "role": "Research Intern, AI-Scale Protocols & Simulation: Hyderabad",
+    "deadline": null,
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
+    "who": "PhD, MS by Research and M.Tech by Research students in CS, computer, electronics or electrical engineering or a related field; B.Tech and coursework-only M.Tech students are not listed",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "e72402c9",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Cadence",
+    "role": "Intern, EDA/CAD Services: Bengaluru",
+    "deadline": "2026-12-31",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629",
+    "who": "B.Tech or M.Tech in electronics or equivalent, with working knowledge of Cadence Virtuoso; the posting names no batch",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "fdef4511",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Thales",
+    "role": "Software Intern: Bengaluru",
+    "deadline": null,
+    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Software-Intern_R0347867",
+    "who": "Bachelor's (BE) or master's in computer science, information science, electronics or allied branches; the posting names no batch",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "a5201919",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Thales",
+    "role": "Hardware Intern: Bengaluru",
+    "deadline": null,
+    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Hardware-Intern_R0347897",
+    "who": "Bachelor's or master's in electronics engineering; the posting names no batch",
+    "field": "core",
+    "verified": true
   }
 ]
