@@ -4,7 +4,7 @@
 
 Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
 
-**117 open** · Last updated: 21 Dec 2026, 16:26 IST · ⭐ Star to get updates
+**117 open** · Last updated: 22 Dec 2026, 16:02 IST · ⭐ Star to get updates
 
 📣 [Daily list on Telegram](https://t.me/DeadlinedeskIndia) · 🔔 [Personal reminders](https://t.me/DeadlineDeskBot?start=sgithub) · 📅 [Add every deadline to Google Calendar](https://calendar.google.com/calendar/u/0/r/settings/addbyurl?cid=https%3A%2F%2Fiitianvibes.com%2Fblog%2Fdeadline-desk%2Fcalendar.ics) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](https://iitianvibes.com/blog/deadline-desk/?utm_source=github&utm_medium=readme&utm_campaign=india_tech_internships) · ➕ [Submit an internship](https://github.com/iitian-vibes/India-Tech-Internships/issues/new?template=submit-internship.yml)
 
@@ -34,14 +34,12 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Cars24 | +3 more at Cars24 |  | [Careers](https://careers.cars24.com/intern/?id=a6a560b13cacdd) |  |
 | Microsoft | Applied Sciences Intern: India ✓ | India | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | open |
 | Amazon | Software Dev Engineer I, Amazon University Talent Acquisition \(Bengaluru\) ✓ | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) | open |
-| Amazon | SDE I Intern, 6-month 2027 internship \(Amazon India\) ✓ | India | [Apply](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | open |
 | Amazon | Software Dev Engineer I, Amazon University Talent Acquisition \(Bengaluru, second posting\) ✓ | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) | open |
 | Adobe Research | 2027 Intern - Research PhD Intern: Bangalore ✓ | Bangalore | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016) | open |
 | Microsoft India | Software Engineer Apprenticeship \(2026 graduates\) ✓ | See posting | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557022190) | open |
 | Stripe | Software Engineer, New Grad ✓ | See posting | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | open |
 | Quadeye | 2027 Intern - Software Developer \(Product\) \(Gurgaon\) ✓ | Gurgaon | [Apply](https://www.quadeye.com/jobs/10/2027-intern-software-developer-product) | open |
 | PayPal | Data Science Intern \(Chennai\) ✓ | Chennai | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | open |
-| Rolls-Royce | Intern - Software Development and Data Science \(Pune\) ✓ | Pune | [Apply](https://careers.rolls-royce.com/en/jobs/intern-software-development-and-data-science/JR6163431) | closes 20 Dec |
 | Rubrik | Software Engineer \(CPD\) - Winter Intern ✓ | See posting | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | open |
 
 ## 📈 Quant
@@ -50,8 +48,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 | Company | Role | Where | Apply | Age |
 |---|---|---|---|---|
-| Flow Traders | Summer Trading Internship | Amsterdam \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8260920) | 75d |
-| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 139d |
+| Flow Traders | Trading Intern ✓ | Hong Kong \(abroad, visa\) | [Apply](https://job-boards.greenhouse.io/flowtraders/jobs/8102618) | 140d |
 | Jane Street | Quantitative Trader: Summer Internship 2027 \(Hong Kong\) ✓ | Hong Kong | [Apply](https://www.janestreet.com/join-jane-street/apply/8623733002?gh_jid=8623733002) | open |
 | Hudson River Trading | Algorithm Development \(Quant Research & Trading\) Internship: Summer 2027 ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | open |
 | Hudson River Trading | Algorithm Developer \(Quant Research & Trading\): 2027 Grads ✓ | See posting | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050) | open |
@@ -97,6 +94,11 @@ Prestigious internships, hackathons and competitions for engineering students in
 | Meta | ASIC Engineer Intern, Design Verification: Bangalore ✓ | Bangalore | [Apply](https://www.metacareers.com/profile/job_details/1123459746795309) | open |
 | Synopsys | Digital Design Apprenticeship \(Standard Cell Library Characterization\), Digital Library Characterization \(Bengaluru\) ✓ | Bengaluru | [Apply](https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248) | open |
 | Amazon Web Services | Data Center Security Intern, AWS Data Center Security \(Mumbai\) ✓ | Mumbai | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | open |
+| Honeywell | Intern Bachelors Chemical Eng ✓ | See posting | [Apply](https://careers.honeywell.com/en/sites/CX_1/job/161162) | open |
+| Honeywell | Intern \(Bachelor's\) ✓ | See posting | [Apply](https://careers.honeywell.com/en/sites/CX_1/job/162282) | open |
+| Texas Instruments | Test Engineer \(TMG Development program, new college grads\) ✓ | See posting | [Apply](https://careers.ti.com/en/sites/CX/job/25020665) | open |
+| Bosch Rexroth India \(Bosch Group\) | Graduate Management Trainee, Engineering & Application ✓ | See posting | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000135641599-in-bosch-rexroth-india-graduate-management-traninee-engineering-application?oga=true) | open |
+| Airbus | Retrofit Solutions Associate Engineer, Intern \(Airbus India, Bengaluru\) ✓ | India | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020) | open |
 
 ## 🔬 Research
 
@@ -139,9 +141,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 | GARC \(Generalist Agent Research Collective\) on Kaggle | Generalist Gaming Agent ✓ | See posting | [Apply](https://www.kaggle.com/competitions/generalist-gaming-agent) | closes 22 Feb |
 | Twilio | Twilio Voice AI Hackathon ✓ | See posting | [Apply](https://twilio.devpost.com/) | closes 25 Jan |
 | Cognizant | Open Agentic Web Challenge ✓ | See posting | [Apply](https://cognizant-agenticweb.devpost.com/) | closes 11 Jan |
-| Pune Institute of Computer Technology \(PICT\) | TechFiesta '27 Hackathon ✓ | See posting | [Apply](https://techfiesta.pict.edu/) | closes 20 Dec |
 | BranchOut\! | HackOut\! 2027: Technology for Good ✓ | See posting | [Apply](https://hackout-branchout.devpost.com/) | closes 1 Jan |
-| IIT Madras \(CoERS / RBG Labs\) | Road Safety Innovation Challenge and Hackathon 2027 ✓ | See posting | [Apply](https://coers.iitm.ac.in/road-safety-hackathon-2027/) | closes 20 Dec |
 | EY India | EY Techathon 7.0: AI for a Billion Voices ✓ | See posting | [Apply](https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india) | closes 15 Jan |
 | Novartis / Kaggle | Kaggle: Novartis - Breast Cancer Progression Prediction ✓ | See posting | [Apply](https://www.kaggle.com/competitions/novartis-breastcancer) | closes 11 Mar |
 | PetFinder.my / Kaggle | Kaggle: PetFinder.my - AI Fur Good ✓ | See posting | [Apply](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | closes 28 Feb |
@@ -150,6 +150,7 @@ Prestigious internships, hackathons and competitions for engineering students in
 
 ## 🔒 Recently closed
 
+- ~~Summer Trading Internship~~ at Flow Traders (closed 2026-12-22)
 - ~~Software Engineer, New Grad~~ at Stripe (closed 2026-12-21)
 
 ---

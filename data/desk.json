@@ -810,15 +810,6 @@
     "verified": true
   },
   {
-    "company": "Pune Institute of Computer Technology (PICT)",
-    "role": "TechFiesta '27 Hackathon",
-    "deadline": "2026-12-20",
-    "url": "https://techfiesta.pict.edu/",
-    "who": "any college student, any year and branch, in a team of up to six; school students are not covered",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "company": "BranchOut!",
     "role": "HackOut! 2027: Technology for Good",
     "deadline": "2027-01-01",
@@ -846,15 +837,6 @@
     "verified": true
   },
   {
-    "company": "IIT Madras (CoERS / RBG Labs)",
-    "role": "Road Safety Innovation Challenge and Hackathon 2027",
-    "deadline": "2026-12-20",
-    "url": "https://coers.iitm.ac.in/road-safety-hackathon-2027/",
-    "who": "any college student, any year and branch, alone or in a team of up to four; it is not student-only, so you compete against startups and professionals too, and one person can be in only one team",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "company": "Google",
     "role": "Customer and Partner Solutions Engineering Intern, BS/MS: Summer 2027",
     "deadline": null,
@@ -879,15 +861,6 @@
     "url": "https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india",
     "who": "college students in India, any year and branch, registering with a team and a proposed problem statement; school students and graduates who are no longer enrolled are not the target (the release says 'college students'; team size is not stated on the release)",
     "field": "hackathons",
-    "verified": true
-  },
-  {
-    "company": "Amazon",
-    "role": "SDE I Intern, 6-month 2027 internship (Amazon India)",
-    "deadline": null,
-    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
-    "who": "CS/CE/related students graduating in 2028 (third year of a four-year B.Tech, or first year of a two-year master's); 2027 and 2029 graduates are not in this batch. Needs a six-month full-time gap with no classes or projects.",
-    "field": "software-ai",
     "verified": true
   },
   {
@@ -932,15 +905,6 @@
     "deadline": null,
     "url": "https://paypal.eightfold.ai/careers/job/274924005687",
     "who": "MS/PhD students in statistics, maths, CS, OR, engineering or economics graduating in 2028 or 2029; B.Tech/BS students and anyone graduating in 2027 or earlier are not eligible",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
-    "company": "Rolls-Royce",
-    "role": "Intern - Software Development and Data Science (Pune)",
-    "deadline": "2026-12-20",
-    "url": "https://careers.rolls-royce.com/en/jobs/intern-software-development-and-data-science/JR6163431",
-    "who": "third and final-year B.Tech/B.E. students and master's students in engineering or CS who can intern full-time in Pune from January to June 2027 (six months, fixed-term); graduates are not the target",
     "field": "software-ai",
     "verified": true
   },
@@ -1032,6 +996,51 @@
     "url": "https://nebiusaibuilderhackathon.devpost.com/",
     "who": "anyone 18+ living in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
     "field": "hackathons",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern Bachelors Chemical Eng",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/CX_1/job/161162",
+    "who": "Chemical engineering students (bachelor's or master's) currently enrolled; no batch year stated",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Honeywell",
+    "role": "Intern (Bachelor's)",
+    "deadline": null,
+    "url": "https://careers.honeywell.com/en/sites/CX_1/job/162282",
+    "who": "Bachelor's students in an engineering or business-type degree; no year or CGPA rule stated",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Texas Instruments",
+    "role": "Test Engineer (TMG Development program, new college grads)",
+    "deadline": null,
+    "url": "https://careers.ti.com/en/sites/CX/job/25020665",
+    "who": "Graduating or just-graduated electrical engineers; stops at those with years of experience (it is a new-college-grad programme)",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Bosch Rexroth India (Bosch Group)",
+    "role": "Graduate Management Trainee, Engineering & Application",
+    "deadline": null,
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135641599-in-bosch-rexroth-india-graduate-management-traninee-engineering-application?oga=true",
+    "who": "Mechanical or mechatronics B.Tech graduates; CGPA floors apply; stops at non-mechanical streams",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "company": "Airbus",
+    "role": "Retrofit Solutions Associate Engineer, Intern (Airbus India, Bengaluru)",
+    "deadline": null,
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020",
+    "who": "Undergrad B.E. Mechanical or Aeronautical students who can do roughly 6 months in Bengaluru; other branches and postgrads are not named in the posting",
+    "field": "core",
     "verified": true
   }
 ]
