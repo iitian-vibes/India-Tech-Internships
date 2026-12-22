@@ -206,7 +206,7 @@ function groupByCompany(rows) {
   const groups = [...byCompany.values()].map((g) => [...g].sort((a, b) => fitRank(a) - fitRank(b) || byNewest(a, b)));
   // India first, then online, then abroad: most readers want something they can reach without a visa. Inside
   // each, internships before full-time jobs, and roles open to more degrees before PhD-only ones.
-  groups.sort((a, b) => regionRank(a[0]) - regionRank(b[0]) || mean(a) - mean(b) || byNewest(a[0], b[0]));
+  groups.sort((a, b) => regionRank(a[0]) - regionRank(b[0]) || mean(a) - mean(b) || a.length - b.length || byNewest(a[0], b[0]));
   return groups;
 }
 
@@ -273,8 +273,8 @@ Tech internships, new-grad roles, research programmes and hackathons open to stu
 
 | You want | Tap |
 |---|---|
-| A reminder 7 days, 2 days and on the last day before something closes | **Remind me** on any row |
-| A message when a company posts a new role | **Follow** on any row |
+| A reminder 7 days, 2 days and on the last day before something closes | **Remind me** (rows with a date) |
+| A message when a company posts a new role | **Follow** ("until filled" rows) |
 | Only one kind: software, quant, core, research, hackathons, scholarships, govt exams | [Pick your topics](${BOT}topics-sgithub) |
 | The daily list for everyone | [@DeadlinedeskIndia](https://t.me/DeadlinedeskIndia) |
 | All dates in your calendar | [Google Calendar](${GCAL}) |
