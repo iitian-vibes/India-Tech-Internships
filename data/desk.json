@@ -439,6 +439,22 @@
     "verified": true
   },
   {
+    "hash": "1e4c3170",
+    "where": "Rehovot, Israel",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Weizmann Institute of Science (Israel)",
+    "role": "Weizmann Kupcinet-Getz International Summer Program 2027",
+    "deadline": "2027-01-20",
+    "url": "https://info.weizmann.ac.il/en/kupcinet-getz-international-summer-program/",
+    "who": "bachelor's or master's students in science, maths or CS who have finished first year, and recent graduates; not PhD students",
+    "field": "research",
+    "verified": true
+  },
+  {
     "hash": "25c6bad3",
     "where": "Singapore",
     "degrees": [
@@ -1062,19 +1078,6 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/95785531123606214-software-engineer-persistent-disk-phd-early-career-2026",
     "who": "CS/EE PhD graduates (or finishing PhDs) who have published on storage or distributed systems; no PhD means you're out",
     "field": "software-ai",
-    "verified": true
-  },
-  {
-    "hash": "ad01e873",
-    "where": "Online",
-    "degrees": [],
-    "kind": "Competition",
-    "company": "Atlassian",
-    "role": "Codegeist 2026",
-    "deadline": "2026-12-22",
-    "url": "https://codegeist2026.devpost.com/",
-    "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
-    "field": "hackathons",
     "verified": true
   },
   {
@@ -1883,6 +1886,19 @@
     "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Hardware-Intern_R0347897",
     "who": "Bachelor's or master's in electronics engineering; the posting names no batch",
     "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "f2d6535d",
+    "where": "Online, then the final in Nagpur",
+    "degrees": [],
+    "kind": "Competition",
+    "company": "E-Cell, VNIT Nagpur",
+    "role": "Startup Conclave 2027",
+    "deadline": "2026-12-31",
+    "url": "https://startupconclave.ecellvnit.org/",
+    "who": "students and early founders in India with a startup idea, any year, degree or branch (the page sets no limit); shortlisted teams must be able to pitch in person in Nagpur on 7 February",
+    "field": "hackathons",
     "verified": true
   }
 ]
