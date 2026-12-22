@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { renderReadme, cell, istStamp, careersUrlOf, jobKeyOf, dedupeDeskRows } from '../scripts/render.mjs';
+import { renderReadme, cell, istStamp, careersUrlOf, jobKeyOf, dedupeDeskRows, whoCell, bellCell, orgSlug } from '../scripts/render.mjs';
 
 const row = (o) => ({ id: 'a:lever:1', company: 'Acme', company_slug: 'acme', role: 'SDE Intern', location: 'Pune', section: 'india', url: 'https://jobs/1', posted: '2026-10-10', batch: 'Any', stipend: null, source: 'lever', first_seen: '2026-10-10', field: 'software-ai', ...o });
 const meta = { updated_at: '2026-10-12T03:44:00.000Z', counts: { india: 1, remote: 0, abroad: 0, desk: 0, total: 1 } };
@@ -128,7 +128,7 @@ test('Fix round 2, item 4: the three Fix-round-1 real examples still match after
   assert.equal(r.rows.find((x) => x.id === 'f1').deskConfirmed, true);
 });
 
-test('renderReadme integration: the three real duplicate examples render exactly once each, in the bot row\'s field, with the ✓ marker and closing date folded into Role', () => {
+test('renderReadme integration: the three real duplicate examples render exactly once each, in the bot row\'s field, with the ✓ marker and the Desk closing date', () => {
   const others = [
     { id: 's1', company: 'Stripe', company_slug: 'stripe', role: 'Software Engineer, Intern', location: 'Bengaluru', section: 'india', url: 'https://stripe.com/jobs/search?gh_jid=8031833', posted: '2026-07-10', batch: 'Any', stipend: null, source: 'greenhouse', first_seen: '2026-07-10', field: 'software-ai' },
     { id: 't1', company: 'Tower Research Capital', company_slug: 'tower-research-capital', role: 'Intern - AI/ML', location: 'Gurgaon', section: 'india', url: 'https://www.tower-research.com/open-positions/?gh_jid=8143756', posted: '2026-08-20', batch: 'Any', stipend: null, source: 'greenhouse', first_seen: '2026-08-20', field: 'quant' },
@@ -142,22 +142,22 @@ test('renderReadme integration: the three real duplicate examples render exactly
   const md = renderReadme({ rows: others, closed: [], desk, meta });
   // one Stripe row, not two, and it shows the bot's own location (not blank)
   assert.equal((md.match(/\| Stripe \|/g) ?? []).length, 1);
-  assert.match(md, /\| Stripe \| Software Engineer, Intern ✓ \| Bengaluru \| \[Apply\]\(https:\/\/stripe\.com\/jobs\/search\?gh_jid=8031833\) \| \d+d \|/);
+  assert.match(md, /\| Stripe \| Software Engineer, Intern ✓ \| See posting \| 🇮🇳 Bengaluru \| Until filled \\\(posted \d+d ago\\\) \| \[Apply\]\(https:\/\/stripe\.com\/jobs\/search\?gh_jid=8031833\) \| \[Follow\]\(https:\/\/t\.me\/DeadlineDeskBot\?start=ostripe-sgithub\) \|/);
   // Tower's row appears once, under Quant (the bot row's field), not under Software & AI (the desk row's field)
   assert.equal((md.match(/\| Tower Research Capital \|/g) ?? []).length, 1);
   const softwareAiSection = md.slice(md.indexOf('## 💻 Software & AI'), md.indexOf('## 📈 Quant'));
   const quantSection = md.slice(md.indexOf('## 📈 Quant'), md.indexOf('## ⚙️ Core Engineering'));
   assert.match(quantSection, /Tower Research Capital/);
   assert.doesNotMatch(softwareAiSection, /Tower Research Capital/);
-  // Flow Traders appears once, with the desk's closing date folded into the Role cell
+  // Flow Traders appears once, with the desk's closing date in the Closes column
   assert.equal((md.match(/\| Flow Traders \|/g) ?? []).length, 1);
-  assert.match(md, /\| Flow Traders \| Trading Intern ✓ \\\(closes 15 Nov\\\) \| Hong Kong \\\(abroad, visa\\\) \| \[Apply\]\(https:\/\/job-boards\.greenhouse\.io\/flowtraders\/jobs\/8102618\) \| \d+d \|/);
+  assert.match(md, /\| Flow Traders \| Trading Intern ✓ \| See posting \| 🌍 Hong Kong \\\(visa needed\\\) \| 15 Nov \| \[Apply\]/);
 });
 
 test('README has header with updated intro, title, star line, and no em-dashes', () => {
   const md = renderReadme({ rows: [row({})], closed: [], desk: [], meta });
   assert.match(md, /^# 🇮🇳 India Tech Internships$/m);
-  assert.match(md, /Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research\. Hand-picked, checked daily\./);
+  assert.match(md, /B\.Tech, BSc, M\.Tech, MSc, PhD, any college: every row says who can apply and whether it is in India or abroad\./);
   assert.match(md, /Last updated: 12 Oct 2026, 09:14 IST/);
   assert.match(md, /⭐ Star to get updates/);
   assert.doesNotMatch(md, /—/);
@@ -174,14 +174,14 @@ test('section order: Software & AI, Quant, Core Engineering, Research', () => {
   assert.ok(sw < qt && qt < co && co < rs, `expected order sw<qt<co<rs, got ${JSON.stringify({ sw, qt, co, rs })}`);
 });
 
-test('table columns are Company, Role, Where, Apply, Age — no Batch or Stipend headers', () => {
+test('table columns are Company, Role, Who can apply, Where, Closes, Apply, Telegram: no Batch or Stipend headers', () => {
   const md = renderReadme({ rows: [row({})], closed: [], desk: [], meta });
-  assert.match(md, /\| Company \| Role \| Where \| Apply \| Age \|/);
+  assert.match(md, /\| Company \| Role \| Who can apply \| Where \| Closes \| Apply \| Telegram \|/);
   assert.doesNotMatch(md, /\| ?Batch ?\|/);
   assert.doesNotMatch(md, /\| ?Stipend ?\|/);
 });
 
-test('Where shows location plus (remote) or (abroad, visa) per section; plain for india', () => {
+test('Where flags India, online or abroad, then the place', () => {
   const md = renderReadme({
     rows: [
       row({ id: 'i', company: 'IndiaCo', company_slug: 'indiaco', location: 'Pune', section: 'india' }),
@@ -190,9 +190,9 @@ test('Where shows location plus (remote) or (abroad, visa) per section; plain fo
     ],
     closed: [], desk: [], meta,
   });
-  assert.match(md, /\| Pune \|/);
-  assert.match(md, /\| Remote - India \\\(remote\\\) \|/);
-  assert.match(md, /\| Hong Kong \\\(abroad, visa\\\) \|/);
+  assert.match(md, /\| 🇮🇳 Pune \|/);
+  assert.match(md, /\| 🌐 Remote - India \\\(remote\\\) \|/);
+  assert.match(md, /\| 🌍 Hong Kong \\\(visa needed\\\) \|/);
 });
 
 test('inline stipend appears in the Role cell only when stated, nothing added when absent', () => {
@@ -205,7 +205,7 @@ test('inline stipend appears in the Role cell only when stated, nothing added wh
   assert.doesNotMatch(md, /not stated/);
 });
 
-test('desk rows merge into their field section, marked with a ✓, "closes D Mon"/"open" in Age, and a derived Where', () => {
+test('desk rows merge into their field section, marked with a ✓, with who, where, closing date and a Telegram link', () => {
   const md = renderReadme({
     rows: [], closed: [],
     desk: [
@@ -214,8 +214,8 @@ test('desk rows merge into their field section, marked with a ✓, "closes D Mon
     ],
     meta,
   });
-  assert.match(md, /## 💻 Software & AI[\s\S]*\| Jane Street \| SWE Intern: Hong Kong ✓ \| Hong Kong \| \[Apply\]\(https:\/\/js\/x\) \| closes 1 Nov \|/);
-  assert.match(md, /## 📈 Quant[\s\S]*\| IMC Trading \| Quant Trader Intern ✓ \| See posting \| \[Apply\]\(https:\/\/imc\/x\) \| open \|/);
+  assert.match(md, /## 💻 Software & AI[\s\S]*\| Jane Street \| SWE Intern: Hong Kong ✓ \| Third years \| 🌍 Hong Kong \| 1 Nov \| \[Apply\]\(https:\/\/js\/x\) \|/);
+  assert.match(md, /## 📈 Quant[\s\S]*\| IMC Trading \| Quant Trader Intern ✓ \| Final years \| See posting \| Until filled \| \[Apply\]\(https:\/\/imc\/x\) \| \[Follow\]\(https:\/\/t\.me\/DeadlineDeskBot\?start=oimc_trading-sgithub\) \|/);
 });
 
 test('Desk-row Where derivation: India cities and the extra global-hub vocabulary, falling back to "See posting"', () => {
@@ -225,11 +225,11 @@ test('Desk-row Where derivation: India cities and the extra global-hub vocabular
     desk: [d('A', 'Intern: AI/ML, Gurgaon'), d('B', 'Grad: Singapore'), d('C', 'Grad: Amsterdam'), d('D', 'Grad: Aarhus'), d('E', 'Nothing to go on')],
     meta,
   });
-  assert.match(md, /\| Intern: AI\/ML, Gurgaon ✓ \| Gurgaon \|/);
-  assert.match(md, /\| Grad: Singapore ✓ \| Singapore \|/);
-  assert.match(md, /\| Grad: Amsterdam ✓ \| Amsterdam \|/);
-  assert.match(md, /\| Grad: Aarhus ✓ \| Aarhus \|/);
-  assert.match(md, /\| Nothing to go on ✓ \| See posting \|/);
+  assert.match(md, /\| Intern: AI\/ML, Gurgaon ✓ \| See posting \| 🇮🇳 Gurgaon \|/);
+  assert.match(md, /\| Grad: Singapore ✓ \| See posting \| 🌍 Singapore \|/);
+  assert.match(md, /\| Grad: Amsterdam ✓ \| See posting \| 🌍 Amsterdam \|/);
+  assert.match(md, /\| Grad: Aarhus ✓ \| See posting \| 🌍 Aarhus \|/);
+  assert.match(md, /\| Nothing to go on ✓ \| See posting \| See posting \|/);
 });
 
 test('collapse: only 5+ rows from one company in a section collapse (show 3, "+N more", N at least 2)', () => {
@@ -266,7 +266,7 @@ test('fix round 2, finding 6 (carried forward): a desk deadline is escaped throu
     meta,
   });
   // a raw deadline would inject a literal "|" and break the table into extra columns, and would render a clickable link
-  assert.match(md, /closes Rolling \\\| \\\[Click\\\]\\\(https:\/\/phish\.example\\\)/);
+  assert.match(md, /\| Rolling \\\| \\\[Click\\\]\\\(https:\/\/phish\.example\\\)/);
 });
 
 test('Apply links encode parentheses', () => {
@@ -299,4 +299,29 @@ test('recently-closed list is kept, with the escape-safe rendering it already ha
   const md = renderReadme({ rows: [row({})], closed: [{ ...row({ id: 'c', role: 'Old Intern' }), closed_at: '2026-10-11' }], desk: [], meta });
   assert.match(md, /~~Old Intern~~/);
   assert.match(md, /## 🔒 Recently closed/);
+});
+
+test('Who can apply: names every degree level the posting names, and says when it is PhD only', () => {
+  assert.equal(whoCell({ degrees: ['UG', 'PG'], who: '2027 batch; CSE or ECE' }), '**B.Tech / BSc, M.Tech / MSc**<br>2027 batch; CSE or ECE');
+  assert.match(whoCell({ degrees: ['PhD'], who: 'PhD students in CS' }), /^\*\*PhD only\*\*<br>/);
+  assert.equal(whoCell({ who: '' }), 'See posting');
+  assert.doesNotMatch(whoCell({ who: 'x | [y](https://phish.example)' }), /\[y\]\(/);
+});
+test('Telegram link: a dated row gets a reminder, an undated one a company follow; slugs match the bot', () => {
+  assert.match(bellCell({ verified: true, hash: '0123abcd', deadline: '2027-01-01', company: 'X' }), /\[Remind me\]\(https:\/\/t\.me\/DeadlineDeskBot\?start=r0123abcd-sgithub\)/);
+  assert.equal(orgSlug('Qualcomm India'), 'qualcomm');
+  assert.equal(orgSlug('Bosch Rexroth India (Bosch Group)'), 'bosch_rexroth');
+  assert.equal(orgSlug('Larsen & Toubro'), 'larsen_toubro');
+});
+test('no collapse without a real careers page to link to', () => {
+  const rows = Array.from({ length: 6 }, (_, i) => row({ id: `z${i}`, company: 'NoBoard', company_slug: 'noboard', url: `https://nb/${i}` }));
+  assert.doesNotMatch(renderReadme({ rows, closed: [], desk: [], meta }), /more at NoBoard/);
+});
+
+test('order: India before abroad, internships before full-time jobs, wider eligibility before PhD-only', () => {
+  const d = (company, where, kind, degrees = []) => ({ company, role: `Role ${company}`, where, kind, degrees, deadline: null, url: `https://x/${company}`, who: 'any year', field: 'quant', verified: true });
+  const md = renderReadme({ rows: [], closed: [], meta, desk: [d('AbroadCo', 'London', 'Internship'), d('JobCo', 'Pune', 'Full-time'), d('PhdCo', 'Pune', 'Internship', ['PhD']), d('InternCo', 'Pune', 'Internship')] });
+  const at = (c) => md.indexOf(`| ${c} |`);
+  assert.ok(at('InternCo') < at('JobCo') && at('InternCo') < at('PhdCo') && at('JobCo') < at('AbroadCo') && at('PhdCo') < at('AbroadCo'));
+  assert.match(md, /Role JobCo · full-time job ✓/);
 });

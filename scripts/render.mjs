@@ -38,26 +38,53 @@ export function careersUrlOf(company) {
   }
 }
 
-// Fix round 1: a Desk row's upstream feed carries no location field at all, only `company`/`role`. Rather
-// than render blank, derive a city/country from the role text itself, reusing filter.mjs's exact India
-// vocabulary (so it never drifts from what classifyLocation already considers "India") plus the other
-// global hub cities these grad/intern postings name. Falls back to "See posting" when nothing is found —
-// never guesses.
+// "Where": a flag that answers "India or abroad?" at a glance, then the place. The Desk states `where` on every
+// row; for one that doesn't, the place comes from the role text, and "See posting" when nothing is found. Never a guess.
 const OTHER_CITIES = /\b(hong kong|singapore|shanghai|sydney|melbourne|london|dublin|zurich|geneva|berlin|paris|amsterdam|aarhus|tokyo|dubai|toronto|austin|boston|seattle|san francisco|new york|chicago)\b/i;
-function whereFromText(text = '') {
-  const india = INDIA.exec(text);
-  if (india) return india[0];
-  const other = OTHER_CITIES.exec(text);
-  if (other) return other[0];
-  return 'See posting';
+const placeFromText = (text = '') => (INDIA.exec(text) ?? OTHER_CITIES.exec(text))?.[0] ?? '';
+const IN_INDIA = /\b(IIT|NIT|sanand|india)\b/i;
+export function regionOf(r) {
+  if (!r.verified) return r.section === 'remote' ? 'online' : r.section === 'abroad' ? 'abroad' : 'india';
+  const w = r.where || placeFromText(r.role);
+  if (/^online\b/i.test(w)) return 'online';
+  if (!w) return 'unknown';
+  // "Japan, China, Singapore or Hyderabad" is an abroad programme with one Indian host, so the FIRST place decides.
+  const first = w.split(/,| or | \+ /)[0];
+  return INDIA.test(first) || IN_INDIA.test(w) ? 'india' : 'abroad';
+}
+const FLAG = { india: '🇮🇳 ', abroad: '🌍 ', online: '🌐 ', unknown: '' };
+function whereOf(r) {
+  const place = r.verified ? r.where || placeFromText(r.role) || 'See posting' : `${r.location ?? ''}${r.section === 'remote' ? ' (remote)' : r.section === 'abroad' ? ' (visa needed)' : ''}`;
+  return `${FLAG[regionOf(r)]}${place}`;
 }
 
-// "Where" column: plain location for an india-section row, with a suffix for remote/abroad. A desk
-// (verified) row has no location field from the upstream feed, so it's derived from the role text instead.
-function whereOf(r) {
-  if (r.verified) return whereFromText(r.role);
-  const suffix = r.section === 'remote' ? ' (remote)' : r.section === 'abroad' ? ' (abroad, visa)' : '';
-  return `${r.location ?? ''}${suffix}`;
+// "Who can apply": the degree levels the posting names, in bold, then the year/branch/CGPA line in plain words.
+// Every degree is welcome in this list, so this column is what tells a student whether a row is for them.
+const DEGREE = { UG: 'B.Tech / BSc', PG: 'M.Tech / MSc', PhD: 'PhD' };
+const clip = (s, n) => {
+  if (s.length <= n) return s;
+  const cut = s.slice(0, n + 1); const phrase = Math.max(cut.lastIndexOf(','), cut.lastIndexOf(' ('), cut.lastIndexOf(';'));
+  let out = cut.slice(0, phrase > n * 0.5 ? phrase : cut.lastIndexOf(' '));
+  if (out.lastIndexOf('(') > out.lastIndexOf(')')) out = out.slice(0, out.lastIndexOf('('));
+  return out.replace(/[\s,;:(.]+$/, '') + '…';
+};
+export function whoCell(r) {
+  const named = (r.degrees ?? []).map((d) => DEGREE[d]).filter(Boolean);
+  const only = named.length === 1 && r.degrees[0] === 'PhD' ? ' only' : '';
+  const text = String(r.who ?? '').trim(); // the part after a semicolon is usually who can NOT apply, so keep it
+  const line = text ? cell(clip(text[0].toUpperCase() + text.slice(1), 170)) : '';
+  if (!named.length) return line || 'See posting';
+  return `**${cell(named.join(', '))}${only}**${line ? `<br>${line}` : ''}`;
+}
+
+// Bell column: a row with a date gets "remind me before it closes"; one without gets "tell me when this company
+// posts again", because there is no date to be reminded of. Both open @DeadlineDeskBot with one tap.
+const BOT = 'https://t.me/DeadlineDeskBot?start=';
+export const orgSlug = (org = '') => String(org).split(/[,(/:]/)[0].toLowerCase().replace(/\b(india|research|limited|ltd|inc|pvt|private)\b\.?/g, ' ').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 30);
+export function bellCell(r) {
+  if (r.verified && r.hash && r.deadline) return `[Remind me](${BOT}r${r.hash}-sgithub)`;
+  const slug = orgSlug(r.company);
+  return slug.length >= 2 && r.field !== 'hackathons' ? `[Follow](${BOT}o${slug}-sgithub)` : r.hash ? `[Save](${BOT}r${r.hash}-sgithub)` : '';
 }
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -71,8 +98,9 @@ function shortDate(ymd) {
 }
 
 function ageOf(r, nowIso) {
-  if (r.verified) return r.deadline ? `closes ${shortDate(r.deadline)}` : 'open';
-  return age(r.posted ?? r.first_seen, nowIso);
+  if (r.verified) return r.deadline ? shortDate(r.deadline) : 'Until filled';
+  const a = age(r.posted ?? r.first_seen, nowIso);
+  return r.deskDeadline ? shortDate(r.deskDeadline) : a ? `Until filled (posted ${a} ago)` : 'Until filled';
 }
 
 // Role cell carries the inline stipend (only when stated) plus the existing ⚠️ stale marker, the ✓
@@ -81,10 +109,11 @@ function ageOf(r, nowIso) {
 // uncluttered design drops Batch and Stipend as their own columns entirely.
 function roleCell(r) {
   let s = r.role;
+  if (r.kind === 'Full-time') s += ' · full-time job';
   if (r.stipend) s += ` (${r.stipend})`;
   if (r.stale) s += ' ⚠️';
   if (r.verified) s += ' ✓';
-  else if (r.deskConfirmed) s += r.deskDeadline ? ` ✓ (closes ${shortDate(r.deskDeadline)})` : ' ✓';
+  else if (r.deskConfirmed) s += ' ✓';
   return s;
 }
 
@@ -154,7 +183,7 @@ export function dedupeDeskRows(desk, others) {
     const k = jobKeyOf(d.url);
     const candidates = k ? (rowsByKey.get(k) ?? []) : [];
     const match = candidates.find((r) => rolesMatch(r.role, d.role));
-    if (match) { match.deskConfirmed = true; match.deskDeadline = d.deadline ?? null; }
+    if (match) { match.deskConfirmed = true; match.deskDeadline = d.deadline ?? null; match.who ??= d.who; match.degrees ??= d.degrees; }
     else keptDesk.push(d);
   }
   return { desk: keptDesk, rows };
@@ -164,33 +193,39 @@ export function dedupeDeskRows(desk, others) {
 // newest row — so the table reads newest-first overall while every row from one company stays together
 // (a prerequisite for the collapse rule below; scattering one company's rows across the table would make
 // "more than 3 rows from one company" meaningless).
+const regionRank = (r) => ({ india: 0, online: 1, unknown: 2, abroad: 3 })[regionOf(r)];
+const fitRank = (r) => (r.kind === 'Full-time' ? 1 : 0) + (r.degrees?.length === 1 && r.degrees[0] === 'PhD' ? 1 : 0);
+const mean = (g) => g.reduce((n, r) => n + fitRank(r), 0) / g.length;
 function groupByCompany(rows) {
   const byCompany = new Map();
   for (const r of rows) {
-    if (!byCompany.has(r.company)) byCompany.set(r.company, []);
-    byCompany.get(r.company).push(r);
+    const key = `${r.company}|${regionRank(r)}`;
+    if (!byCompany.has(key)) byCompany.set(key, []);
+    byCompany.get(key).push(r);
   }
-  const groups = [...byCompany.values()].map((g) => [...g].sort(byNewest));
-  groups.sort((a, b) => byNewest(a[0], b[0]));
+  const groups = [...byCompany.values()].map((g) => [...g].sort((a, b) => fitRank(a) - fitRank(b) || byNewest(a, b)));
+  // India first, then online, then abroad: most readers want something they can reach without a visa. Inside
+  // each, internships before full-time jobs, and roles open to more degrees before PhD-only ones.
+  groups.sort((a, b) => regionRank(a[0]) - regionRank(b[0]) || mean(a) - mean(b) || byNewest(a[0], b[0]));
   return groups;
 }
 
 function table(rows, nowIso, companiesBySlug) {
   if (!rows.length) return '_Nothing open here right now. New roles are added every day._\n';
-  const head = '| Company | Role | Where | Apply | Age |\n|---|---|---|---|---|\n';
+  const head = '| Company | Role | Who can apply | Where | Closes | Apply | Telegram |\n|---|---|---|---|---|---|---|\n';
   const lines = [];
   for (const group of groupByCompany(rows)) {
     // Fix round 1: collapse only kicks in at 5+ rows from one company (so the collapsed "+N more" always
     // hides at least 2), not 4+ — a company with exactly 4 live rows is still an uncluttered read in full.
-    const shown = group.length >= 5 ? group.slice(0, 3) : group;
+    // Only when we have the company's own careers page to point at: a "+7 more" that opens one single job hides rows.
+    const careers = careersUrlOf(companiesBySlug?.get(group[0].company_slug));
+    const collapse = careers && group.length >= 5;
+    const shown = collapse ? group.slice(0, 3) : group;
     for (const r of shown) {
-      lines.push(`| ${cell(r.company)} | ${cell(roleCell(r))} | ${cell(whereOf(r))} | [Apply](${encodeUrl(r.url)}) | ${cell(ageOf(r, nowIso))} |`);
+      lines.push(`| ${cell(r.company)} | ${cell(roleCell(r))} | ${whoCell(r)} | ${cell(whereOf(r))} | ${cell(ageOf(r, nowIso))} | [Apply](${encodeUrl(r.url)}) | ${bellCell(r)} |`);
     }
-    if (group.length >= 5) {
-      const extra = group.length - 3;
-      const known = companiesBySlug?.get(group[0].company_slug);
-      const url = careersUrlOf(known) ?? group[0].url;
-      lines.push(`| ${cell(group[0].company)} | +${extra} more at ${cell(group[0].company)} |  | [Careers](${encodeUrl(url)}) |  |`);
+    if (collapse) {
+      lines.push(`| ${cell(group[0].company)} | +${group.length - 3} more at ${cell(group[0].company)} |  |  |  | [Careers](${encodeUrl(careers)}) |  |`);
     }
   }
   return head + lines.join('\n') + '\n';
@@ -230,11 +265,21 @@ export function renderReadme({ rows, closed, desk, meta, companies = [] }) {
 
 # 🇮🇳 India Tech Internships
 
-Prestigious internships, hackathons and competitions for engineering students in India, every branch: software and AI, quant, core engineering and research. Hand-picked, checked daily.
+Tech internships, new-grad roles, research programmes and hackathons open to students in India. B.Tech, BSc, M.Tech, MSc, PhD, any college: every row says who can apply and whether it is in India or abroad. Checked daily.
 
 **${c.total} open** · Last updated: ${meta.updated_at ? istStamp(meta.updated_at) : 'not yet'} · ⭐ Star to get updates
 
-📣 [Daily list on Telegram](https://t.me/DeadlinedeskIndia) · 🔔 [Personal reminders](https://t.me/DeadlineDeskBot?start=sgithub) · 📅 [Add every deadline to Google Calendar](${GCAL}) · 🗂️ Scholarships, govt jobs, MBA and more: [the Deadline Desk](${DESK}) · ➕ [Submit an internship](${REPO}/issues/new?template=submit-internship.yml)
+### 🔔 Never miss one: get it on Telegram, free
+
+| You want | Tap |
+|---|---|
+| A reminder 7 days, 2 days and on the last day before something closes | **Remind me** on any row |
+| A message when a company posts a new role | **Follow** on any row |
+| Only one kind: software, quant, core, research, hackathons, scholarships, govt exams | [Pick your topics](${BOT}topics-sgithub) |
+| The daily list for everyone | [@DeadlinedeskIndia](https://t.me/DeadlinedeskIndia) |
+| All dates in your calendar | [Google Calendar](${GCAL}) |
+
+🗂️ Scholarships, govt jobs, MBA and more are on [the Deadline Desk](${DESK}). ➕ Know one we missed? [Submit it](${REPO}/issues/new?template=submit-internship.yml).
 
 ${sectionsMd}
 ## 🔒 Recently closed
@@ -242,6 +287,6 @@ ${sectionsMd}
 ${closedList}
 ---
 
-✓ means hand-checked on the Deadline Desk, with the deadline quoted from the company's own page. ⚠️ means the company's job board did not answer today, so the row is from the last successful check. Spotted something wrong? [Open an issue](${REPO}/issues). Data: CC BY 4.0. Code: MIT. By [IITian Vibes](https://iitianvibes.com/?utm_source=github&utm_medium=readme).
+🇮🇳 in India · 🌍 abroad · 🌐 online. ✓ means checked by hand on the company's own page. "Until filled" means the company gives no closing date, so apply early. ⚠️ means the company's job board did not answer today, so the row is from the last successful check. Spotted something wrong? [Open an issue](${REPO}/issues). Data: CC BY 4.0. Code: MIT. By [IITian Vibes](https://iitianvibes.com/?utm_source=github&utm_medium=readme).
 `;
 }

@@ -1,7 +1,10 @@
 name: Daily update
 on:
   schedule:
-    - cron: '30 3 * * *'   # 09:00 IST; GitHub often starts scheduled runs hours late, the README shows the real time
+    # Twice a day at odd minutes (GitHub delays runs booked on the hour by hours). 00:41 IST drops whatever closed
+    # the day before; 19:11 IST picks up the rows the Desk's evening routine added.
+    - cron: '11 19 * * *'
+    - cron: '41 13 * * *'
   workflow_dispatch:
 permissions:
   contents: write

@@ -21,7 +21,7 @@ async function deskRows() {
     const all = process.env.DESK_FILE
       ? JSON.parse(readFileSync(process.env.DESK_FILE, 'utf8'))
       : await fetchJson('https://raw.githubusercontent.com/iitian-vibes/deadline-desk/main/data/opportunities.json');
-    return filterDeskRows(all);
+    return filterDeskRows(all, now);
   } catch (e) { console.error(`desk fetch failed, keeping previous desk rows: ${e.message}`); return null; }
 }
 

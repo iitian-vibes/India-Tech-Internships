@@ -7,6 +7,9 @@ const J = (id, title = 'SDE Intern') => ({ jobId: id, title, locations: ['Pune']
 const base = { prevClosed: [], prevMeta: {}, today: '2026-10-12', now: new Date('2026-10-12T04:00:00Z'), desk: [], submitted: [], force: false };
 const fetchers = (map) => ({ lever: async (c) => { const v = map[c.slug]; if (v instanceof Error) throw v; return v; } });
 
+// Fixtures carry 2026 deadlines; a fixed clock keeps them open.
+const NOW = new Date('2026-10-12T00:00:00+05:30');
+
 test('lists filtered jobs and counts them', async () => {
   const r = await runBuild({ ...base, companies: [C('a')], prev: [], fetchers: fetchers({ a: [J('1'), J('2', 'Senior Engineer')] }) });
   assert.equal(r.ok, true);
@@ -174,7 +177,7 @@ test('filterDeskRows: B-industry Internship/Full-time + OPEN/ROLLING kept, as be
     opp({ id: 'c', kind: 'Scholarship', status: 'OPEN' }), // wrong kind
     opp({ id: 'd', kind: 'Internship', status: 'EXPECTED' }), // wrong status
   ];
-  const rows = filterDeskRows(all);
+  const rows = filterDeskRows(all, NOW);
   assert.deepEqual(rows.map((r) => r.url), ['https://x/apply', 'https://x/apply']);
   assert.equal(rows.length, 2);
 });
@@ -186,7 +189,7 @@ test('filterDeskRows: lane A-research Internship/Fellowship, research-titled, OP
     opp({ id: 'c', lane: 'A-research', kind: 'Internship', status: 'EXPECTED', name: 'Max Planck CS Institutes Summer Internship', sub: 'International' }), // wrong status
     opp({ id: 'd', lane: 'A-research', kind: 'Internship', status: 'OPEN', name: 'Generic Fellowship Programme', what: 'A general leadership programme', sub: 'International' }), // no intern/internship/summer/research programme mention
   ];
-  const rows = filterDeskRows(all);
+  const rows = filterDeskRows(all, NOW);
   assert.equal(rows.length, 2);
   assert.ok(rows.every((r) => r.field === 'research'));
 });
@@ -196,13 +199,13 @@ test('filterDeskRows: sub-to-field map for B-industry rows', () => {
     opp({ id: 'a', sub: 'Software' }), opp({ id: 'b', sub: 'ML/AI' }), opp({ id: 'c', sub: 'Quant' }),
     opp({ id: 'd', sub: 'Finance' }), opp({ id: 'e', sub: 'Core/Hardware' }),
   ];
-  const rows = filterDeskRows(all);
+  const rows = filterDeskRows(all, NOW);
   assert.deepEqual(rows.map((r) => r.field), ['software-ai', 'software-ai', 'quant', 'quant', 'core']);
 });
 
 test('filterDeskRows: every row carries verified:true and the OPEN-only deadline rule', () => {
   const all = [opp({ id: 'a', status: 'OPEN', deadline: '2026-11-01' }), opp({ id: 'b', status: 'ROLLING', deadline: '2026-11-01' })];
-  const rows = filterDeskRows(all);
+  const rows = filterDeskRows(all, NOW);
   assert.deepEqual(rows.map((r) => r.verified), [true, true]);
   assert.deepEqual(rows.map((r) => r.deadline), ['2026-11-01', null]);
 });
@@ -223,7 +226,18 @@ test('desk competition rows (OPEN/ROLLING) land in the hackathons field; EXPECTE
     opp({ id: 'h1', lane: 'C-competition', kind: 'Competition', status: 'OPEN', name: 'Kiroween 2026', deadline: '2026-12-04' }),
     opp({ id: 'h2', lane: 'C-competition', kind: 'Competition', status: 'ROLLING', name: 'TCS CodeVita Season 14' }),
     opp({ id: 'h3', lane: 'C-competition', kind: 'Competition', status: 'EXPECTED', name: 'SIH 2027' }),
-  ]);
+  ], NOW);
   assert.equal(rows.length, 2);
   assert.ok(rows.every((r) => r.field === 'hackathons'));
+});
+
+test('filterDeskRows: a row leaves once its deadline passes, by the hour when known, else at the end of the IST day', () => {
+  const b = { lane: 'B-industry', kind: 'Internship', status: 'OPEN', org: 'X', name: 'R', apply_url: 'https://x/1' };
+  const day = { ...b, id: 'day', deadline: '2026-12-22' };
+  const hour = { ...b, id: 'hour', deadline: '2026-12-22', deadline_time: '2026-12-22T17:00:00+05:30' };
+  const rolling = { ...b, id: 'roll', status: 'ROLLING', deadline: '2026-01-01' };
+  const at = (t) => filterDeskRows([day, hour, rolling], new Date(t)).length;
+  assert.equal(at('2026-12-22T16:00:00+05:30'), 3);
+  assert.equal(at('2026-12-22T18:00:00+05:30'), 2);
+  assert.equal(at('2026-12-23T00:01:00+05:30'), 1);
 });

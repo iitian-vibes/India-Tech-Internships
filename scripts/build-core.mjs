@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { toRow, isStudentRole } from './filter.mjs';
 
 const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400e3);
@@ -146,8 +147,20 @@ export function deskFieldOf(r) {
   return DESK_SUB_FIELD[r.sub] ?? 'software-ai';
 }
 
-export function filterDeskRows(all) {
-  return all.filter(isEligibleDeskRow).map((r) => ({
+// A row leaves the list once its deadline has passed: the exact hour when the Desk knows it, else the end of
+// that day in India. `now` is passed in so this stays testable.
+export function isPastDeadline(r, now = new Date()) {
+  if (r.status !== 'OPEN') return false;
+  const end = r.deadline_time ? Date.parse(r.deadline_time) : r.deadline ? Date.parse(`${r.deadline}T23:59:59+05:30`) : NaN;
+  return Number.isFinite(end) && end < now.getTime();
+}
+
+// Same short id the Telegram bot uses for "remind me" links (deadline-desk bot/src/core.mjs rowHash).
+export const deskHash = (id) => createHash('sha1').update(id).digest('hex').slice(0, 8);
+
+export function filterDeskRows(all, now = new Date()) {
+  return all.filter((r) => isEligibleDeskRow(r) && !isPastDeadline(r, now)).map((r) => ({
+    ...(r.id ? { hash: deskHash(r.id) } : {}), where: r.where ?? '', degrees: r.degrees ?? [], kind: r.kind,
     company: r.org, role: r.name, deadline: r.status === 'OPEN' ? r.deadline ?? null : null, url: r.apply_url,
     who: r.who ?? r.eligibility ?? '', field: deskFieldOf(r), verified: true,
   }));
