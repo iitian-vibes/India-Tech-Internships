@@ -789,22 +789,6 @@
     "verified": true
   },
   {
-    "hash": "e41ca777",
-    "where": "Hyderabad, Bengaluru, Chennai, Noida",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "kind": "Full-time",
-    "company": "Qualcomm India",
-    "role": "2027 Campus Hire: Associate Engineer, Software",
-    "deadline": null,
-    "url": "https://careers.qualcomm.com/careers/job/446719784235",
-    "who": "2027 graduates with a bachelor's or master's in CSE / Communication / ECE",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "hash": "40f818d5",
     "where": "Bengaluru",
     "degrees": [
@@ -1363,22 +1347,6 @@
     "verified": true
   },
   {
-    "hash": "8756b461",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "kind": "Internship",
-    "company": "Google",
-    "role": "Customer and Partner Solutions Engineering Intern, BS/MS: Summer 2027",
-    "deadline": null,
-    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english",
-    "who": "Penultimate-year BTech/BE or master's students in CS, IT or a related technical field (third year of a four-year BTech, first year of a two-year MTech/MS); final years and first/second years cannot apply",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "hash": "3e269ab1",
     "where": "Bengaluru + offices abroad",
     "degrees": [],
@@ -1838,22 +1806,6 @@
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
     "who": "PhD, MS by Research and M.Tech by Research students in CS, computer, electronics or electrical engineering or a related field; B.Tech and coursework-only M.Tech students are not listed",
     "field": "software-ai",
-    "verified": true
-  },
-  {
-    "hash": "e72402c9",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "kind": "Internship",
-    "company": "Cadence",
-    "role": "Intern, EDA/CAD Services: Bengaluru",
-    "deadline": "2026-12-31",
-    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629",
-    "who": "B.Tech or M.Tech in electronics or equivalent, with working knowledge of Cadence Virtuoso; the posting names no batch",
-    "field": "core",
     "verified": true
   },
   {
