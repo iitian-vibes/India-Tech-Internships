@@ -1331,22 +1331,6 @@
     "verified": true
   },
   {
-    "hash": "5a4f9abc",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "kind": "Full-time",
-    "company": "Stripe",
-    "role": "Software Engineer, New Grad",
-    "deadline": null,
-    "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-    "who": "Final-year CS (or closely related) B.Tech/M.Tech students graduating by summer 2027, and recent graduates with no more than 18 months of full-time experience; third years and below are too early",
-    "field": "software-ai",
-    "verified": true
-  },
-  {
     "hash": "3e269ab1",
     "where": "Bengaluru + offices abroad",
     "degrees": [],
@@ -1588,21 +1572,6 @@
     "deadline": null,
     "url": "https://careers.honeywell.com/en/sites/CX_1/job/161162",
     "who": "Chemical engineering students (bachelor's or master's) currently enrolled; no batch year stated",
-    "field": "core",
-    "verified": true
-  },
-  {
-    "hash": "18885f6e",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG"
-    ],
-    "kind": "Internship",
-    "company": "Honeywell",
-    "role": "Intern (Bachelor's)",
-    "deadline": null,
-    "url": "https://careers.honeywell.com/en/sites/CX_1/job/162282",
-    "who": "Bachelor's students in an engineering or business-type degree; no year or CGPA rule stated",
     "field": "core",
     "verified": true
   },
@@ -1850,6 +1819,45 @@
     "deadline": "2026-12-31",
     "url": "https://startupconclave.ecellvnit.org/",
     "who": "students and early founders in India with a startup idea, any year, degree or branch (the page sets no limit); shortlisted teams must be able to pitch in person in Nagpur on 7 February",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "hash": "ef29ef14",
+    "where": "Bengaluru",
+    "degrees": [],
+    "kind": "Internship",
+    "company": "PayPal",
+    "role": "Cyber Security Engineer Intern (Bengaluru)",
+    "deadline": null,
+    "url": "https://paypal.eightfold.ai/careers/job/274924182109",
+    "who": "Students in computer science, IT, cyber security, data science or a related field; the posting names no degree level, year or CGPA and says no professional security experience is needed. You need Python or another language, Git and web-security basics.",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "4c680e18",
+    "where": "Bengaluru, Chennai",
+    "degrees": [],
+    "kind": "Internship",
+    "company": "PayPal",
+    "role": "Machine Learning, AI Intern (Bengaluru, Chennai)",
+    "deadline": null,
+    "url": "https://paypal.eightfold.ai/careers/job/274924213809",
+    "who": "Students with solid machine learning and Python skills and at least one LLM project; the posting names no degree, year or CGPA and says no professional experience is needed.",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "3791adef",
+    "where": "Online, then the final in Bengaluru",
+    "degrees": [],
+    "kind": "Competition",
+    "company": "IAMAI with Nitte Meenakshi Institute of Technology",
+    "role": "India AI Fest 2027: AI Hackathon and AI Robothon",
+    "deadline": "2026-12-31",
+    "url": "https://www.indiaaifest.com/robothon-hackathon",
+    "who": "students of any year, degree or branch in India, plus researchers, professionals and start-ups; you need a team, a working prototype by 26 January, and to reach the in-person semi-final (4 and 5 February) and Bengaluru final (15 February) if you qualify",
     "field": "hackathons",
     "verified": true
   }
