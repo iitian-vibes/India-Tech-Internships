@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-25",
+  "stars": 15,
+  "views": {
+    "count": 388,
+    "uniques": 129,
+    "views": [
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 33,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-12T00:00:00Z",
+        "count": 65,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-13T00:00:00Z",
+        "count": 11,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 29,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 18,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-16T00:00:00Z",
+        "count": 22,
+        "uniques": 13
+      },
+      {
+        "timestamp": "2026-12-17T00:00:00Z",
+        "count": 19,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 15,
+        "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 12,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 47,
+        "uniques": 16
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 44,
+        "uniques": 14
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 33,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 28,
+        "uniques": 12
+      }
+    ]
+  },
+  "clones": {
+    "count": 520,
+    "uniques": 233,
+    "clones": [
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 31,
+        "uniques": 20
+      },
+      {
+        "timestamp": "2026-12-12T00:00:00Z",
+        "count": 19,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-13T00:00:00Z",
+        "count": 26,
+        "uniques": 17
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 16,
+        "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 33,
+        "uniques": 23
+      },
+      {
+        "timestamp": "2026-12-16T00:00:00Z",
+        "count": 39,
+        "uniques": 23
+      },
+      {
+        "timestamp": "2026-12-17T00:00:00Z",
+        "count": 27,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 35,
+        "uniques": 20
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 27,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 24,
+        "uniques": 13
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 46,
+        "uniques": 28
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 86,
+        "uniques": 39
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 69,
+        "uniques": 39
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 42,
+        "uniques": 26
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "chatgpt.com",
+      "count": 114,
+      "uniques": 39
+    },
+    {
+      "referrer": "iitianvibes.com",
+      "count": 23,
+      "uniques": 17
+    },
+    {
+      "referrer": "github.com",
+      "count": 10,
+      "uniques": 5
+    },
+    {
+      "referrer": "perplexity.ai",
+      "count": 8,
+      "uniques": 3
+    },
+    {
+      "referrer": "l.instagram.com",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "referrer": "l.meta.ai",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "Google",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/iitian-vibes/India-Tech-Internships",
+      "title": "Overview",
+      "count": 344,
+      "uniques": 126
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/assets/banner.png",
+      "title": "/blob/main/assets/banner.png",
+      "count": 11,
+      "uniques": 10
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/tree/main/data",
+      "title": "/tree/main/data",
+      "count": 6,
+      "uniques": 6
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/pulls",
+      "title": "/pulls",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/data/internships.json",
+      "title": "/blob/main/data/internships.json",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/issues/new",
+      "title": "/issues/new",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/tree/main/data/history",
+      "title": "/tree/main/data/history",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/tree/main/scripts",
+      "title": "/tree/main/scripts",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/.github/workflows/submission.yml",
+      "title": "/blob/main/.github/workflows/submission.yml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/CODE_OF_CONDUCT.md",
+      "title": "/blob/main/CODE_OF_CONDUCT.md",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "errors": []
+}
