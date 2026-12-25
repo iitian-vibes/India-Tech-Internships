@@ -46,21 +46,6 @@
     "verified": true
   },
   {
-    "hash": "fc93ebe4",
-    "where": "Tokyo, Japan",
-    "degrees": [
-      "UG"
-    ],
-    "kind": "Internship",
-    "company": "University of Tokyo Graduate School of Science",
-    "role": "UTokyo UTRIP 2027",
-    "deadline": "2026-12-25",
-    "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/",
-    "who": "Undergraduates (BTech/BSc, natural science or related) who have finished at least one full year and will return to a bachelor's programme after; priority to third-years of a four-year degree, other years encouraged to apply; final-years who will graduate before the programme cannot apply",
-    "field": "research",
-    "verified": true
-  },
-  {
     "hash": "61057b51",
     "where": "Kashiwa, Japan",
     "degrees": [
@@ -1858,6 +1843,21 @@
     "deadline": "2026-12-31",
     "url": "https://www.indiaaifest.com/robothon-hackathon",
     "who": "students of any year, degree or branch in India, plus researchers, professionals and start-ups; you need a team, a working prototype by 26 January, and to reach the in-person semi-final (4 and 5 February) and Bengaluru final (15 February) if you qualify",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "hash": "253d59a7",
+    "where": "Pune",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Competition",
+    "company": "Open Source Software Club, Army Institute of Technology, Pune",
+    "role": "INNERVE 11 hackathon",
+    "deadline": "2026-12-30",
+    "url": "https://www.innerve.tech/",
+    "who": "undergraduates of any year, branch or college in India, in a team of 2 to 4 (no solo entries; members can be from different colleges); shortlisted teams must reach Pune for 29 and 30 January; postgraduates are not included",
     "field": "hackathons",
     "verified": true
   }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:25:54.801Z",
+  "updated_at": "2026-12-25T19:26:23.148Z",
   "counts": {
     "india": 0,
     "remote": 0,
@@ -7,7 +7,7 @@
     "desk": 127,
     "total": 128
   },
-  "companies_ok": 56,
+  "companies_ok": 57,
   "companies_failed": [
     "adobe",
     "barclays",
@@ -20,7 +20,6 @@
     "nvidia",
     "samsung",
     "sprinklr",
-    "uniphore",
     "zendesk"
   ],
   "jobs_by_company": {
@@ -62,8 +61,8 @@
     "grafana-labs": 97,
     "canonical": 319,
     "elastic": 316,
-    "cloudflare": 543,
-    "stripe": 724,
+    "cloudflare": 542,
+    "stripe": 721,
     "twilio": 111,
     "figma": 152,
     "circleci": 17,
