@@ -87,7 +87,7 @@
     "company": "CERN",
     "role": "CERN openlab Summer Student Programme 2027",
     "deadline": "2027-01-21",
-    "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2026/",
+    "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
     "who": "Bachelor's or Master's students (not PhD), in computer science, IT or a related field, who will have completed at least 6 semesters (3 academic years) of full-time study by summer 2027 and stay enrolled through it; first and second years cannot apply; anyone who has already done a CERN summer programme cannot",
     "field": "research",
     "verified": true
@@ -212,7 +212,7 @@
     "role": "Quantitative Researcher Intern: 2027 Summer, New York",
     "deadline": null,
     "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945",
-    "who": "bachelor's, master's or PhD students; any year",
+    "who": "bachelor's, master's or PhD students in a technical or quantitative discipline with about one year left in the programme (today's third years on a B.Tech); first and second years are outside the window",
     "field": "quant",
     "verified": true
   },
@@ -389,22 +389,6 @@
     "url": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005875356/Associate-ML-Scientist-I",
     "who": "Fresh graduates and early-career people with a quantitative bachelor's or master's (engineering, CS, EE, stats, maths, physics, economics) and 0 to 1 years of experience; current students cannot take a permanent role; based in Delhi",
     "field": "software-ai",
-    "verified": true
-  },
-  {
-    "hash": "ab8295c1",
-    "where": "Bengaluru, Hyderabad, Mumbai",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "kind": "Full-time",
-    "company": "Goldman Sachs",
-    "role": "New Analyst Program: India (2027 batch)",
-    "deadline": null,
-    "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/india/new-analyst-program",
-    "who": "2027 batch, bachelor's or master's",
-    "field": "quant",
     "verified": true
   },
   {
@@ -950,21 +934,6 @@
     "verified": true
   },
   {
-    "hash": "a22ea547",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG"
-    ],
-    "kind": "Internship",
-    "company": "Synopsys",
-    "role": "Digital Design Apprenticeship (Standard Cell Library Characterization), Digital Library Characterization (Bengaluru)",
-    "deadline": null,
-    "url": "https://careers.synopsys.com/job/bengaluru/digital-design-apprenticeship-standard-cell-library-characterization/44408/102584673248",
-    "who": "ECE (or related) B.E/B.Tech graduates of 2025 or 2026 who are not working full-time and have no M.Tech; current students, M.Tech holders and older batches are excluded",
-    "field": "core",
-    "verified": true
-  },
-  {
     "hash": "1cbe3ea6",
     "where": "Gurugram",
     "degrees": [],
@@ -1331,13 +1300,16 @@
   {
     "hash": "5f27d26d",
     "where": "Online, then in-person finale",
-    "degrees": [],
+    "degrees": [
+      "UG",
+      "PG"
+    ],
     "kind": "Competition",
     "company": "EY India",
     "role": "EY Techathon 7.0: AI for a Billion Voices",
     "deadline": "2027-01-15",
     "url": "https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india",
-    "who": "college students in India, any year and branch, registering with a team and a proposed problem statement; school students and graduates who are no longer enrolled are not the target (the release says 'college students'; team size is not stated on the release)",
+    "who": "undergraduate and postgraduate students, part-time or full-time, any discipline, at any college in India, in teams of 1 to 5 (solo allowed, cross-college allowed); graduates no longer enrolled and school students are out",
     "field": "hackathons",
     "verified": true
   },
@@ -1858,6 +1830,264 @@
     "deadline": "2026-12-30",
     "url": "https://www.innerve.tech/",
     "who": "undergraduates of any year, branch or college in India, in a team of 2 to 4 (no solo entries; members can be from different colleges); shortlisted teams must reach Pune for 29 and 30 January; postgraduates are not included",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "hash": "1c51d7a7",
+    "where": "Pasadena or LIGO sites, USA",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "LIGO-India Scientific Collaboration (hosted at IUCAA) with LIGO Caltech",
+    "role": "LIGO SURF 2027 for students at Indian institutions (LIGO-India)",
+    "deadline": "2027-01-05",
+    "url": "https://forms.gle/MxAUCVvohEv4gRE88",
+    "who": "undergraduates at Indian colleges with strong physics, who can attend the full mid-May to July programme; not suited to civil, chemical, biological or computer science work; final-years graduating before it should check with the organisers first",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "62858077",
+    "where": "Bloomington, USA",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "Indiana University Bloomington",
+    "role": "IU International Summer Undergraduate Research Program 2027",
+    "deadline": "2027-01-15",
+    "url": "https://graduate.indiana.edu/funding-professional-dev/undergrad-research/iu-isurp-program.html",
+    "who": "undergraduates at colleges outside the US in STEM, mainly life and chemical sciences; master's and PhD students cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "9173bea8",
+    "where": "Dresden, Germany",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Helmholtz-Zentrum Dresden-Rossendorf (Germany)",
+    "role": "HZDR Summer Student Program 2027",
+    "deadline": "2027-01-24",
+    "url": "https://www.hzdr.de/db/Cms?pNid=2914",
+    "who": "third years who started by October 2024, master's students, and final years only with a master's admission; first and second years and PhD students cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "7978476b",
+    "where": "Vienna, Austria",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Vienna BioCenter (IMP, IMBA, GMI, Max Perutz Labs, CeMM, Aithyra)",
+    "role": "Vienna BioCenter Summer School 2027",
+    "deadline": "2027-01-11",
+    "url": "https://training.vbc.ac.at/how-to-apply/",
+    "who": "BTech or BS students who will have finished second year by 30 June 2027 (year 3 or 4) and first-year master's students, in life sciences or computational biology, with 3 months of research experience; first years cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "8c36a0a8",
+    "where": "Darmstadt, Germany",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "GSI Helmholtz Centre / HGS-HIRe (Germany)",
+    "role": "GSI-FAIR International Summer Student Program 2027",
+    "deadline": "2027-01-31",
+    "url": "https://theory.gsi.de/stud-pro/",
+    "who": "third years finishing year 3, final years and master's students whose referee is in a GSI-FAIR collaboration (check your physics department); first and second years and PhD students cannot apply",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "cafa3f34",
+    "where": "Waterloo, Canada",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "Perimeter Institute for Theoretical Physics (Canada)",
+    "role": "Perimeter PSI Start Research Internship 2027",
+    "deadline": "2027-01-17",
+    "url": "https://perimeterinstitute.ca/undergraduate-summer-programs",
+    "who": "mainly second-to-last-year (third-year BTech/BS) physics-minded students; final years and integrated-course students only if their graduate study starts 2028 or later",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "d5351e12",
+    "where": "Bangalore",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "Futures First",
+    "role": "Intern, International Markets: Bangalore (2027 graduates)",
+    "deadline": null,
+    "url": "https://futuresfirst.com/job-details/?job_id=0162",
+    "who": "students finishing their degree in 2027 (today's final years), commerce, finance, economics, maths, statistics or engineering preferred; other batches cannot apply",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "hash": "65a12d6d",
+    "where": "Gurugram",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
+    "company": "NK Securities Research",
+    "role": "Quant Researcher: Gurugram (0 to 4 years)",
+    "deadline": null,
+    "url": "https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/4470772101",
+    "who": "graduates and final-year students in computer science, maths or engineering; 0 to 4 years of experience, so freshers are in. No batch year stated, so check you can join on graduating",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "hash": "15f96355",
+    "where": "Hong Kong",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Jane Street",
+    "role": "Quantitative Researcher: Summer Internship 2027 (Hong Kong)",
+    "deadline": null,
+    "url": "https://www.janestreet.com/join-jane-street/apply/8623868002?gh_jid=8623868002",
+    "who": "undergraduate and graduate students in any year, and people already graduated who are moving into finance; needs Python and fluent English",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "hash": "ea04468e",
+    "where": "Hong Kong",
+    "degrees": [
+      "UG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Jane Street",
+    "role": "Machine Learning Researcher: Summer Internship 2027 (Hong Kong)",
+    "deadline": null,
+    "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+    "who": "undergraduates in any year, PhD students and postdocs with hands-on ML work; master's students are not named",
+    "field": "quant",
+    "verified": true
+  },
+  {
+    "hash": "ac24de02",
+    "where": "Bengaluru",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "Salesforce",
+    "role": "Summer 2027 Intern: Technical Support (AI-Native), Bangalore",
+    "deadline": "2026-12-30",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+    "who": "Final-year students in Computer Science, Data Science or AI, or others who can show the same ability through projects; earlier years are not the target",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "2bfd0b85",
+    "where": "Bengaluru",
+    "degrees": [
+      "PhD"
+    ],
+    "kind": "Full-time",
+    "company": "Google",
+    "role": "Software Engineer, ML Infrastructure, PhD, Early Career, 2027",
+    "deadline": null,
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230-software-engineer-ml-infrastructure-phd-early-career-2027",
+    "who": "PhD holders, and PhD students who will have submitted their thesis before starting; bachelor's and master's students are out",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "bafaa645",
+    "where": "Hyderabad",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "Synopsys",
+    "role": "Analog/Mixed-Signal Design Apprenticeship (Hyderabad)",
+    "deadline": null,
+    "url": "https://careers.synopsys.com/job/hyderabad/analog-mixed-signal-design-apprenticeship/44408/104921547024",
+    "who": "Only IIT or NIT students currently in a VLSI or Microelectronics bachelor's; no year is named. It is full-time in office for 12 months. Other colleges and branches are out",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "60937e06",
+    "where": "Sanand, Gujarat, India",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Full-time",
+    "company": "Micron",
+    "role": "Automation Intern/Engineer (Sanand)",
+    "deadline": null,
+    "url": "https://careers.micron.com/careers/job/44273994",
+    "who": "B.E./B.Tech graduates and final-year students about to graduate, with 0 to 1 year of experience; no branch is named",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "32e177b6",
+    "where": "Sanand, Gujarat, India",
+    "degrees": [],
+    "kind": "Internship",
+    "company": "Micron",
+    "role": "Technician Apprentice (Sanand, diploma 2026 batch)",
+    "deadline": null,
+    "url": "https://careers.micron.com/careers/job/43617841",
+    "who": "Diploma holders who graduated in 2026 with CGPA 6.5 or above; degree students and other batches are out",
+    "field": "core",
+    "verified": true
+  },
+  {
+    "hash": "c6780b0f",
+    "where": "India",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Internship",
+    "company": "Tata Consultancy Services",
+    "role": "TCS Research Internship",
+    "deadline": null,
+    "url": "https://www.tcs.com/careers/india/internship",
+    "who": "PhD, MS, M.Tech and final-year BE or B.Tech students for computer science research; master's and PhD students from premier institutes in psychology, sociology, economics, maths, game design or organisational behaviour too; first to third year BE or B.Tech students are not named",
+    "field": "software-ai",
+    "verified": true
+  },
+  {
+    "hash": "27e1d7e4",
+    "where": "Online",
+    "degrees": [],
+    "kind": "Program",
+    "company": "KDE",
+    "role": "Season of KDE 2027",
+    "deadline": "2027-01-14",
+    "url": "https://mentorship.kde.org/sok/",
+    "who": "anyone, any year, degree or branch, student or not; the page sets no student or degree requirement",
     "field": "hackathons",
     "verified": true
   }
