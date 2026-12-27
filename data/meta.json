@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T22:44:33.677Z",
+  "updated_at": "2026-12-27T18:34:45.333Z",
   "counts": {
     "india": 0,
     "remote": 0,
     "abroad": 1,
-    "desk": 142,
-    "total": 143
+    "desk": 144,
+    "total": 145
   },
-  "companies_ok": 57,
+  "companies_ok": 56,
   "companies_failed": [
     "adobe",
     "barclays",
@@ -20,14 +20,15 @@
     "nvidia",
     "samsung",
     "sprinklr",
+    "uniphore",
     "zendesk"
   ],
   "jobs_by_company": {
-    "razorpay": 20,
+    "razorpay": 19,
     "groww": 8,
     "cred": 15,
     "meesho": 63,
-    "paytm": 188,
+    "paytm": 187,
     "sarvam": 47,
     "composio": 18,
     "nvidia": 200,
@@ -61,8 +62,8 @@
     "grafana-labs": 97,
     "canonical": 319,
     "elastic": 316,
-    "cloudflare": 542,
-    "stripe": 721,
+    "cloudflare": 540,
+    "stripe": 722,
     "twilio": 111,
     "figma": 152,
     "circleci": 17,

@@ -2090,5 +2090,31 @@
     "who": "anyone, any year, degree or branch, student or not; the page sets no student or degree requirement",
     "field": "hackathons",
     "verified": true
+  },
+  {
+    "hash": "48c73d4a",
+    "where": "Online, then the final in Chennai",
+    "degrees": [],
+    "kind": "Competition",
+    "company": "Rajalakshmi Engineering College, Chennai (TITANIUM 2027)",
+    "role": "0xTi 2.0 Capture the Flag",
+    "deadline": "2027-01-07",
+    "url": "https://titaniumfest.com/events/169",
+    "who": "college students of any year, degree or branch, in a team of 3 or 4; Rajalakshmi Engineering College's own students cannot enter; no solo entries, and finalists must reach Chennai for 30 and 31 January",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "hash": "8237e1bd",
+    "where": "Chennai",
+    "degrees": [],
+    "kind": "Competition",
+    "company": "Rajalakshmi Engineering College, Chennai (TITANIUM 2027)",
+    "role": "TI FORGE 2.0 hackathon",
+    "deadline": "2027-01-19",
+    "url": "https://titaniumfest.com/events/168",
+    "who": "college students of any year, degree or branch, in a team of 3 to 5; Rajalakshmi Engineering College's own students cannot enter; no solo entries, and selected teams must reach Chennai for 30 and 31 January",
+    "field": "hackathons",
+    "verified": true
   }
 ]
