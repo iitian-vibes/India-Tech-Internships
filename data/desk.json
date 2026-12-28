@@ -2116,5 +2116,21 @@
     "who": "college students of any year, degree or branch, in a team of 3 to 5; Rajalakshmi Engineering College's own students cannot enter; no solo entries, and selected teams must reach Chennai for 30 and 31 January",
     "field": "hackathons",
     "verified": true
+  },
+  {
+    "hash": "0059503c",
+    "where": "Mumbai",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Amazon Web Services",
+    "role": "Technical Infrastructure Program Manager Intern, AWS data centres (Mumbai)",
+    "deadline": null,
+    "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern",
+    "who": "Final-year bachelor's students and master's students in mechanical, electrical, civil, computer science or a related technical field who can work full-time for six months; first to third years cannot apply",
+    "field": "core",
+    "verified": true
   }
 ]
