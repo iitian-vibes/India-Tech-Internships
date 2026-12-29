@@ -2132,5 +2132,67 @@
     "who": "Final-year bachelor's students and master's students in mechanical, electrical, civil, computer science or a related technical field who can work full-time for six months; first to third years cannot apply",
     "field": "core",
     "verified": true
+  },
+  {
+    "hash": "a0e97fb6",
+    "where": "Woods Hole, USA",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Fellowship",
+    "company": "Woods Hole Oceanographic Institution, USA",
+    "role": "WHOI Summer Student Fellowship 2027",
+    "deadline": "2027-02-01",
+    "url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions/",
+    "who": "Undergraduates who will have finished 3rd year of a 4-year degree and will NOT graduate before the fellowship starts. A final-year student graduating by summer 2027 cannot apply. International students may apply.",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "b04bfabc",
+    "where": "Moss Landing, California, USA",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Monterey Bay Aquarium Research Institute, USA",
+    "role": "MBARI Summer Internship 2027",
+    "deadline": "2027-02-09",
+    "url": "https://www.mbari.org/about/careers/internships/how-to-apply/",
+    "who": "Undergraduate and graduate students, and graduates planning further study, aged 18 or over. International applicants are eligible but must be able to get a work visa.",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "2a90399d",
+    "where": "Hyderabad, India",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Internship",
+    "company": "IIIT Hyderabad",
+    "role": "Amgen Scholars Program at IIIT Hyderabad 2027",
+    "deadline": "2027-02-01",
+    "url": "https://amgenscholars.iiit.ac.in/apply.html",
+    "who": "Undergraduates who will have finished 2 years by 6 June 2027 and still have at least one semester left after the programme. Needs one mathematics course. Master's students cannot apply.",
+    "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "d350f947",
+    "where": "Chennai, India",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Chennai Mathematical Institute",
+    "role": "CMI Summer Internship in Computer Science 2027",
+    "deadline": "2027-01-31",
+    "url": "https://www.cmi.ac.in/admissions/internships.php",
+    "who": "Students with programming background who have usually finished 2nd year by the summer. 1st years are normally not taken.",
+    "field": "research",
+    "verified": true
   }
 ]
