@@ -1019,19 +1019,6 @@
     "verified": true
   },
   {
-    "hash": "ebc25fb6",
-    "where": "Online",
-    "degrees": [],
-    "kind": "Competition",
-    "company": "Techfest, IIT Bombay",
-    "role": "OptiGuard: Smart Fiber Sensing Challenge",
-    "deadline": "2026-12-30",
-    "url": "https://techfest.org/competitions/OptiGuard",
-    "who": "undergraduate and postgraduate students (and researchers) with a valid institutional ID, any year, teams of three to five with a team lead; solo entries and school students cannot enter",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "hash": "aaa2c4dc",
     "where": "Online",
     "degrees": [],
@@ -1497,9 +1484,9 @@
     "kind": "Competition",
     "company": "Kshitij, IIT Kharagpur",
     "role": "Kshitij 2027 competitions: Robowars, Laws of Motion, Source Code",
-    "deadline": "2026-12-31",
+    "deadline": "2027-01-05",
     "url": "https://ktj.in/events",
-    "who": "college students of any year or branch who can field a team: one to six for Robowars, two to four for Laws of Motion, solo for Source Code; the page sets no year limit, but Robowars and Laws of Motion need a built robot or aircraft at Kharagpur in mid-January, so teams starting from zero now are too late for those two",
+    "who": "college students with a valid institute ID who can field a team: one to six for Robowars, two to four for Laws of Motion, solo for Source Code; the page sets no year or branch limit, but Robowars and Laws of Motion need a built robot or aircraft at Kharagpur in mid-January, so teams starting from zero now are too late for those two",
     "field": "hackathons",
     "verified": true
   },
@@ -1819,21 +1806,6 @@
     "verified": true
   },
   {
-    "hash": "253d59a7",
-    "where": "Pune",
-    "degrees": [
-      "UG"
-    ],
-    "kind": "Competition",
-    "company": "Open Source Software Club, Army Institute of Technology, Pune",
-    "role": "INNERVE 11 hackathon",
-    "deadline": "2026-12-30",
-    "url": "https://www.innerve.tech/",
-    "who": "undergraduates of any year, branch or college in India, in a team of 2 to 4 (no solo entries; members can be from different colleges); shortlisted teams must reach Pune for 29 and 30 January; postgraduates are not included",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
     "hash": "1c51d7a7",
     "where": "Pasadena or LIGO sites, USA",
     "degrees": [
@@ -1986,21 +1958,6 @@
     "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
     "who": "undergraduates in any year, PhD students and postdocs with hands-on ML work; master's students are not named",
     "field": "quant",
-    "verified": true
-  },
-  {
-    "hash": "ac24de02",
-    "where": "Bengaluru",
-    "degrees": [
-      "UG"
-    ],
-    "kind": "Internship",
-    "company": "Salesforce",
-    "role": "Summer 2027 Intern: Technical Support (AI-Native), Bangalore",
-    "deadline": "2026-12-30",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
-    "who": "Final-year students in Computer Science, Data Science or AI, or others who can show the same ability through projects; earlier years are not the target",
-    "field": "software-ai",
     "verified": true
   },
   {
@@ -2193,6 +2150,19 @@
     "url": "https://www.cmi.ac.in/admissions/internships.php",
     "who": "Students with programming background who have usually finished 2nd year by the summer. 1st years are normally not taken.",
     "field": "research",
+    "verified": true
+  },
+  {
+    "hash": "c7cdb918",
+    "where": "Patiala",
+    "degrees": [],
+    "kind": "Competition",
+    "company": "Creative Computing Society, Thapar Institute of Engineering and Technology, Patiala",
+    "role": "HackTU 8.0 hackathon",
+    "deadline": "2027-01-18",
+    "url": "https://hacktu.ccstiet.com/submit",
+    "who": "students in any college degree, any year or branch, in a team of 3 to 5; no solo entries, and selected teams must reach Patiala by the morning of 6 February",
+    "field": "hackathons",
     "verified": true
   }
 ]
