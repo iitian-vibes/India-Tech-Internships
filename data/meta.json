@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:56:59.583Z",
+  "updated_at": "2026-12-30T00:27:09.152Z",
   "counts": {
     "india": 0,
     "remote": 0,
@@ -7,7 +7,7 @@
     "desk": 149,
     "total": 150
   },
-  "companies_ok": 56,
+  "companies_ok": 57,
   "companies_failed": [
     "adobe",
     "barclays",
@@ -20,7 +20,6 @@
     "nvidia",
     "samsung",
     "sprinklr",
-    "uniphore",
     "zendesk"
   ],
   "jobs_by_company": {
@@ -58,10 +57,10 @@
     "nk-securities": 16,
     "gitlab": 244,
     "remote": 2,
-    "vercel": 81,
+    "vercel": 82,
     "grafana-labs": 92,
     "canonical": 319,
-    "elastic": 298,
+    "elastic": 296,
     "cloudflare": 534,
     "stripe": 720,
     "twilio": 111,
@@ -76,7 +75,7 @@
     "airbyte": 8,
     "notion": 174,
     "linear": 31,
-    "1password": 63,
+    "1password": 64,
     "render": 48,
     "zendesk": 79,
     "inmobi": 55,
