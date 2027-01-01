@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:40:16.728Z",
+  "updated_at": "2027-01-01T00:19:29.022Z",
   "counts": {
     "india": 0,
     "remote": 0,
@@ -7,7 +7,7 @@
     "desk": 145,
     "total": 146
   },
-  "companies_ok": 57,
+  "companies_ok": 56,
   "companies_failed": [
     "adobe",
     "barclays",
@@ -20,6 +20,7 @@
     "nvidia",
     "samsung",
     "sprinklr",
+    "uniphore",
     "zendesk"
   ],
   "jobs_by_company": {

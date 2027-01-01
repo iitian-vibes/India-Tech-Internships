@@ -4,7 +4,7 @@
 
 Tech internships, new-grad roles, research programmes and hackathons open to students in India. B.Tech, BSc, M.Tech, MSc, PhD, any college: every row says who can apply and whether it is in India or abroad. Checked daily.
 
-**146 open** · Last updated: 1 Jan 2027, 02:10 IST · ⭐ Star to get updates
+**146 open** · Last updated: 1 Jan 2027, 05:49 IST · ⭐ Star to get updates
 
 ### 🔔 Never miss one: get it on Telegram, free
 
