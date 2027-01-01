@@ -1,0 +1,266 @@
+{
+  "date": "2027-01-01",
+  "stars": 17,
+  "views": {
+    "count": 371,
+    "uniques": 152,
+    "views": [
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 15,
+        "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 12,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 47,
+        "uniques": 16
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 44,
+        "uniques": 14
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 33,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 28,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-25T00:00:00Z",
+        "count": 9,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-12-26T00:00:00Z",
+        "count": 17,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-27T00:00:00Z",
+        "count": 19,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-28T00:00:00Z",
+        "count": 44,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-12-29T00:00:00Z",
+        "count": 22,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-30T00:00:00Z",
+        "count": 43,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 26,
+        "uniques": 19
+      }
+    ]
+  },
+  "clones": {
+    "count": 842,
+    "uniques": 324,
+    "clones": [
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 35,
+        "uniques": 20
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 27,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 24,
+        "uniques": 13
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 46,
+        "uniques": 28
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 86,
+        "uniques": 39
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 69,
+        "uniques": 39
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 42,
+        "uniques": 26
+      },
+      {
+        "timestamp": "2026-12-25T00:00:00Z",
+        "count": 60,
+        "uniques": 32
+      },
+      {
+        "timestamp": "2026-12-26T00:00:00Z",
+        "count": 46,
+        "uniques": 29
+      },
+      {
+        "timestamp": "2026-12-27T00:00:00Z",
+        "count": 63,
+        "uniques": 37
+      },
+      {
+        "timestamp": "2026-12-28T00:00:00Z",
+        "count": 59,
+        "uniques": 39
+      },
+      {
+        "timestamp": "2026-12-29T00:00:00Z",
+        "count": 76,
+        "uniques": 46
+      },
+      {
+        "timestamp": "2026-12-30T00:00:00Z",
+        "count": 146,
+        "uniques": 50
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 63,
+        "uniques": 35
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "chatgpt.com",
+      "count": 50,
+      "uniques": 26
+    },
+    {
+      "referrer": "github.com",
+      "count": 44,
+      "uniques": 21
+    },
+    {
+      "referrer": "iitianvibes.com",
+      "count": 27,
+      "uniques": 19
+    },
+    {
+      "referrer": "Google",
+      "count": 7,
+      "uniques": 7
+    },
+    {
+      "referrer": "l.instagram.com",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "referrer": "l.meta.ai",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "search.brave.com",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "claude.ai",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "referrer": "perplexity.ai",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/iitian-vibes/India-Tech-Internships",
+      "title": "Overview",
+      "count": 304,
+      "uniques": 148
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/assets/banner.png",
+      "title": "/blob/main/assets/banner.png",
+      "count": 10,
+      "uniques": 10
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/tree/main/data",
+      "title": "/tree/main/data",
+      "count": 8,
+      "uniques": 8
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/issues",
+      "title": "/issues",
+      "count": 5,
+      "uniques": 4
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/tree/main/.github",
+      "title": "/tree/main/.github",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/Iitian-Vibes/India-Tech-Internships",
+      "title": "Overview",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/assets/banner.svg",
+      "title": "/blob/main/assets/banner.svg",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/data/desk.json",
+      "title": "/blob/main/data/desk.json",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/data/internships.json",
+      "title": "/blob/main/data/internships.json",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/iitian-vibes/India-Tech-Internships/blob/main/docs/STATUS.md",
+      "title": "/blob/main/docs/STATUS.md",
+      "count": 2,
+      "uniques": 2
+    }
+  ],
+  "errors": []
+}
