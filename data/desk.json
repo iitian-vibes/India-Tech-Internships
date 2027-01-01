@@ -468,6 +468,22 @@
     "verified": true
   },
   {
+    "hash": "a404fa08",
+    "where": "Abu Dhabi, UAE",
+    "degrees": [
+      "UG",
+      "PG"
+    ],
+    "kind": "Internship",
+    "company": "Mohamed bin Zayed University of Artificial Intelligence (Abu Dhabi)",
+    "role": "MBZUAI Global Research Internship Program (MGRIP) 2027",
+    "deadline": "2027-02-28",
+    "url": "https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program",
+    "who": "second-last-year STEM undergrads or master's students graduating after Sep 2027, with CGPA 3.5/4.0 or equivalent",
+    "field": "research",
+    "verified": true
+  },
+  {
     "hash": "00222781",
     "where": "Klosterneuburg, Austria",
     "degrees": [
@@ -1208,19 +1224,6 @@
     "deadline": "2027-01-11",
     "url": "https://cognizant-agenticweb.devpost.com/",
     "who": "anyone 18+ in India, any year or branch, solo or in a team; graduates and working developers enter too, so students compete with everyone",
-    "field": "hackathons",
-    "verified": true
-  },
-  {
-    "hash": "bc32ea13",
-    "where": "Online",
-    "degrees": [],
-    "kind": "Competition",
-    "company": "BranchOut!",
-    "role": "HackOut! 2027: Technology for Good",
-    "deadline": "2027-01-01",
-    "url": "https://hackout-branchout.devpost.com/",
-    "who": "school students in classes 9–12 only, teams of two to four; anyone who finishes school before 31 January 2027 or is in college is out",
     "field": "hackathons",
     "verified": true
   },
@@ -2141,6 +2144,38 @@
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749918002",
     "who": "second-last and final-year bachelor's or master's students in a STEM subject such as computer science or IT; first and second years are out",
     "field": "quant",
+    "verified": true
+  },
+  {
+    "hash": "253d59a7",
+    "where": "Pune",
+    "degrees": [
+      "UG"
+    ],
+    "kind": "Competition",
+    "company": "Open Source Software Club, Army Institute of Technology, Pune",
+    "role": "INNERVE 11 hackathon",
+    "deadline": "2027-01-02",
+    "url": "https://www.innerve.tech/",
+    "who": "undergraduates of any year, branch or college in India, in a team of 2 to 4 (no solo entries; members can be from different colleges); shortlisted teams must reach Pune for 29 and 30 January; postgraduates are not included",
+    "field": "hackathons",
+    "verified": true
+  },
+  {
+    "hash": "d22de477",
+    "where": "Online, then IIT Dharwad",
+    "degrees": [
+      "UG",
+      "PG",
+      "PhD"
+    ],
+    "kind": "Competition",
+    "company": "Parsec, IIT Dharwad",
+    "role": "Parsec 7.0 competitions: Singularity, Build a Bot",
+    "deadline": "2027-01-11",
+    "url": "https://parsec.iitdh.ac.in/events",
+    "who": "undergraduate, postgraduate and PhD students of any year and college for Singularity (one to four members); students of any stream for Build a Bot (three or four members). Finalists must reach Dharwad; graduates who are no longer students are not covered",
+    "field": "hackathons",
     "verified": true
   }
 ]
