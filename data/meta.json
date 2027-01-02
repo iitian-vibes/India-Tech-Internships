@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:59:23.283Z",
+  "updated_at": "2027-01-02T00:37:47.052Z",
   "counts": {
     "india": 0,
     "remote": 0,
@@ -63,7 +63,7 @@
     "canonical": 320,
     "elastic": 293,
     "cloudflare": 531,
-    "stripe": 717,
+    "stripe": 716,
     "twilio": 111,
     "figma": 152,
     "circleci": 17,
